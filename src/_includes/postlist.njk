@@ -1,0 +1,3 @@
+{% if list.length %}<ul class="posts">{% for p in list %}
+  <li><a href="{{ p.url }}" lang="{{ p.data.lang }}" dir="auto">{% if p.data.cover %}<img src="{{ p.data.cover }}" alt="" loading="lazy">{% endif %}<span class="words"><strong>{{ p.data.title }}</strong><span>{{ p.data.summary }}</span></span></a><time datetime="{{ p.date | iso }}">{{ p.date | day(L.locale) }}</time></li>{% endfor %}
+</ul>{% else %}<p>{{ L.blog.empty }}</p>{% endif %}

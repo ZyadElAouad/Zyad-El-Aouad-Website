@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /kanjinaut/read/index.html
+key: reader
+solo: true
+lang: en
+path: ""
+cover: /images/kanjinaut-share.png
+title: "Kanjinaut reader: turn Japanese text, PDFs and pages into flashcards"
+description: "Open a Japanese paper, web page or datasheet, see what the technical words mean, and turn them into flashcards or an Anki deck. Free, in your browser."
+---
+<section class="pale top"><div class="wrap">
+  <h1>Turn what you're reading into flashcards</h1>
+  <p class="big">Paste text from a blog, a manual or a paper, or open a PDF. I'll find the technical words, tell you what they mean, and make cards from the ones you pick.</p>
+  <div class="drop" id="drop">
+    <label for="text">Japanese text</label>
+    <textarea id="text" rows="7" lang="ja" placeholder="ここに日本語の文章を貼り付けてください"></textarea>
+    <div class="controls"><button class="btn" id="go">Find the words</button>
+      <label class="btn quiet pickfile">Open a PDF or text file<input type="file" id="file" accept=".pdf,.txt,.md,.html,.htm"></label>
+      <button class="more" id="example">Try an example</button></div>
+    <p class="status" id="status" role="status"></p>
+  </div>
+  <p class="hint">Your text stays on your device. Nothing is uploaded.</p>
+  <details class="web" id="web" open><summary>Read a web page</summary>
+    <p>Drag this button to your bookmarks bar. Then open any Japanese page and click it: the page's words open here. Select a paragraph first if you only want that part.</p>
+    <p><a class="btn quiet" id="mark" href="#">Read in Kanjinaut</a></p><p class="hint" id="marknote" role="status">On a phone, copy the text and paste it above.</p></details>
+</div></section>
+<section class="white" id="out" hidden><div class="wrap">
+  <h2 id="name">Your text</h2>
+  <div class="readout">
+    <div><div class="doc" id="page" lang="ja"></div><div class="gloss" id="gloss" aria-live="polite"></div></div>
+    <div>
+      <fieldset class="show"><legend>Which words?</legend><label><input type="radio" name="show" value="tech" checked>Technical</label><label><input type="radio" name="show" value="all">All</label></fieldset>
+      <p class="bulk"><button class="more" id="all">Select all shown</button><button class="more" id="none">Clear</button></p>
+      <ul class="found" id="words"></ul>
+      <div class="make"><p><strong id="count"></strong></p><div class="controls"><button class="btn" id="add">Add to my trainer</button><button class="btn quiet" id="anki">Download for Anki</button></div><p class="hint" id="saved" role="status"></p></div>
+    </div>
+  </div>
+  <p class="hint">Words are found and tagged automatically, so a few will be wrong. Meanings come from <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project">JMdict</a>, the property of the <a href="https://www.edrdg.org/">Electronic Dictionary Research and Development Group</a>, used under the Group's <a href="https://www.edrdg.org/edrdg/licence.html">licence</a>.</p>
+</div></section>
+<a hidden id="dictionary" href="/js/dictionary.js">Dictionary</a><a hidden id="trainer" href="/kanjinaut/app/">Trainer</a>
+<script type="text/plain" id="sample">
+宇宙ごみを安全に捕獲するには、まず対象の回転を止める必要がある。本研究では、回転する宇宙ごみの姿勢運動を剛体としてモデル化し、スライディングモード制御を用いて角速度を減衰させる方法を検討した。
+制御器は、推定した慣性モーメントに誤差があっても安定に動作するように設計した。数値シミュレーションでは、外乱トルクを加えた場合でも、目標値との偏差は時間とともに小さくなった。
+一方、スラスタの推力には上限があるため、応答が遅れることがある。今後は、試験装置を製作し、実験によって制御則の有効性を検証する予定である。
+</script>
+<script type="application/json" id="have">[{% for u in units %}{% set o = loop.last %}{% for w in u.words %}{{ w.w | json | safe }}{% if not (o and loop.last) %},{% endif %}{% endfor %}{% endfor %}]</script>
+<script type="module" src="/js/read.js"></script>

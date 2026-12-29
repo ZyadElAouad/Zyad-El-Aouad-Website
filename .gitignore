@@ -1,6 +1,11 @@
+node_modules/
+_site/
+.venv/
+debris.venv/
 ZYAD MASTER JAPON/
 ~$*.docx
 *.docx
 *.pdf
 !cv/
 !cv/*.pdf
+old_site/

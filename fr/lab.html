@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labo d&amp;#39;attitude | Zyad El Aouad</title>
+<meta name="description" content="Réglez un contrôleur à mode glissant et voyez s&amp;#39;il arrive encore à arrêter le satellite. Tout se passe dans votre navigateur.">
+<meta property="og:title" content="Labo d&amp;#39;attitude">
+<meta property="og:description" content="Réglez un contrôleur à mode glissant et voyez s&amp;#39;il arrive encore à arrêter le satellite. Tout se passe dans votre navigateur.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="lab">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="mast">
+  <a class="name" href="index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="portfolio.html">Projets</a>
+    <a href="about.html">À propos</a>
+    <a href="blog.html">Blog</a>
+    <a href="lab.html" aria-current="page">Labo</a>
+    <a href="../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Langues">
+    <a href="../lab.html" lang="en" hreflang="en">English</a>
+    <a href="../ja/lab.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="lab.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+    <a href="../es/lab.html" lang="es" hreflang="es">Español</a>
+    <a href="../ar/lab.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="blue top"><div class="wrap">
+  <h1>Labo d&#39;attitude</h1><p class="big">Réglez un contrôleur à mode glissant et voyez s&#39;il arrive encore à arrêter le satellite. Tout se passe dans votre navigateur.</p>
+  <div class="bench">
+    <div class="stage" data-stage="lab"><canvas role="img" aria-label="Un satellite dessiné à l&#39;encre. Faites-le glisser pour le faire tourner."></canvas>
+      <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p><p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p></div>
+    <form class="dials" onsubmit="return false">
+      <div class="controls"><button type="button" class="btn" data-kick>Le faire tournoyer</button>
+        <label class="switch"><input type="checkbox" data-on checked><span>Contrôleur</span></label></div>
+      
+      <label class="dial"><span>Pente de la surface</span><output dir="ltr" data-unit="1/s"></output><input type="range" name="lambda" min="0.1" max="2" step="0.05"></label>
+      <label class="dial"><span>Gain d&#39;atteinte</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="K" min="0.01" max="0.2" step="0.01"></label>
+      <label class="dial"><span>Couche limite</span><output dir="ltr" data-unit="rad/s"></output><input type="range" name="phi" min="0.002" max="0.3" step="0.002"></label>
+      <label class="dial"><span>Couple maximal</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="tmax" min="0.01" max="0.3" step="0.01"></label>
+      <label class="dial"><span>Masse capturée inconnue</span><output dir="ltr" data-unit="×"></output><input type="range" name="extra" min="0" max="2" step="0.1"><small>Une inertie que le contrôleur ignore, comme un débris qu&#39;il vient d&#39;attraper.</small></label>
+      <button type="reset" class="more">Réinitialiser</button>
+    </form>
+  </div>
+  <h2>30 dernières secondes</h2>
+  <div class="plots">
+    <figure><figcaption>Rotation <b dir="ltr" data-spin></b></figcaption><canvas data-plot="spin"></canvas></figure>
+    <figure><figcaption>Écart à la cible <b dir="ltr" data-error></b></figcaption><canvas data-plot="error"></canvas></figure>
+    <figure><figcaption>Couple <b dir="ltr" data-torque></b></figcaption><canvas data-plot="torque"></canvas></figure>
+  </div>
+</div></section>
+<section class="white"><div class="wrap read"><h2>Ce que vous voyez</h2><p>Le satellite pèse environ 25 kg. Le contrôleur réunit la vitesse de rotation et l&#39;erreur de pointage en un seul nombre, la surface de glissement, et pousse jusqu&#39;à ce qu&#39;il soit nul. Le satellite glisse alors vers sa cible. Avec une couche limite très fine, le couple se met à vibrer. Avec une masse inconnue, l&#39;arrêt prend plus de temps.</p></div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Me contacter</h2><p>Pour un projet, un stage, de la recherche, ou simplement parler de fusées.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script defer src="../js/lab.js"></script>
+</body>
+</html>

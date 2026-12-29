@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姿勢制御ラボ | Zyad El Aouad</title>
+<meta name="description" content="スライディングモード制御を調整して、衛星を止められるか試してみてください。計算はすべてブラウザ内で行われます。">
+<meta property="og:title" content="姿勢制御ラボ">
+<meta property="og:description" content="スライディングモード制御を調整して、衛星を止められるか試してみてください。計算はすべてブラウザ内で行われます。">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="lab">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="mast">
+  <a class="name" href="index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="portfolio.html">プロジェクト</a>
+    <a href="about.html">自己紹介</a>
+    <a href="blog.html">ブログ</a>
+    <a href="lab.html" aria-current="page">ラボ</a>
+    <a href="../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="言語">
+    <a href="../lab.html" lang="en" hreflang="en">English</a>
+    <a href="lab.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+    <a href="../fr/lab.html" lang="fr" hreflang="fr">Français</a>
+    <a href="../es/lab.html" lang="es" hreflang="es">Español</a>
+    <a href="../ar/lab.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="blue top"><div class="wrap">
+  <h1>姿勢制御ラボ</h1><p class="big">スライディングモード制御を調整して、衛星を止められるか試してみてください。計算はすべてブラウザ内で行われます。</p>
+  <div class="bench">
+    <div class="stage" data-stage="lab"><canvas role="img" aria-label="インクで描かれた人工衛星。ドラッグすると回ります。"></canvas>
+      <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p><p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p></div>
+    <form class="dials" onsubmit="return false">
+      <div class="controls"><button type="button" class="btn" data-kick>回してみる</button>
+        <label class="switch"><input type="checkbox" data-on checked><span>制御</span></label></div>
+      
+      <label class="dial"><span>切換面の傾き</span><output dir="ltr" data-unit="1/s"></output><input type="range" name="lambda" min="0.1" max="2" step="0.05"></label>
+      <label class="dial"><span>到達ゲイン</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="K" min="0.01" max="0.2" step="0.01"></label>
+      <label class="dial"><span>境界層</span><output dir="ltr" data-unit="rad/s"></output><input type="range" name="phi" min="0.002" max="0.3" step="0.002"></label>
+      <label class="dial"><span>トルク上限</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="tmax" min="0.01" max="0.3" step="0.01"></label>
+      <label class="dial"><span>未知の捕獲質量</span><output dir="ltr" data-unit="×"></output><input type="range" name="extra" min="0" max="2" step="0.1"><small>捕まえたばかりのデブリのように、制御器が知らない慣性です。</small></label>
+      <button type="reset" class="more">設定を元に戻す</button>
+    </form>
+  </div>
+  <h2>直近30秒</h2>
+  <div class="plots">
+    <figure><figcaption>回転速度 <b dir="ltr" data-spin></b></figcaption><canvas data-plot="spin"></canvas></figure>
+    <figure><figcaption>姿勢誤差 <b dir="ltr" data-error></b></figcaption><canvas data-plot="error"></canvas></figure>
+    <figure><figcaption>トルク <b dir="ltr" data-torque></b></figcaption><canvas data-plot="torque"></canvas></figure>
+  </div>
+</div></section>
+<section class="white"><div class="wrap read"><h2>何が起きているのか</h2><p>衛星の質量は約25kgです。制御器は回転速度と姿勢誤差を「切換面」という一つの量にまとめ、それがゼロになるまでトルクをかけます。ゼロになると、衛星は目標姿勢へ滑らかに戻ります。境界層をごく小さくするとトルクが細かく振動し、未知の質量を加えると静止するまでの時間が延びます。</p></div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>お問い合わせ</h2><p>プロジェクト、インターン、研究の話から、ロケットの雑談まで。</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script defer src="../js/lab.js"></script>
+</body>
+</html>

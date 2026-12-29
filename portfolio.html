@@ -1,357 +1,123 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Zyad El Aouad. Aerospace Engineer, 5 languages polyglot. Interests: in ADCS, guidance navigation and control (GNC), rocket propulsion, fluid dynamics, space robotics, orbital dynamics and flight simulation.">
-    <title>Zyad El Aouad | The Portfolio Projects</title>
-    
-    <!-- Google Fonts for English/Latin & Cairo for Arabic -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-    
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="index.css?v=2.1">
-    
-    <!-- Responsive mobile/tablet stylesheet overrides -->
-    <style>
-        /* Responsive typography scaling */
-        .hero-title {
-            font-size: clamp(2.2rem, 7vw, 4.8rem) !important;
-        }
-        .hero-description {
-            font-size: clamp(1rem, 3.5vw, 1.25rem) !important;
-        }
-        
-        /* Mobile Navigation stack */
-        @media (max-width: 768px) {
-            header {
-                position: relative !important;
-                padding: 15px 0 !important;
-            }
-            header .manga-container {
-                flex-direction: column !important;
-                gap: 15px !important;
-                text-align: center !important;
-            }
-            header nav {
-                flex-direction: column !important;
-                gap: 10px !important;
-                width: 100% !important;
-                margin-top: 10px !important;
-            }
-            header .lang-selector-group {
-                width: 100% !important;
-                justify-content: center !important;
-            }
-            header .btn-bankai {
-                width: 100% !important;
-                text-align: center !important;
-                margin: 0 !important;
-                box-sizing: border-box !important;
-            }
-            main {
-                padding-top: 40px !important;
-            }
-        }
-
-        /* Responsive Grid layouts */
-        @media (max-width: 992px) {
-            .teaser-pillars .dojo-grid {
-                grid-template-columns: 1fr !important;
-                gap: 20px !important;
-            }
-            .monetization-wrapper {
-                grid-template-columns: 1fr !important;
-                gap: 30px !important;
-            }
-            #dojo .dojo-grid {
-                grid-template-columns: 1fr !important;
-                gap: 25px !important;
-            }
-        }
-
-        /* Mobile layout styling overrides */
-        @media (max-width: 600px) {
-            .manga-panel {
-                grid-template-columns: 1fr !important;
-                padding: 20px !important;
-            }
-            .manga-grid {
-                grid-template-columns: 1fr !important;
-                gap: 20px !important;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Zyad El Aouad</title>
+<meta name="description" content="Rockets, satellites and aircraft, from university clubs, coursework and conferences.">
+<meta property="og:title" content="Projects">
+<meta property="og:description" content="Rockets, satellites and aircraft, from university clubs, coursework and conferences.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 </head>
-<body class="teaser-body-wrapper">
+<body class="projects">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="name" href="index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="portfolio.html" aria-current="page">Projects</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="lab.html">Lab</a>
+    <a href="kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Languages">
+    <a href="portfolio.html" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="ja/portfolio.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="fr/portfolio.html" lang="fr" hreflang="fr">Français</a>
+    <a href="es/portfolio.html" lang="es" hreflang="es">Español</a>
+    <a href="ar/portfolio.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
 
-    <!-- Twinkling Starfield Canvas Overlay -->
-    <canvas id="speed-lines-canvas"></canvas>
+<section class="blue top"><div class="wrap"><h1>Projects</h1><p class="big">Rockets, satellites and aircraft, from university clubs, coursework and conferences.</p></div></section>
+<section class="white"><div class="wrap works">
+  <article id="debris">
+    <div class="frame"><img src="src/images/esa-poster.jpg" alt="Zyad in a dark suit beside his research poster at ESA Clean Space Days 2026" loading="lazy"></div>
+    <div><h2>Matching a tumbling piece of debris</h2><p>Before you can grab dead spacecraft, you have to spin with them. I built a simulation in which a chaser uses sliding mode control to match the attitude of uncontrolled debris, with inertia data from ESA&#39;s PROBA-3 spacecraft. It was selected for a poster at ESA Clean Space Days 2026.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">ESA Clean Space Days, ESTEC</li><li dir="ltr">MATLAB, Simulink</li></ul></div>
+  </article>
+  <article id="planet-q">
+    <div class="frame"><img src="src/images/planet-q-assembly.jpg" alt="" loading="lazy"></div>
+    <div><h2>Launching a hybrid rocket in Japan</h2><p>Tadori-Tadori burned paraffin and nitrous oxide. I ran its CFD simulations in Ansys Fluent and its flight simulations in OpenRocket, for the joint launch experiment on Izu Oshima. I also checked the strength of parts such as the fairing and separator.</p>
+    <ul class="facts"><li dir="ltr">2024–2025</li><li dir="auto">Planet Q, Kyushu University</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, OpenRocket</li></ul></div>
+  </article>
+  <article id="nozzle">
+    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="d-nozzle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
 
-    <!-- Header / Nav -->
-    <header style="position: absolute; top: 0; left: 0; width: 100%; z-index: 10; padding: 25px 0;">
-        <div class="manga-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <div style="display: flex; align-items: baseline; gap: 8px;">
-                <a href="index.html" class="footer-logo" style="font-size: 2.2rem; text-decoration: none; color: inherit;" data-i18n="teaser-logo">
-                    Zyad El Aouad
-                </a>
-            </div>
-            
-            <nav style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
-                <a href="about.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-about">ABOUT</a>
-                <a href="portfolio.html" class="footer-link active-nav-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-portfolio">PORTFOLIO</a>
-                <a href="blog.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-blog">BLOG</a>
-                <a href="motto.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-motto">MOTTO AND PRINCIPLES</a>
-                
-                <!-- Sleek Monospace Language Picker -->
-                <div class="lang-selector-group" style="display: flex; align-items: center; gap: 6px; border: 1px solid var(--steel-dark); padding: 4px 8px; background-color: rgba(10, 10, 12, 0.8);">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="jp">JP</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="fr">FR</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="es">ES</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="ar">AR</button>
-                </div>
-            </nav>
-        </div>
-    </header>
+<path fill="url(#d-nozzle)" stroke="none" d="M0 96C70 96 88 128 118 128S210 62 400 34V266C210 238 148 172 118 172S70 204 0 204z"/>
+<path fill="var(--stock)" d="M0 40V96C70 96 88 128 118 128S190 78 262 60L254 36C190 48 150 84 118 90 90 84 70 40 0 40zM0 260V204C70 204 88 172 118 172S190 222 262 240L254 264C190 252 150 216 118 210 90 216 70 260 0 260z"/>
+<path fill="currentColor" d="M262 60l70 90-70 90 28-90z"/><path fill="var(--stock)" d="M332 150l44-52v104z"/>
+<path d="M0 150h96M0 122h40M0 178h40M140 150h130M170 124l70-22M170 176l70 22"/>
+</svg></div>
+    <div><h2>Inside a rocket nozzle</h2><p>A student study of the nozzle on TEPREL-1B, the PLD Space engine. My first 3D model gave results that broke the physics, so I went back to a 2D axisymmetric flow I could validate, then checked the structure. We presented the paper at the iTMD 2026 conference.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">iTMD 2026</li><li dir="ltr">Ansys Fluent, Ansys Mechanical</li></ul></div>
+  </article>
+  <article id="s-art">
+    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="d-cubesat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
 
-    <main class="manga-container" style="padding-top: 130px; padding-bottom: 80px;">
-        
-        <!-- THE PORTFOLIO (PORTFOLIO PROJECTS) -->
-        <section id="portfolio" style="padding: 40px 0 60px 0;">
-            <div class="section-title-wrapper">
-                <h2 class="section-title" data-i18n="portfolio-title">THE <span>PORTFOLIO</span></h2>
-                <div class="section-num" data-i18n="portfolio-num">SECT_01 // SYSTEM ARSENAL</div>
-            </div>
+<circle cx="392" cy="40" r="92" fill="currentColor"/><g stroke-width="4"><path d="M506 40h34" transform="rotate(100 392 40)"/><path d="M506 40h34" transform="rotate(116 392 40)"/><path d="M506 40h34" transform="rotate(132 392 40)"/><path d="M506 40h34" transform="rotate(148 392 40)"/><path d="M506 40h34" transform="rotate(164 392 40)"/><path d="M506 40h34" transform="rotate(180 392 40)"/></g>
+<path d="M286 92q-16 10-14 28M272 74q-26 16-24 48M256 58q-36 22-32 68"/>
+<path fill="var(--stock)" d="M96 124l70-34 70 34-70 36z"/><path fill="var(--stock)" d="M96 124v108l70 40V160z"/><path fill="url(#d-cubesat)" d="M236 124v108l-70 40V160z"/><path d="M96 160l70 38 70-38M96 196l70 40 70-40M108 142l46 25v20l-46-25zM108 178l46 26v20l-46-26z"/><path fill="var(--stock)" d="M96 124L20 90v30l76 40zM166 90V40M236 124l66-28"/>
+</svg></div>
+    <div><h2>A CubeSat that listens to the Sun</h2><p>S-ART is a student satellite club. Our nanosatellite is meant to detect the radio emissions that come with coronal mass ejections. I work on the attitude simulator that shows how it will point once it&#39;s in low Earth orbit. In August 2026 we flew the hardware on a balloon during the solar eclipse, and ESA has since invited the team to the selection workshop for its Fly Your Satellite! Design Booster.</p>
+    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">S-ART, UEM &amp; URJC</li><li dir="ltr">Python, MATLAB, Simulink</li></ul></div>
+  </article>
+  <article id="zenit">
+    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="d-avionics" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
 
-            <p class="portfolio-intro" style="margin-bottom: 40px; color: var(--steel);" data-i18n="portfolio-intro">
-                A warrior's soul is reflected in their blade. Here is my operational record—proof of GNC and propulsion capability validated by aerospace agencies and academic clubs.
-            </p>
+<g stroke-width="2"><path d="M200 700L200 277" transform="rotate(-34 200 40)"/><path d="M200 700L200 314" transform="rotate(-27 200 40)"/><path d="M200 700L200 261" transform="rotate(-19 200 40)"/><path d="M200 700L200 298" transform="rotate(-12 200 40)"/><path d="M200 700L200 245" transform="rotate(-6 200 40)"/><path d="M200 700L200 282" transform="rotate(5 200 40)"/><path d="M200 700L200 319" transform="rotate(11 200 40)"/><path d="M200 700L200 266" transform="rotate(18 200 40)"/><path d="M200 700L200 303" transform="rotate(26 200 40)"/><path d="M200 700L200 250" transform="rotate(33 200 40)"/></g>
+<g transform="rotate(16 200 150)"><path fill="var(--stock)" d="M172 96C174 50 190 14 200 0c10 14 26 50 28 96v124h-56z"/><path fill="currentColor" d="M172 96C174 50 190 14 200 0c10 14 26 50 28 96z"/><path fill="url(#d-avionics)" d="M206 96h22v124h-22z"/><path fill="currentColor" d="M172 168l-34 44v32l34-20zM228 168l34 44v32l-34-20z"/><path d="M172 118h56M172 150h56"/><path fill="var(--stock)" d="M182 220h36l8 18h-52z"/><path fill="var(--stock)" d="M178 240c-8 40 10 50 22 84 12-34 30-44 22-84z"/></g>
+</svg></div>
+    <div><h2>Aiming a rocket at EuRoC</h2><p>I lead avionics and software for the solid rocket Team Zenit is building for the European Rocketry Challenge, including its airbrakes and CO2 parachute deployment. In June 2026 we launched a solid rocket with the University of Hertfordshire from Teruel Airport. Its GPS telemetry showed 805 metres.</p>
+    <ul class="facts"><li dir="ltr">2024–</li><li dir="auto">Team Zenit, UEM</li><li dir="ltr">Arduino</li></ul></div>
+  </article>
+  <article id="uav">
+    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="d-uav" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
 
-            <!-- Project 1: Hybrid Rocket -->
-            <div class="manga-grid">
-                <div class="portfolio-card">
-                    <div class="portfolio-img-box">
-                        <span class="badge-crimson portfolio-overlay" data-i18n="proj1-overlay">PLANET Q // KYUSHU U</span>
-                        <img src="assets/hybrid_rocket.png" alt="Tadori-Tadori Hybrid Rockets" class="portfolio-img">
-                    </div>
-                    <div class="portfolio-card-content">
-                        <div>
-                            <h3 class="portfolio-title" data-i18n="proj1-title">TADORI-TADORI HYBRID ROCKETS</h3>
-                            <p class="portfolio-desc" data-i18n="proj1-desc">
-                                Reconstructed flight control logs and structural layout simulation for Kyushu University's Planet Q Rocketry club. Analyzed dynamic atmospheric stabilization, nozzle expansion ratios, and hybrid combustion telemetry under extreme conditions.
-                            </p>
-                            <div class="portfolio-tags">
-                                <span class="portfolio-tag">Hybrid Propulsion</span>
-                                <span class="portfolio-tag">Telemetry</span>
-                                <span class="portfolio-tag">Kyushu U</span>
-                                <span class="portfolio-tag">Dynamic Flight</span>
-                            </div>
-                        </div>
-                        <button class="portfolio-btn-trigger" data-project="hybrid-rocket" data-i18n="proj1-btn">EXAMINE BLUEPRINT &rarr;</button>
-                    </div>
-                </div>
+<path fill="currentColor" stroke="none" d="M0 0h400v176l-60-14-70 22-84-26-76 24-52-14-58 18z"/><circle cx="66" cy="58" r="26" fill="var(--stock)" stroke="none"/>
+<path fill="url(#d-uav)" stroke="none" d="M170 160L60 300h220z" opacity=".9"/>
+<g transform="rotate(-9 200 130)"><path fill="var(--stock)" d="M186 60c6-14 22-14 28 0l6 60-8 92h-24l-8-92z"/><path fill="var(--stock)" d="M182 92L10 108v22l172 8zM218 92l172 16v22l-172 8zM190 194l-44 10v14l46-2zM210 194l44 10v14l-46-2z"/><path d="M96 100v34M304 100v34"/></g>
+<path stroke-width="4" d="M42 268q10-16 26-12h34l8 12M52 268v16M100 268v16M300 246q10-16 26-12h34l8 12M310 246v16M358 246v16"/>
+</svg></div>
+    <div><h2>A drone that watches cattle at night</h2><p>I lead one of two student groups designing a fixed-wing UAV to watch over cattle fields in northern Spain after dark. We built a flight simulator in MATLAB and Simulink and closed the loop with a PID controller.</p>
+    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">MATLAB, Simulink, XFLR5, CATIA</li></ul></div>
+  </article>
+  <article id="ho229">
+    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="d-wing" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
 
-                <div class="blueprint-card">
-                    <div class="blueprint-grid"></div>
-                    <span class="japanese-stamp" style="font-size: 1rem; top: 15px; right: 15px;" data-i18n="proj1-stamp">TOP SECRET</span>
-                    <div class="blueprint-header" data-i18n="proj1-header">FLIGHT PROPULSION SPEC</div>
-                    <div class="blueprint-title-big" data-i18n="proj1-big-title">TADORI COMBUSTION</div>
-                    <div class="blueprint-meta" data-i18n="proj1-meta">
-                        // ENGINE CLASS: HYBRID PROPULSION<br>
-                        // FUEL CORE: HTPB + SOLID GRAIN<br>
-                        // OXIDIZER: LIQUID N2O (NITROUS OXIDE)<br>
-                        // TELEMETRY RECOVERY RATE: 99.4%
-                    </div>
-                    <div class="blueprint-spec-grid">
-                        <div class="blueprint-spec">
-                            <div class="blueprint-spec-label" data-i18n="proj1-lbl1">Chamber Pressure</div>
-                            <div class="blueprint-spec-val" data-i18n="proj1-val1">4.5 MPa</div>
-                        </div>
-                        <div class="blueprint-spec">
-                            <div class="blueprint-spec-label" data-i18n="proj1-lbl2">Max Thrust</div>
-                            <div class="blueprint-spec-val" data-i18n="proj1-val2">2.8 kN</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<g stroke-width="2"><path d="M47 22H369"/><path d="M94 48H338"/><path d="M21 71H397"/><path d="M68 96H366"/><path d="M115 214H335"/><path d="M42 238H394"/><path d="M89 262H363"/><path d="M16 284H332"/></g>
+<path fill="var(--stock)" d="M200 40L392 214l-14 20-116-34-34 36-28 10-28-10-34-36-116 34-14-20z"/><path fill="url(#d-wing)" d="M200 40L392 214l-14 20-116-34-34 36-28 10z"/>
+<path fill="currentColor" d="M188 92c4-22 20-22 24 0v38c-4 16-20 16-24 0z"/><path d="M164 90l-10 108M236 90l10 108M120 124l22 76M280 124l-22 76M72 168l24 44M328 168l-24 44"/><path fill="var(--stock)" d="M160 86a11 14 0 0 1 22-12v18l-20 8zM240 86a11 14 0 0 0-22-12v18l20 8z"/>
+</svg></div>
+    <div><h2>A wooden flying wing, stress-tested</h2><p>The Horten Ho 229 was an all-wing jet built largely out of wood. I mapped 2D pressure distributions from Fluent onto a 3D structural model to see how its beech plywood and pine carried the load.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, APDL</li></ul></div>
+  </article>
+</div></section>
 
-            <!-- Project 2: Cubesat Simulator -->
-            <div class="manga-grid" style="margin-top: 50px;">
-                <div class="blueprint-card">
-                    <div class="blueprint-grid"></div>
-                    <span class="japanese-stamp" style="font-size: 1rem; top: 15px; right: 15px; border-color: var(--accent-cyan); color: var(--accent-cyan);" data-i18n="proj2-stamp">VERIFIED</span>
-                    <div class="blueprint-header" data-i18n="proj2-header">ADCS SIMULATION VECTOR</div>
-                    <div class="blueprint-title-big" data-i18n="proj2-big-title">SART CUBESAT LAB</div>
-                    <div class="blueprint-meta" data-i18n="proj2-meta">
-                        // PLATFORM: 3U NANO-SAT BUS<br>
-                        // ATTITUDE ERROR RATE: &lt; 0.05 DEG<br>
-                        // ACTUATOR COMP: 3 AXIS MAGNETORQUER + RW<br>
-                        // INTEGRATOR SUITE: RUNGE-KUTTA ODE45
-                    </div>
-                    <div class="blueprint-spec-grid">
-                        <div class="blueprint-spec">
-                            <div class="blueprint-spec-label" data-i18n="proj2-lbl1">Actuator Loop</div>
-                            <div class="blueprint-spec-val" data-i18n="proj2-val1">50 Hz Real-Time</div>
-                        </div>
-                        <div class="blueprint-spec">
-                            <div class="blueprint-spec-label" data-i18n="proj2-lbl2">Sensor Fusion</div>
-                            <div class="blueprint-spec-val" data-i18n="proj2-val2">EKF Algorithm</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-img-box">
-                        <span class="badge-crimson portfolio-overlay" data-i18n="proj2-overlay">ADCS SIMULATOR</span>
-                        <img src="assets/cubesat_simulator.png" alt="Cubesat ADCS Simulator" class="portfolio-img">
-                    </div>
-                    <div class="portfolio-card-content">
-                        <div>
-                            <h3 class="portfolio-title" data-i18n="proj2-title">SART CUBESAT ATTITUDE SIMULATOR</h3>
-                            <p class="portfolio-desc" data-i18n="proj2-desc">
-                                Hardware-in-the-loop and software simulation of a 3-axis Cubesat ADCS (Attitude Determination and Control System). Modeled orbital magnetic fields, gravity gradient torques, and reaction wheel detumbling.
-                            </p>
-                            <div class="portfolio-tags">
-                                <span class="portfolio-tag">ADCS Loop</span>
-                                <span class="portfolio-tag">MATLAB/Simulink</span>
-                                <span class="portfolio-tag">EKF</span>
-                                <span class="portfolio-tag">Hardware-in-Loop</span>
-                            </div>
-                        </div>
-                        <button class="portfolio-btn-trigger" data-project="cubesat-adcs" data-i18n="proj2-btn">EXAMINE BLUEPRINT &rarr;</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3: ESA Presentation Banner -->
-            <div class="manga-panel manga-outline diagonal-cut" style="margin-top: 50px; padding: 45px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 30px;">
-                <div>
-                    <span class="badge-crimson" style="background-color: #000; border-color: var(--crimson); color: var(--crimson);" data-i18n="proj3-overlay">ESA CLEAN SPACE DAYS 2026</span>
-                    <h3 class="portfolio-title" style="font-size: 3.5rem; margin-top: 15px;" data-i18n="proj3-title">UNDERACTUATED DEBRIS STABILIZATION</h3>
-                    <p class="portfolio-desc" style="font-size: 1.05rem;" data-i18n="proj3-desc">
-                        Selected speaker presentation at ESTEC (European Space Research and Technology Centre) for ESA Clean Space Days. Developed a highly customized adaptive control law to stabilize a multi-body spacecraft stack post-capture when half the actuator thrusters are disabled or degraded.
-                    </p>
-                    <div class="portfolio-tags">
-                        <span class="portfolio-tag">Active Debris Removal</span>
-                        <span class="portfolio-tag">ESTEC/ESA</span>
-                        <span class="portfolio-tag">Underactuated Robotics</span>
-                        <span class="portfolio-tag">Adaptive Control</span>
-                    </div>
-                </div>
-                <div style="display: flex; flex-direction: column; justify-content: center; align-items: stretch; gap: 15px;">
-                    <div class="telemetry-feed" style="height: 140px; color: var(--accent-cyan); border-color: var(--steel-dark);">
-                        <div class="telemetry-line">// COUPLING COEFF: L_xx = 0.842</div>
-                        <div class="telemetry-line">// STACK MOMENTUM: J = [12.4, 8.2, 19.1]</div>
-                        <div class="telemetry-line">// CONTROL LAW: NON-LINEAR ADAPTIVE</div>
-                        <div class="telemetry-line">// STATUS: NOMINAL STABILIZATION CONVERGING</div>
-                        <div class="telemetry-line">// SPACE AGENCY: ESA</div>
-                    </div>
-                    <button class="portfolio-btn-trigger" data-project="esa-clean-space" style="width: 100%;" data-i18n="proj3-btn">EXAMINE ABSTRACT &rarr;</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- Dynamic Live Ticker Overlay -->
-        <div class="hero-dashboard manga-outline" style="max-width: 800px; margin: 40px auto 0 auto; padding: 20px; background-color: #07080b;">
-            <div class="dashboard-header" style="border-bottom: 1px solid var(--steel-dark); padding-bottom: 8px; margin-bottom: 12px;">
-                <span data-i18n="teaser-feed-header">> DYNAMIC SYSTEM TELEMETRY TICKER</span>
-            </div>
-            <div class="telemetry-feed" id="telemetry-log" style="height: 100px; color: var(--terminal-green);">
-                <div class="telemetry-line">> Establishing secure telemetry link...</div>
-                <div class="telemetry-line">> ADCS attitude determination loop active.</div>
-            </div>
-        </div>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer style="border-top: 1px solid var(--steel-dark); padding: 40px 0;">
-        <div class="manga-container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
-            <div>
-                <a href="index.html" class="footer-logo" style="text-decoration: none; color: inherit;" data-i18n="teaser-logo">
-                    Zyad El Aouad
-                </a>
-                <p style="color: var(--steel); font-family: var(--font-mono); font-size: 0.85rem; margin-top: 8px;" data-i18n="teaser-footer-sub">
-                    // MENTORSHIP STAGES // 5 LANGUAGES SUPPORTED
-                </p>
-            </div>
-            
-            <div class="footer-socials" style="display: flex; gap: 18px; align-items: center;">
-                <a href="https://www.linkedin.com/in/zyad-el-aouad/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                </a>
-                <a href="https://github.com/ZyadElAouad" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                </a>
-                <a href="https://www.instagram.com/zyadelaouad/" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                </a>
-                <a href="https://www.youtube.com/@zyadelaouad" target="_blank" rel="noopener noreferrer" class="social-link" title="YouTube" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                </a>
-                <a href="mailto:elaouadzyad@gmail.com" class="social-link" title="Email" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
-                </a>
-            </div>
-
-            <div class="footer-copy" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--steel-dark); margin: 0;" data-i18n="teaser-footer-copy">
-                &copy; 2026 ZYAD EL AOUAD.
-            </div>
-        </div>
-    </footer>
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Get in touch</h2><p>For projects, internships, research, or just to talk about rockets.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
 
 
-
-    <!-- GENERAL DIALOG/DRAWER BLUEPRINT MODAL -->
-    <div class="modal-overlay" id="blueprint-modal">
-        <div class="terminal-box manga-outline" style="border-color: var(--steel); max-width: 800px; width: 100%;">
-            <div class="terminal-header" style="background-color: var(--steel-dark); display: flex; justify-content: space-between; align-items: center;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                    <div class="terminal-dots">
-                        <span class="dot dot-red"></span>
-                        <span class="dot" style="background-color:#555;"></span>
-                        <span class="dot" style="background-color:#555;"></span>
-                    </div>
-                    <span id="blueprint-header-title">BLUEPRINT_SPEC_READER.EXE</span>
-                </div>
-                <div style="display: flex; align-items: center; gap: 15px;">
-                    <button class="terminal-btn-submit" id="edit-active-blog-btn" style="font-size: 0.75rem; padding: 4px 10px; width: auto; border-color: var(--accent-gold); color: var(--accent-gold); display: none; margin: 0;">EDIT LOG</button>
-                    <button class="terminal-close" id="close-blueprint" style="font-size: 1.5rem; line-height: 1;">&times;</button>
-                </div>
-            </div>
-            
-            <div class="terminal-body" style="max-height: 80vh; overflow-y: auto; padding: 0;">
-                <!-- Main Content Body -->
-                <div id="blueprint-body-content" style="padding: 25px;">
-                    <!-- Dynamic Content Injection -->
-                </div>
-
-                <!-- Dynamic Telemetry Comments Thread -->
-                <div id="blueprint-comments-block" style="padding: 25px; border-top: 2px dashed var(--steel-dark); background-color: #07080b;">
-                    <!-- Dynamic Comments Injection -->
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Web Audio API Synth Toggle (Mute/Unmute in corner) -->
-    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 50;">
-        <button id="audio-toggle" style="background-color: rgba(20, 20, 23, 0.9); border: 2px solid var(--steel); color: var(--steel); font-family: var(--font-mono); font-size: 0.75rem; padding: 6px 12px; cursor: pointer; display: flex; align-items: center; gap: 8px;">
-            <span id="audio-status-indicator" style="display:inline-block; width:8px; height:8px; border-radius:50%; background-color:#555;"></span>
-            <span>AUDIO SYSTEM: INACTIVE</span>
-        </button>
-    </div>  
-    <!-- JS Core scripts -->
-    <script src="translations.js?v=2.1"></script>
-    <script src="app.js?v=2.1"></script>
 </body>
 </html>
-
-

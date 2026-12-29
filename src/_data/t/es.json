@@ -1,0 +1,91 @@
+{
+ "name": "Español",
+ "locale": "es-ES",
+ "dir": "ltr",
+ "nav": {
+  "projects": "Proyectos",
+  "about": "Sobre mí",
+  "blog": "Blog",
+  "lab": "Laboratorio",
+  "languages": "Idiomas",
+  "skip": "Ir al contenido",
+  "course": "Kanjinaut"
+ },
+ "home": {
+  "title": "Aprendiendo a frenar un satélite que gira sin control",
+  "intro": "Soy Zyad El Aouad, estudiante de ingeniería aeroespacial en Madrid. Estudio el guiado y control que permitiría a una nave atrapar a otra que ha perdido el control.",
+  "kick": "Hacerlo girar",
+  "controller": "Controlador",
+  "spin": "Giro",
+  "error": "Desvío",
+  "canvas": "Un satélite dibujado a tinta. Arrástralo para hacerlo girar.",
+  "note": "Arrastra el satélite, o apaga antes el controlador. El movimiento es una simulación real, con el tipo de ley de control que presenté en los Clean Space Days de la ESA. En el manga, グルグル es el sonido de girar y ピタッ el de pararse en seco.",
+  "projects": "Lo que he construido, simulado y lanzado",
+  "allProjects": "Ver todos los proyectos",
+  "aboutTitle": "Dos clubes de cohetes, en dos lados del mundo",
+  "aboutLink": "Más sobre mí",
+  "blogTitle": "Lo último del blog",
+  "blogLink": "Leer el blog",
+  "course": {
+   "title": "¿Hablas ingeniería en japonés?",
+   "text": "Aprende 120 palabras para el taller, los planos, los circuitos y las reuniones. Gratis, desde el nivel JLPT N5 y en inglés.",
+   "link": "Probar la aplicación"
+  }
+ },
+ "projects": {
+  "title": "Proyectos",
+  "intro": "Cohetes, satélites y aviones, de clubes universitarios, asignaturas y congresos."
+ },
+ "about": {
+  "title": "Sobre mí",
+  "p": [
+   "Crecí en Marruecos y estudio ingeniería aeroespacial en la Universidad Europea de Madrid, donde me gradúo en 2028. Lo que más me interesa es el guiado, la navegación y el control, y sobre todo retirar basura espacial de la órbita.",
+   "Hice mi año de intercambio en la Universidad de Kyushu, en Fukuoka. Entré en el club de cohetes Planet Q, participé en el lanzamiento de un cohete híbrido, competí con un equipo de Kyushu en el externship de Boeing y serví banquetes en japonés formal en el Ritz-Carlton.",
+   "De vuelta en España dirijo la aviónica y el software del cohete EuRoC de Team Zenit y trabajo en el control de actitud de S-ART, un satélite estudiantil. En 2026 presenté mi investigación sobre basura espacial en la ESA, participé en el lanzamiento de un cohete desde el aeropuerto de Teruel e hicimos volar un CubeSat en globo durante el eclipse solar de agosto.",
+   "Trabajo en inglés, francés, árabe, español y japonés, y estoy aprendiendo chino. Quiero hacer el máster en Japón y, después, trabajar allí."
+  ],
+  "timeline": "Mi recorrido",
+  "photos": "Fotos",
+  "principle": "En cuanto te crees un maestro, te estrellas.",
+  "principleText": "A la física le da igual tu ego. Cada simulación fallida es una lección, así que intento seguir siendo estudiante. Eso es para mí BeWinnerEngineer.",
+  "cv": "Descargar mi CV (PDF, en inglés)"
+ },
+ "blog": {
+  "title": "Blog",
+  "intro": "Notas sobre naves espaciales, estudiar en Japón, idiomas y lo que estoy aprendiendo.",
+  "empty": "Todavía no hay artículos. Vuelve pronto.",
+  "back": "Todos los artículos",
+  "feed": "Canal RSS"
+ },
+ "comments": {
+  "title": "Comentarios",
+  "none": "Todavía no hay comentarios. Escribe el primero.",
+  "name": "Tu nombre",
+  "message": "Tu comentario",
+  "send": "Publicar comentario",
+  "sent": "Comentario enviado. Aparecerá aquí cuando Zyad lo apruebe.",
+  "error": "No se ha enviado tu comentario. Comprueba la conexión e inténtalo de nuevo.",
+  "load": "No se han podido cargar los comentarios. Recarga la página para intentarlo de nuevo.",
+  "off": "Los comentarios aún no están abiertos. Puedes escribirme por correo.",
+  "note": "Tu nombre y tu comentario serán públicos. No hace falta cuenta ni correo."
+ },
+ "lab": {
+  "title": "Laboratorio de actitud",
+  "intro": "Ajusta un controlador en modo deslizante y comprueba si todavía puede parar el satélite. Todo funciona en tu navegador.",
+  "reset": "Restablecer ajustes",
+  "lambda": "Pendiente de la superficie",
+  "K": "Ganancia de alcance",
+  "phi": "Capa límite",
+  "tmax": "Par máximo",
+  "extra": "Masa capturada desconocida",
+  "extraHelp": "Inercia que el controlador no conoce, como un fragmento que acaba de atrapar.",
+  "plots": "Últimos 30 segundos",
+  "torque": "Par",
+  "howTitle": "Qué estás viendo",
+  "how": "El satélite pesa unos 25 kg. El controlador combina la velocidad de giro y el error de apuntado en un solo número, la superficie deslizante, y empuja hasta que vale cero. Entonces el satélite se desliza hacia su objetivo. Con una capa límite muy pequeña, el par empieza a vibrar. Con masa desconocida, tarda más en estabilizarse."
+ },
+ "footer": {
+  "contact": "Contacto",
+  "text": "Para proyectos, prácticas, investigación o simplemente hablar de cohetes."
+ }
+}

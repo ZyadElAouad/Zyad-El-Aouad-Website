@@ -1,0 +1,156 @@
+[
+ {
+  "id": "debris",
+  "art": "debris",
+  "photo": "", "shot": "/images/esa-poster.jpg", "shotAlt": "Zyad in a dark suit beside his research poster at ESA Clean Space Days 2026",
+  "when": "2026",
+  "where": "ESA Clean Space Days, ESTEC",
+  "tools": "MATLAB, Simulink",
+  "title": {
+   "en": "Matching a tumbling piece of debris",
+   "ja": "回転するデブリに姿勢を合わせる",
+   "fr": "S'aligner sur un débris qui tournoie",
+   "es": "Acompasarse a un fragmento que gira",
+   "ar": "مجاراة حطام فضائي يدور"
+  },
+  "text": {
+   "en": "Before you can grab dead spacecraft, you have to spin with them. I built a simulation in which a chaser uses sliding mode control to match the attitude of uncontrolled debris, with inertia data from ESA's PROBA-3 spacecraft. It was selected for a poster at ESA Clean Space Days 2026.",
+   "ja": "役目を終えた宇宙機をつかむには、まず同じように回る必要があります。スライディングモード制御で追跡機の姿勢を非協力デブリに同期させるシミュレーションを作りました。慣性データにはESAのPROBA-3の値を使用。ESA Clean Space Days 2026のポスター発表に採択されました。",
+   "fr": "Avant de saisir un satellite mort, il faut tourner avec lui. J'ai construit une simulation où un chasseur utilise la commande par mode glissant pour s'aligner sur un débris non contrôlé, avec les données d'inertie de PROBA-3 de l'ESA. Elle a été sélectionnée comme poster aux Clean Space Days 2026 de l'ESA.",
+   "es": "Antes de atrapar una nave muerta hay que girar con ella. Construí una simulación en la que un perseguidor usa control en modo deslizante para igualar la actitud de un fragmento sin control, con datos de inercia de PROBA-3 de la ESA. Fue seleccionada como póster en los Clean Space Days 2026 de la ESA.",
+   "ar": "قبل أن تمسك بمركبة ميتة، عليك أن تدور معها. بنيت محاكاة تستخدم فيها مركبة مطاردة التحكم بالنمط الانزلاقي لمجاراة وضعية حطام غير متحكم فيه، ببيانات القصور الذاتي لمركبة PROBA-3 الأوروبية. اختير العمل كملصق علمي في أيام الفضاء النظيف 2026 لدى وكالة الفضاء الأوروبية."
+  }
+ },
+ {
+  "id": "planet-q",
+  "art": "rocket",
+  "photo": "/images/planet-q-assembly.jpg",
+  "when": "2024–2025",
+  "where": "Planet Q, Kyushu University",
+  "tools": "Ansys Fluent, Ansys Mechanical, OpenRocket",
+  "title": {
+   "en": "Launching a hybrid rocket in Japan",
+   "ja": "日本でハイブリッドロケットを打ち上げる",
+   "fr": "Lancer une fusée hybride au Japon",
+   "es": "Lanzar un cohete híbrido en Japón",
+   "ar": "إطلاق صاروخ هجين في اليابان"
+  },
+  "text": {
+   "en": "Tadori-Tadori burned paraffin and nitrous oxide. I ran its CFD simulations in Ansys Fluent and its flight simulations in OpenRocket, for the joint launch experiment on Izu Oshima. I also checked the strength of parts such as the fairing and separator.",
+   "ja": "「Tadori-Tadori」はパラフィンと亜酸化窒素を推進剤とするハイブリッドロケットです。伊豆大島での共同打上実験に向けて、Ansys FluentによるCFD解析とOpenRocketによる飛行シミュレーションを担当しました。フェアリングや分離機構などの構造解析も行いました。",
+   "fr": "Tadori-Tadori brûlait de la paraffine et du protoxyde d'azote. J'ai réalisé ses simulations CFD sous Ansys Fluent et ses simulations de vol sous OpenRocket, pour la campagne de lancement commune d'Izu Oshima. J'ai aussi vérifié la résistance de pièces comme la coiffe et le séparateur.",
+   "es": "Tadori-Tadori quemaba parafina y óxido nitroso. Hice sus simulaciones CFD en Ansys Fluent y las de vuelo en OpenRocket, para la campaña de lanzamiento conjunta de Izu Oshima. También comprobé la resistencia de piezas como la cofia y el separador.",
+   "ar": "كان صاروخ Tadori-Tadori يحرق البارافين وأكسيد النيتروز. أجريت محاكاة ديناميكا الموائع في Ansys Fluent ومحاكاة الطيران في OpenRocket، استعداداً لتجربة الإطلاق المشتركة في جزيرة إيزو أوشيما. كما تحققت من متانة أجزاء مثل غطاء المقدمة وآلية الفصل."
+  }
+ },
+ {
+  "id": "nozzle",
+  "art": "nozzle",
+  "photo": "",
+  "when": "2026",
+  "where": "iTMD 2026",
+  "tools": "Ansys Fluent, Ansys Mechanical",
+  "title": {
+   "en": "Inside a rocket nozzle",
+   "ja": "ロケットノズルの中をのぞく",
+   "fr": "À l'intérieur d'une tuyère",
+   "es": "Dentro de una tobera",
+   "ar": "داخل فوهة صاروخ"
+  },
+  "text": {
+   "en": "A student study of the nozzle on TEPREL-1B, the PLD Space engine. My first 3D model gave results that broke the physics, so I went back to a 2D axisymmetric flow I could validate, then checked the structure. We presented the paper at the iTMD 2026 conference.",
+   "ja": "PLD Spaceのエンジン「TEPREL-1B」のノズルを対象にした学生研究です。最初の3Dモデルは物理的に矛盾した結果になったため、検証可能な2次元軸対称流れに切り替え、その後に構造解析を行いました。論文は国際会議iTMD 2026で発表しました。",
+   "fr": "Une étude étudiante de la tuyère du TEPREL-1B, le moteur de PLD Space. Mon premier modèle 3D donnait des résultats physiquement impossibles, alors je suis revenu à un écoulement 2D axisymétrique que je pouvais valider, avant de vérifier la structure. Nous avons présenté l'article à la conférence iTMD 2026.",
+   "es": "Un estudio académico de la tobera del TEPREL-1B, el motor de PLD Space. Mi primer modelo 3D daba resultados físicamente imposibles, así que volví a un flujo 2D axisimétrico que podía validar y después comprobé la estructura. Presentamos el artículo en el congreso iTMD 2026.",
+   "ar": "دراسة طلابية لفوهة محرك TEPREL-1B من شركة PLD Space. أعطى نموذجي الأول ثلاثي الأبعاد نتائج مخالفة للفيزياء، فعدت إلى تدفق ثنائي الأبعاد متناظر محورياً يمكن التحقق منه، ثم فحصت البنية. قدمنا البحث في مؤتمر iTMD 2026."
+  }
+ },
+ {
+  "id": "s-art",
+  "art": "cubesat",
+  "photo": "",
+  "when": "2025–",
+  "where": "S-ART, UEM & URJC",
+  "tools": "Python, MATLAB, Simulink",
+  "title": {
+   "en": "A CubeSat that listens to the Sun",
+   "ja": "太陽に耳をすますCubeSat",
+   "fr": "Un CubeSat à l'écoute du Soleil",
+   "es": "Un CubeSat que escucha al Sol",
+   "ar": "قمر CubeSat يصغي إلى الشمس"
+  },
+  "text": {
+   "en": "S-ART is a student satellite club. Our nanosatellite is meant to detect the radio emissions that come with coronal mass ejections. I work on the attitude simulator that shows how it will point once it's in low Earth orbit. In August 2026 we flew the hardware on a balloon during the solar eclipse, and ESA has since invited the team to the selection workshop for its Fly Your Satellite! Design Booster.",
+   "ja": "S-ARTは学生の衛星サークルです。コロナ質量放出に伴う電波を検出する超小型衛星を目指しています。私は、低軌道上での姿勢を予測するシミュレータの開発に携わっています。2026年8月には日食に合わせて機器を気球で飛ばしました。その後、チームはESAの「Fly Your Satellite! Design Booster」の選考ワークショップに選ばれました。",
+   "fr": "S-ART est un club étudiant de satellites. Notre nanosatellite doit détecter les émissions radio liées aux éjections de masse coronale. Je travaille sur le simulateur d'attitude qui montre comment il s'orientera en orbite basse. En août 2026, nous avons fait voler le matériel sous ballon pendant l'éclipse solaire, et l'ESA a depuis retenu l'équipe pour l'atelier de sélection de son programme Fly Your Satellite! Design Booster.",
+   "es": "S-ART es un club estudiantil de satélites. Nuestro nanosatélite debe detectar las emisiones de radio asociadas a las eyecciones de masa coronal. Trabajo en el simulador de actitud que muestra cómo apuntará en órbita baja. En agosto de 2026 hicimos volar el equipo en un globo durante el eclipse solar, y la ESA ha seleccionado después al equipo para el taller de selección de Fly Your Satellite! Design Booster.",
+   "ar": "S-ART نادٍ طلابي للأقمار الصناعية. يهدف قمرنا النانوي إلى رصد الانبعاثات الراديوية المصاحبة للانبعاثات الكتلية الإكليلية. أعمل على محاكي الوضعية الذي يبيّن كيف سيتوجه في المدار المنخفض. في غشت 2026 حلّقنا بالمعدات على متن منطاد خلال كسوف الشمس، ثم اختارت وكالة الفضاء الأوروبية الفريق لورشة الانتقاء في برنامج Fly Your Satellite! Design Booster."
+  }
+ },
+ {
+  "id": "zenit",
+  "art": "avionics",
+  "photo": "",
+  "when": "2024–",
+  "where": "Team Zenit, UEM",
+  "tools": "Arduino",
+  "title": {
+   "en": "Aiming a rocket at EuRoC",
+   "ja": "EuRoCを目指すロケット",
+   "fr": "Une fusée pour l'EuRoC",
+   "es": "Un cohete rumbo al EuRoC",
+   "ar": "صاروخ نحو مسابقة EuRoC"
+  },
+  "text": {
+   "en": "I lead avionics and software for the solid rocket Team Zenit is building for the European Rocketry Challenge, including its airbrakes and CO2 parachute deployment. In June 2026 we launched a solid rocket with the University of Hertfordshire from Teruel Airport. Its GPS telemetry showed 805 metres.",
+   "ja": "Team Zenitが欧州ロケット大会「European Rocketry Challenge」に向けて開発中の固体ロケットで、アビオニクスとソフトウェアのリーダーを務めています。エアブレーキとCO2によるパラシュート放出機構も担当です。2026年6月にはハートフォードシャー大学と共同で、テルエル空港から固体ロケットを打ち上げ、GPSテレメトリで高度805mを確認しました。",
+   "fr": "Je dirige l'avionique et le logiciel de la fusée à propergol solide que Team Zenit construit pour l'European Rocketry Challenge, dont les aérofreins et le déploiement du parachute au CO2. En juin 2026, nous avons lancé une fusée avec l'université du Hertfordshire depuis l'aéroport de Teruel. Sa télémétrie GPS a indiqué 805 mètres.",
+   "es": "Dirijo la aviónica y el software del cohete sólido que Team Zenit construye para el European Rocketry Challenge, incluidos los aerofrenos y el despliegue del paracaídas con CO2. En junio de 2026 lanzamos un cohete sólido con la Universidad de Hertfordshire desde el aeropuerto de Teruel. Su telemetría GPS marcó 805 metros.",
+   "ar": "أقود إلكترونيات الطيران والبرمجيات للصاروخ الصلب الذي يبنيه فريق Zenit لمسابقة الصواريخ الأوروبية، بما في ذلك المكابح الهوائية وفتح المظلة بثاني أكسيد الكربون. في يونيو 2026 أطلقنا صاروخاً صلباً مع جامعة هارتفوردشير من مطار تيرويل، وسجلت بيانات GPS ارتفاع 805 أمتار."
+  }
+ },
+ {
+  "id": "uav",
+  "art": "uav",
+  "photo": "",
+  "when": "2025–",
+  "where": "Universidad Europea de Madrid",
+  "tools": "MATLAB, Simulink, XFLR5, CATIA",
+  "title": {
+   "en": "A drone that watches cattle at night",
+   "ja": "夜の牧場を見守るドローン",
+   "fr": "Un drone qui veille sur les troupeaux",
+   "es": "Un dron que vigila el ganado de noche",
+   "ar": "طائرة مسيّرة تراقب الماشية ليلاً"
+  },
+  "text": {
+   "en": "I lead one of two student groups designing a fixed-wing UAV to watch over cattle fields in northern Spain after dark. We built a flight simulator in MATLAB and Simulink and closed the loop with a PID controller.",
+   "ja": "スペイン北部の牧草地を夜間に見守る固定翼UAVを設計する、2つの学生グループの一方を率いています。MATLABとSimulinkで飛行シミュレータを作り、PID制御を組み込みました。",
+   "fr": "Je dirige l'un des deux groupes étudiants qui conçoivent un drone à voilure fixe pour surveiller de nuit des pâturages du nord de l'Espagne. Nous avons créé un simulateur de vol sous MATLAB et Simulink, puis fermé la boucle avec un contrôleur PID.",
+   "es": "Dirijo uno de los dos grupos de estudiantes que diseñan un UAV de ala fija para vigilar de noche campos de ganado en el norte de España. Creamos un simulador de vuelo en MATLAB y Simulink y cerramos el lazo con un controlador PID.",
+   "ar": "أقود إحدى مجموعتين طلابيتين تصممان طائرة مسيّرة ثابتة الجناح لمراقبة مراعي الماشية ليلاً في شمال إسبانيا. بنينا محاكي طيران في MATLAB وSimulink وأغلقنا الحلقة بمتحكم PID."
+  }
+ },
+ {
+  "id": "ho229",
+  "art": "wing",
+  "photo": "",
+  "when": "2026",
+  "where": "Universidad Europea de Madrid",
+  "tools": "Ansys Fluent, Ansys Mechanical, APDL",
+  "title": {
+   "en": "A wooden flying wing, stress-tested",
+   "ja": "木製全翼機の強度を調べる",
+   "fr": "Une aile volante en bois sous contrainte",
+   "es": "Un ala volante de madera a prueba",
+   "ar": "اختبار جناح طائر من الخشب"
+  },
+  "text": {
+   "en": "The Horten Ho 229 was an all-wing jet built largely out of wood. I mapped 2D pressure distributions from Fluent onto a 3D structural model to see how its beech plywood and pine carried the load.",
+   "ja": "ホルテンHo 229は主に木材で作られた全翼ジェット機です。Fluentで求めた2次元の圧力分布を3次元構造モデルに与え、ブナ合板とマツ材が荷重をどう支えるかを調べました。",
+   "fr": "Le Horten Ho 229 était un avion à réaction tout en aile, construit en grande partie en bois. J'ai appliqué des distributions de pression 2D issues de Fluent à un modèle structurel 3D pour voir comment son contreplaqué de hêtre et son pin portaient la charge.",
+   "es": "El Horten Ho 229 fue un ala volante a reacción construida en gran parte con madera. Trasladé distribuciones de presión 2D de Fluent a un modelo estructural 3D para ver cómo soportaban la carga su contrachapado de haya y su pino.",
+   "ar": "كانت Horten Ho 229 طائرة نفاثة على شكل جناح كامل، بُني معظمها من الخشب. نقلت توزيعات الضغط ثنائية الأبعاد من Fluent إلى نموذج إنشائي ثلاثي الأبعاد لأرى كيف يتحمل خشب الزان الرقائقي والصنوبر الأحمال."
+  }
+ }
+]

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to stop a tumbling satellite | Zyad El Aouad</title>
+<meta name="description" content="">
+<meta property="og:title" content="How to stop a tumbling satellite">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="post">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="name" href="../index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="../portfolio.html">Projects</a>
+    <a href="../about.html">About</a>
+    <a href="../blog.html" aria-current="page">Blog</a>
+    <a href="../lab.html">Lab</a>
+    <a href="../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Languages">
+    <a href="../blog.html" lang="en" hreflang="en">English</a>
+    <a href="../ja/blog.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../fr/blog.html" lang="fr" hreflang="fr">Français</a>
+    <a href="../es/blog.html" lang="es" hreflang="es">Español</a>
+    <a href="../ar/blog.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<article class="white top"><div class="wrap read">
+  <p><a href="../blog.html">All posts</a></p>
+  <h1 dir="auto">How to stop a tumbling satellite</h1>
+  <p class="when"><time datetime="2026-12-28T00:00:00.000Z">28 December 2026</time></p>
+  
+  <div class="prose" dir="auto"><p>The satellite on <a href="../index.html">my home page</a> isn't an animation. It's a small simulation running in your browser, and you can mess with it. Here is what happens when you press &quot;Make it tumble&quot;.</p>
+<h2>Nothing slows down by itself</h2>
+<p>On Earth, a spinning thing stops because of friction. In orbit there is almost none, so a satellite that starts to tumble keeps tumbling. Turn the controller off, give it a push, and it will never settle.</p>
+<p>It also wobbles in a strange way. A satellite has a different inertia around each axis, so the spin keeps wandering from one axis to another even when nothing touches it.</p>
+<h2>Two problems, one number</h2>
+<p>To stop it, the controller has to fix two things at once: how fast it is spinning, and how far it is from where it should point. Sliding mode control squeezes both into a single number for each axis:</p>
+<pre><code>s = spin rate + λ × pointing error
+</code></pre>
+<p>The controller has one job, which is to push <code>s</code> to zero. Once it is there, the maths guarantees that the error shrinks smoothly, and the satellite glides back to its target.</p>
+<h2>Why I like it</h2>
+<p>You never know a satellite perfectly, and you know a piece of debris even less. Sliding mode control tolerates that. As long as it can push harder than your mistakes, it still works.</p>
+<p>The price is chatter. A pure version switches its torque back and forth at full force, which is bad for real hardware. The usual fix is a thin boundary layer where it pushes gently instead.</p>
+<p>You can see both effects in the <a href="../lab.html">attitude lab</a>. Shrink the boundary layer and watch the torque plot, or add unknown mass and see how much longer it takes to stop.</p>
+</div>
+</div></article>
+<section class="pale"><div class="wrap read" id="comments" data-slug="how-to-stop-a-tumbling-satellite" data-locale="en-GB">
+  <h2>Comments</h2>
+  <p>Comments aren&#39;t open yet. You can email me instead. <a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Get in touch</h2><p>For projects, internships, research, or just to talk about rockets.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+</body>
+</html>

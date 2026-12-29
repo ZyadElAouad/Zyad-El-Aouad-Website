@@ -1,0 +1,155 @@
+---
+layout: base.njk
+permalink: /kanjinaut/index.html
+key: course
+solo: true
+lang: en
+path: ""
+cover: /images/kanjinaut-share.png
+title: "Kanjinaut: turn technical Japanese into flashcards"
+description: "Read Japanese papers, blogs, websites and datasheets. Kanjinaut explains the technical words and makes flashcards for you or for Anki. Free, no account."
+---
+<section class="cover sell">
+  <div class="stage paper"><div class="inner">
+    <div class="srcs" role="group" aria-label="What are you reading?"><button type="button" data-src="paper" aria-pressed="true">Paper</button><button type="button" data-src="blog" aria-pressed="false">Blog</button><button type="button" data-src="sheet" aria-pressed="false">Datasheet</button></div>
+    <p class="ask">Tap the words you don't know</p>
+    <p class="body" lang="ja" data-body="paper">本研究では、回転する<button type="button" data-pick="宇宙ごみ">宇宙ごみ</button>を<button type="button" data-pick="剛体">剛体</button>としてモデル化し、<button type="button" data-pick="スライディングモード制御">スライディングモード制御</button>を用いて<button type="button" data-pick="角速度">角速度</button>を<button type="button" data-pick="減衰">減衰</button>させる方法を検討した。<button type="button" data-pick="慣性モーメント">慣性モーメント</button>に<button type="button" data-pick="誤差">誤差</button>があっても安定に動作する。</p>
+    <p class="body" lang="ja" data-body="blog" hidden>モーターを動かすと、センサーの値に<button type="button" data-pick="雑音">雑音</button>が入る。<button type="button" data-pick="ローパスフィルタ">ローパスフィルタ</button>で<button type="button" data-pick="除去">除去</button>したが、今度は<button type="button" data-pick="遅延">遅延</button>が大きくなった。結局、<button type="button" data-pick="配線">配線</button>を短くして<button type="button" data-pick="電源">電源</button>を分けるのが一番効いた。</p>
+    <p class="body" lang="ja" data-body="sheet" hidden><button type="button" data-pick="定格電圧">定格電圧</button>は24V、最大<button type="button" data-pick="消費電力">消費電力</button>は6Wです。<button type="button" data-pick="周囲温度">周囲温度</button>が60℃を超える場合は、<button type="button" data-pick="放熱板">放熱板</button>を取り付けてください。<button type="button" data-pick="端子">端子</button>に触れる前に、必ず電源を切ってください。</p>
+    <div class="made"><div class="cards" id="cards" aria-live="polite"></div>
+      <a class="btn" id="keep" href="/kanjinaut/app/">Practise this card</a></div>
+  </div></div>
+  <div class="lead">
+    <h1>Turn technical Japanese into flashcards</h1>
+    <p class="big">Papers, blogs, websites, datasheets. Kanjinaut finds the words you don't know, tells you what they mean, and helps you remember them.</p>
+    <div class="controls">{% if shop.chromeUrl %}<a class="btn" href="{{ shop.chromeUrl }}">Add to Chrome</a><a class="more" href="/kanjinaut/read/">Try it without installing</a>{% else %}<a class="btn" href="/kanjinaut/read/">Try it on your own text</a><a class="more" href="#chrome">See the Chrome extension</a>{% endif %}</div>
+    <p class="note">Free, no account. What you read stays on your device.</p>
+  </div>
+</section>
+<script type="application/json" id="demo">[["宇宙ごみ", "うちゅうごみ", "space debris"], ["剛体", "ごうたい", "rigid body"], ["スライディングモード制御", "スライディングモードせいぎょ", "sliding mode control"], ["角速度", "かくそくど", "angular velocity"], ["減衰", "げんすい", "damping"], ["慣性モーメント", "かんせいモーメント", "moment of inertia"], ["誤差", "ごさ", "error"], ["雑音", "ざつおん", "noise"], ["ローパスフィルタ", "", "low-pass filter"], ["除去", "じょきょ", "removal"], ["遅延", "ちえん", "delay"], ["配線", "はいせん", "wiring"], ["電源", "でんげん", "power supply"], ["定格電圧", "ていかくでんあつ", "rated voltage"], ["消費電力", "しょうひでんりょく", "power consumption"], ["周囲温度", "しゅういおんど", "ambient temperature"], ["放熱板", "ほうねつばん", "heat sink"], ["端子", "たんし", "terminal"]]</script>
+<section class="white" id="how"><div class="wrap">
+  <h2>From a page you can't read to words you know</h2>
+  <ol class="steps">
+    <li><div class="shot"><img src="/images/kanjinaut-open.png" alt="The reader with Japanese text pasted in" width="760" height="620" loading="lazy"></div><h3>Open what you're reading</h3><p>A web page, a PDF, or any text you can copy and paste.</p></li>
+    <li><div class="shot"><img src="/images/kanjinaut-pick.png" alt="A list of technical words found in a text, with readings, meanings and tick boxes" width="760" height="620" loading="lazy"></div><h3>Pick the words you need</h3><p>Technical words come first. Press "I know it" once and that word stays off your list.</p></li>
+    <li><div class="shot"><img src="/images/kanjinaut-keep.png" alt="A flashcard showing a word, its reading, meaning and the sentence it came from" width="760" height="620" loading="lazy"></div><h3>Remember them</h3><p>Review a few cards a day here, or download them for Anki. Each card keeps the sentence you found it in.</p></li>
+  </ol>
+  <div class="controls"><a class="btn" href="/kanjinaut/read/">Try it on your own text</a><span class="hint">Nothing in Japanese to hand? There's an example inside.</span></div>
+</div></section>
+<section class="blue" id="chrome"><div class="wrap">
+  <div class="split even"><h2>Read any Japanese website, right where it is</h2><div><p class="big">The Chrome extension underlines the technical words on the page you're on. Point at one to see what it means, and save it with one click.</p>
+    {% if shop.chromeUrl %}<p><a class="btn" href="{{ shop.chromeUrl }}">Add to Chrome</a></p>{% else %}<p><strong>I'm testing it now.</strong> Until it's in the Chrome Web Store, you can read web pages with the <a href="/kanjinaut/read/">bookmark button</a>.</p>
+    <p><a class="btn" href="mailto:{{ site.email }}?subject=Kanjinaut%20for%20Chrome&amp;body=I%27d%20like%20to%20try%20the%20Chrome%20extension.%0AI%20mostly%20read%3A%20">Ask to test it</a></p>{% endif %}</div></div>
+  <img class="browser" src="/images/kanjinaut-chrome.png" alt="A Japanese blog post with technical words underlined. A card explains one word, and the Kanjinaut panel lists the rest." width="1280" height="720" loading="lazy">
+</div></section>
+<section class="pale"><div class="wrap">
+  <h2>Who it's for</h2>
+  <div class="who">
+    <a href="/kanjinaut/read/"><span lang="ja">研究</span><div><strong>You read Japanese for research or study</strong><p>You know general Japanese, but papers, theses and technical books in your field stop you every line.</p></div><b>Open your text</b></a>
+    <a href="#chrome"><span lang="ja">開発</span><div><strong>You build things and search in Japanese</strong><p>The answer is in a Japanese blog post, a forum or a parts datasheet, and a translator gives you the gist but teaches you nothing.</p></div><b>Read web pages</b></a>
+    <a href="#work"><span lang="ja">現場</span><div><strong>You work, or want to work, at a Japanese company</strong><p>Drawings, test reports and the Monday meeting use words that general courses rarely cover. Start with the workplace units.</p></div><b>See the words</b></a>
+    <a href="/kanjinaut/app/"><span lang="ja">入門</span><div><strong>You're an engineer just starting Japanese</strong><p>If you can read hiragana and katakana, start with twenty short N5 words like factory, tool and danger.</p></div><b>Start at N5</b></a>
+  </div>
+</div></section>
+<section class="white" id="work"><div class="wrap">
+  <h2>Monday, 9:00. Your manager asks about the test.</h2>
+  <p class="big">Can you follow it? Tap the underlined words to check.</p>
+  <div class="scene">
+    {% macro k(w) %}<button type="button" data-k="{{ w }}">{{ w }}</button>{% endmacro %}
+    <div class="says"><b>Your manager</b><p lang="ja">{{ k("振動") }}{{ k("試験") }}の結果はどうでしたか。</p><p class="en" hidden>How did the vibration test go?</p></div>
+    <div class="says you"><b>You</b><p lang="ja">{{ k("共振") }}が見つかりました。{{ k("剛性") }}が足りないようです。</p><p class="en" hidden>We found a resonance. The stiffness seems too low.</p></div>
+    <div class="says"><b>Your manager</b><p lang="ja">{{ k("板厚") }}を変更しても、{{ k("納期") }}に間に合いますか。</p><p class="en" hidden>If we change the plate thickness, will we still make the deadline?</p></div>
+    <div class="says you"><b>You</b><p lang="ja">{{ k("解析") }}をやり直して、明日{{ k("報告") }}します。</p><p class="en" hidden>I'll redo the analysis and report back tomorrow.</p></div>
+  </div>
+  <div class="gloss" id="gloss" aria-live="polite">Eight engineering words. All of them are in the free trainer.</div>
+  <div class="controls"><button type="button" class="btn quiet" id="english" aria-expanded="false">Show the English</button><a class="more" href="/kanjinaut/app/">Learn these words</a></div>
+</div></section>
+<section class="pale"><div class="wrap">
+  <div class="drawn"><div class="sheet">
+    <svg viewBox="0 0 640 600" role="group" aria-label="A technical drawing of a shaft with Japanese labels">
+      <defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="currentColor" stroke-width="1.6"/></pattern></defs>
+      <g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+        <path fill="#fff" d="M150 208l8-8h102v-40h190v40h92l8 8v84l-8 8h-92v40H260v-40H158l-8-8z"/><path d="M260 200v100M450 200v100M158 200v100M542 200v100"/>
+        <path fill="url(#hatch)" d="M300 160h110v40H300z"/>
+        <g stroke-width="2"><path stroke-dasharray="22 6 5 6" d="M120 250h460"/><path d="M150 306v104M550 306v104M150 398h400M240 160H92M240 340H92M104 160v180M450 160l38-48M542 200l34-44"/></g>
+        <path stroke="none" fill="currentColor" d="M150 398l18-6v12zM550 398l-18-6v12zM104 160l-6 18h12zM104 340l-6-18h12z"/>
+        <path stroke-width="3" d="M290 470h320v96H290zM290 518h320M410 470v96"/>
+      </g>
+      <g class="tags">
+        {% for t in [["外径",38,232,92],["寸法",304,379,92],["公差",430,82,92],["面取り",506,128,118],["断面図",296,112,118],["材質",304,476,92],["尺度",304,524,92]] %}
+        <g role="button" tabindex="0" data-word="{{ t[0] }}"><rect x="{{ t[1] }}" y="{{ t[2] }}" width="{{ t[3] }}" height="38"/><text x="{{ t[1] + t[3] / 2 }}" y="{{ t[2] + 28 }}" text-anchor="middle" lang="ja">{{ t[0] }}</text></g>{% endfor %}
+      </g>
+      <g font-size="25" fill="currentColor"><text x="426" y="503">S45C</text><text x="426" y="551">1 : 2</text><text x="418" y="388">120</text><text x="526" y="110">±0.05</text></g>
+    </svg>
+  </div><div><h2>120 words to start with, free</h2>
+    <p>Six units, from your first day to the test stand. Every word has a sentence you could say at work, with its reading in kana.</p>
+    <div class="caption" id="caption" aria-live="polite"><p>Tap an orange label on the drawing.</p></div>
+    <a class="btn" href="/kanjinaut/app/">Start learning</a></div></div>
+  <div class="units">{% for u in units %}
+    <details><summary><span lang="ja">{{ u.ja }}</span><strong>{{ u.name }} <em class="lv">{{ "N5" if u.level == "N5" else "N3+" }}</em></strong><small>{{ u.blurb }}</small></summary>
+      <dl>{% for w in u.words %}<div><dt lang="ja"><ruby>{{ w.w }}<rt>{{ w.r }}</rt></ruby></dt><dd>{{ w.m }}</dd></div>{% endfor %}</dl></details>{% endfor %}
+  </div>
+</div></section>
+<section class="white"><div class="wrap split even">
+  <div><h2>Then learn to use them</h2><p class="big">The full course teaches you to read a drawing, follow a meeting and present your own project, starting from N5.</p><p>I'm building it now, in this order. Early buyers get each lesson as it's finished.</p><p><a class="more" href="#pricing">See the prices</a></p></div>
+  <ol class="lessons">
+    <li><strong>Your first week at work <em class="lv">N5</em></strong>Introduce yourself, ask for a tool, read safety signs, and say you don't understand.</li>
+    <li><strong>Numbers, units and simple instructions <em class="lv">N5</em></strong>Lengths, weights, times, and what 〜てください is asking you to do.</li>
+    <li><strong>Read a drawing <em class="lv">N4</em></strong>Views, tolerances, surface finish and the notes in the corner.</li>
+    <li><strong>The words of your field <em class="lv">N3+</em></strong>Structures, fluids, control and manufacturing, beyond the free words.</li>
+    <li><strong>Meetings, reports and emails <em class="lv">N3+</em></strong>報告, 連絡, 相談: what to say, when, and how politely.</li>
+    <li><strong>Papers and presentations <em class="lv">N3+</em></strong>Find the result in a paper, explain your own project, and survive the questions.</li>
+  </ol>
+</div></section>
+<section class="blue" id="pricing"><div class="wrap">
+  <h2>Free to start. One price for the whole course.</h2>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><p class="price">€0</p>
+      <ul><li>Reader for web pages, PDFs and text, free during beta</li><li>Anki download</li><li>120 workplace words with example sentences</li><li>Daily reviews</li><li>No account needed</li></ul>
+      <a class="btn quiet" href="/kanjinaut/read/">Start reading</a></div>
+    <div class="plan main"><h3>Founder</h3><p class="price">€{{ shop.founder }} <small>once</small></p>
+      <p>For the first {{ shop.seats }} people, while I build it. That's about €{{ (shop.founder / 6) | round }} a lesson.</p>
+      <ul><li>All six lessons, as they come out</li><li>One year of the full trainer</li><li>Tell me what to cover, and I'll use it to plan the lessons</li><li>€{{ shop.full - shop.founder }} less than the launch price</li></ul>
+      {% if shop.buyUrl %}<a class="btn" href="{{ shop.buyUrl }}">Get founder access</a>{% else %}<a class="btn" href="#early">Join the early list</a><p class="hint">Not on sale yet. The list hears first.</p>{% endif %}</div>
+    <div class="plan"><h3>Full course</h3><p class="price">€{{ shop.full }} <small>once</small></p>
+      <ul><li>The same six lessons, finished</li><li>One year of the full trainer</li></ul>
+      <p class="hint">Available after launch.</p></div>
+  </div>
+  <p class="hint">VAT may be added at checkout, depending on your country.</p>
+</div></section>
+<section class="white"><div class="wrap split">
+  <img class="print" src="/images/planet-q-assembly.jpg" alt="Zyad in a white helmet holding a rocket body at Planet Q" loading="lazy">
+  <div><h2>I built the tool I needed</h2>
+    <p>I'm Zyad, an aerospace engineering student with JLPT N1. In 2022 I wrote a Python program that searched Japanese news sites and made flashcards from the words I didn't know yet.</p>
+    <p>I then spent a year at Kyushu University, where I worked on the flow and structural analysis of a student hybrid rocket, and served banquets in formal Japanese at the Ritz-Carlton in Fukuoka. Kanjinaut brings the two together. The name is kanji plus astronaut. In Japanese it sounds like <i lang="ja">kanji nōto</i>, kanji notes.</p>
+    <p><a class="more" href="/about/">More about me</a></p></div>
+</div></section>
+<section class="pale" id="questions"><div class="wrap split even">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>What level of Japanese do I need?</summary><p>JLPT N5 is enough. You only need to read hiragana and katakana. There's a unit of short, simple words to start with, and every sentence has its reading. If you're around N3 or above, you can skip straight to the technical units.</p></details>
+    <details><summary>Which engineers is it for?</summary><p>Mainly mechanical and aerospace. There are also units on electronics, control and the workplace that are useful in most fields.</p></details>
+    <details><summary>Are you a native speaker?</summary><p>No. I learned Japanese as a foreign language, passed JLPT N1, and used it at a university rocket club and at work in Fukuoka. I explain it from the learner's side.</p></details>
+    <details><summary>Does it work with Anki?</summary><p>Yes. The reader downloads a file that Anki imports with the word on the front and its reading, meaning and sentence on the back.</p></details>
+    <details><summary>Does it read scanned PDFs?</summary><p>Not yet. If you can select the text in your PDF, it works. If the pages are pictures, it doesn't.</p></details>
+    <details><summary>Is what I read uploaded anywhere?</summary><p>No. Kanjinaut works inside your browser, so your pages and files stay on your device. <a href="/kanjinaut/privacy/">Read the privacy page</a>.</p></details>
+    <details><summary>Is it a subscription?</summary><p>No. The course is one payment and nothing renews by itself.</p></details>
+    <details><summary>What if the course is never finished?</summary><p>Founders will see a delivery date before they pay. If I miss it, you get a full refund.</p></details>
+    <details><summary>Where is my progress saved?</summary><p>In your browser, on that device. Clearing your browser data erases it.</p></details>
+  </div>
+</div></section>
+<section class="hot" id="early"><div class="wrap split even">
+  <div><h2>Hear when founder access opens</h2><p class="big">Join the early list and tell me what trips you up at work. It's free, and it helps me decide what to teach first.</p></div>
+  <div>{% if comments.url and comments.key %}
+    <form class="panel-form" id="join">
+      <label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+      <label>Your Japanese level<select name="level" required><option value="">Choose one</option><option value="beginner">Beginner</option><option value="N5-N4">N5 or N4</option><option value="N3">N3</option><option value="N2">N2</option><option value="N1">N1</option></select></label>
+      <label>What would help you most?<input name="wish" maxlength="300" placeholder="For example, understanding meetings"></label>
+      <label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="hint">I'll only email you about this course. Reply to any email to be removed.</p>
+      <p><button class="btn">Join the early list</button></p><p class="status" role="status"></p>
+    </form><script type="application/json" id="join-config">{{ comments | json | safe }}</script>
+    {% else %}<p class="big">Send me your Japanese level and the thing you most want to understand. The email is already started for you.</p><p><a class="btn" href="mailto:{{ site.email }}?subject=Kanjinaut%20early%20list&amp;body=My%20Japanese%20level%3A%20%0AWhat%20I%20want%20to%20understand%3A%20">Join by email</a></p><p class="hint">Or write to {{ site.email }}</p>{% endif %}</div>
+</div></section>
+<script type="application/json" id="units">{{ units | json | safe }}</script>
+<script type="module" src="/js/course.js"></script>

@@ -1,0 +1,13 @@
+---
+pagination: { data: langs, size: 1, alias: lang }
+permalink: "{{ lang | root }}blog/index.html"
+layout: base.njk
+key: blog
+path: "blog/"
+eleventyComputed:
+  title: "{{ t[lang].blog.title }}"
+  description: "{{ t[lang].blog.intro }}"
+---
+{% set L = t[lang] %}
+<section class="pale top"><div class="wrap"><h1>{{ L.blog.title }}</h1><p class="big">{{ L.blog.intro }}</p>
+{% set list = collections.posts %}{% include "postlist.njk" %}</div></section>

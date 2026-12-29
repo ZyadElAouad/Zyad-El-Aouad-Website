@@ -1,0 +1,23 @@
+---
+pagination: { data: langs, size: 1, alias: lang }
+permalink: "{{ lang | root }}about/index.html"
+layout: base.njk
+key: about
+path: "about/"
+eleventyComputed:
+  title: "{{ t[lang].about.title }}"
+  description: "{{ t[lang].about.p[0] }}"
+---
+{% set L = t[lang] %}
+<section class="pale top"><div class="wrap split">
+  <img class="print" src="/images/portrait.jpg" alt="Zyad El Aouad" width="900" height="1200">
+  <div><h1>{{ L.about.title }}</h1>{% for p in L.about.p %}<p>{{ p }}</p>{% endfor %}
+  <p><a class="btn" href="/cv/Zyad_El_Aouad_Resume_July_2026.pdf">{{ L.about.cv }}</a></p></div>
+</div></section>
+<section class="white"><div class="wrap"><h2>{{ L.about.timeline }}</h2>
+  <ol class="time">{% for e in timeline %}<li><b>{{ e.when }}</b><span>{{ e.text[lang] }}</span></li>{% endfor %}</ol>
+</div></section>
+<section class="blue say"><div class="wrap"><blockquote>{{ L.about.principle }}</blockquote><p>{{ L.about.principleText }}</p></div></section>
+<section class="white"><div class="wrap"><h2>{{ L.about.photos }}</h2>
+  <div class="album">{% for p in photos %}<figure><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy"><figcaption lang="en" dir="ltr">{{ p.caption }}</figcaption></figure>{% endfor %}</div>
+</div></section>

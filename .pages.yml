@@ -1,0 +1,42 @@
+# Settings for the online editor at app.pagescms.org
+media:
+  input: src/images
+  output: /images
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: src/posts
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: lang
+        label: Language
+        type: select
+        required: true
+        default: en
+        options:
+          values:
+            - { value: en, label: English }
+            - { value: ja, label: 日本語 }
+            - { value: fr, label: Français }
+            - { value: es, label: Español }
+            - { value: ar, label: العربية }
+      - { name: summary, label: One-sentence summary, type: text, required: true }
+      - { name: cover, label: Cover picture, type: image }
+      - { name: draft, label: Draft (hidden from the site), type: boolean, default: false }
+      - { name: body, label: Text, type: rich-text }
+  - name: photos
+    label: Photos on the About page
+    type: file
+    path: src/_data/photos.json
+    list: true
+    fields:
+      - { name: image, label: Picture, type: image, required: true }
+      - { name: caption, label: Caption, type: string, required: true }
+      - { name: alt, label: Description for blind readers, type: string }

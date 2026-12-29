@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مختبر التحكم في الوضعية | Zyad El Aouad</title>
+<meta name="description" content="اضبط متحكماً بالنمط الانزلاقي وانظر هل ما زال قادراً على إيقاف القمر الصناعي. كل شيء يعمل داخل متصفحك.">
+<meta property="og:title" content="مختبر التحكم في الوضعية">
+<meta property="og:description" content="اضبط متحكماً بالنمط الانزلاقي وانظر هل ما زال قادراً على إيقاف القمر الصناعي. كل شيء يعمل داخل متصفحك.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="lab">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="mast">
+  <a class="name" href="index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="portfolio.html">المشاريع</a>
+    <a href="about.html">من أنا</a>
+    <a href="blog.html">المدونة</a>
+    <a href="lab.html" aria-current="page">المختبر</a>
+    <a href="../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="اللغات">
+    <a href="../lab.html" lang="en" hreflang="en">English</a>
+    <a href="../ja/lab.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../fr/lab.html" lang="fr" hreflang="fr">Français</a>
+    <a href="../es/lab.html" lang="es" hreflang="es">Español</a>
+    <a href="lab.html" lang="ar" hreflang="ar" aria-current="true">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="blue top"><div class="wrap">
+  <h1>مختبر التحكم في الوضعية</h1><p class="big">اضبط متحكماً بالنمط الانزلاقي وانظر هل ما زال قادراً على إيقاف القمر الصناعي. كل شيء يعمل داخل متصفحك.</p>
+  <div class="bench">
+    <div class="stage" data-stage="lab"><canvas role="img" aria-label="قمر صناعي مرسوم بالحبر. اسحبه لتديره."></canvas>
+      <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p><p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p></div>
+    <form class="dials" onsubmit="return false">
+      <div class="controls"><button type="button" class="btn" data-kick>اجعله يدور</button>
+        <label class="switch"><input type="checkbox" data-on checked><span>المتحكم</span></label></div>
+      
+      <label class="dial"><span>ميل السطح</span><output dir="ltr" data-unit="1/s"></output><input type="range" name="lambda" min="0.1" max="2" step="0.05"></label>
+      <label class="dial"><span>كسب الوصول</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="K" min="0.01" max="0.2" step="0.01"></label>
+      <label class="dial"><span>الطبقة الحدية</span><output dir="ltr" data-unit="rad/s"></output><input type="range" name="phi" min="0.002" max="0.3" step="0.002"></label>
+      <label class="dial"><span>أقصى عزم</span><output dir="ltr" data-unit="N·m"></output><input type="range" name="tmax" min="0.01" max="0.3" step="0.01"></label>
+      <label class="dial"><span>كتلة ملتقطة مجهولة</span><output dir="ltr" data-unit="×"></output><input type="range" name="extra" min="0" max="2" step="0.1"><small>قصور ذاتي لا يعرفه المتحكم، مثل قطعة حطام أمسك بها للتو.</small></label>
+      <button type="reset" class="more">إعادة الضبط</button>
+    </form>
+  </div>
+  <h2>آخر 30 ثانية</h2>
+  <div class="plots">
+    <figure><figcaption>الدوران <b dir="ltr" data-spin></b></figcaption><canvas data-plot="spin"></canvas></figure>
+    <figure><figcaption>الانحراف <b dir="ltr" data-error></b></figcaption><canvas data-plot="error"></canvas></figure>
+    <figure><figcaption>العزم <b dir="ltr" data-torque></b></figcaption><canvas data-plot="torque"></canvas></figure>
+  </div>
+</div></section>
+<section class="white"><div class="wrap read"><h2>ما الذي تراه</h2><p>يزن القمر الصناعي نحو 25 كغ. يجمع المتحكم سرعة الدوران وخطأ التوجيه في رقم واحد هو سطح الانزلاق، ويدفع حتى يصبح صفراً. عندها ينزلق القمر بهدوء نحو هدفه. إذا صغّرت الطبقة الحدية كثيراً يبدأ العزم بالاهتزاز، وإذا أضفت كتلة مجهولة احتاج إلى وقت أطول ليستقر.</p></div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>تواصل معي</h2><p>للمشاريع أو التدريب أو البحث، أو فقط للحديث عن الصواريخ.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script defer src="../js/lab.js"></script>
+</body>
+</html>

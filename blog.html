@@ -1,332 +1,59 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Zyad El Aouad. Aerospace Engineer, 5 languages polyglot. Interests: in ADCS, guidance navigation and control (GNC), rocket propulsion, fluid dynamics, space robotics, orbital dynamics and flight simulation.">
-    <title>Zyad El Aouad | Mission Logs Blog</title>
-    
-    <!-- Google Fonts for English/Latin & Cairo for Arabic -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-    
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="index.css?v=2.1">
-    
-    <!-- Responsive mobile/tablet stylesheet overrides -->
-    <style>
-        /* Responsive typography scaling */
-        .hero-title {
-            font-size: clamp(2.2rem, 7vw, 4.8rem) !important;
-        }
-        .hero-description {
-            font-size: clamp(1rem, 3.5vw, 1.25rem) !important;
-        }
-        
-        /* Mobile Navigation stack */
-        @media (max-width: 768px) {
-            header {
-                position: relative !important;
-                padding: 15px 0 !important;
-            }
-            header .manga-container {
-                flex-direction: column !important;
-                gap: 15px !important;
-                text-align: center !important;
-            }
-            header nav {
-                flex-direction: column !important;
-                gap: 10px !important;
-                width: 100% !important;
-                margin-top: 10px !important;
-            }
-            header .lang-selector-group {
-                width: 100% !important;
-                justify-content: center !important;
-            }
-            header .btn-bankai {
-                width: 100% !important;
-                text-align: center !important;
-                margin: 0 !important;
-                box-sizing: border-box !important;
-            }
-            main {
-                padding-top: 40px !important;
-            }
-        }
-
-        /* Responsive Grid layouts */
-        @media (max-width: 992px) {
-            .teaser-pillars .dojo-grid {
-                grid-template-columns: 1fr !important;
-                gap: 20px !important;
-            }
-            .monetization-wrapper {
-                grid-template-columns: 1fr !important;
-                gap: 30px !important;
-            }
-            #dojo .dojo-grid {
-                grid-template-columns: 1fr !important;
-                gap: 25px !important;
-            }
-        }
-
-        /* Mobile layout styling overrides */
-        @media (max-width: 600px) {
-            .manga-panel {
-                grid-template-columns: 1fr !important;
-                padding: 20px !important;
-            }
-            .manga-grid {
-                grid-template-columns: 1fr !important;
-                gap: 20px !important;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | Zyad El Aouad</title>
+<meta name="description" content="Notes on spacecraft, studying in Japan, languages, and whatever I&amp;#39;m learning.">
+<meta property="og:title" content="Blog">
+<meta property="og:description" content="Notes on spacecraft, studying in Japan, languages, and whatever I&amp;#39;m learning.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 </head>
-<body class="teaser-body-wrapper">
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="name" href="index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="portfolio.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="blog.html" aria-current="page">Blog</a>
+    <a href="lab.html">Lab</a>
+    <a href="kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Languages">
+    <a href="blog.html" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="ja/blog.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="fr/blog.html" lang="fr" hreflang="fr">Français</a>
+    <a href="es/blog.html" lang="es" hreflang="es">Español</a>
+    <a href="ar/blog.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
 
-    <!-- Twinkling Starfield Canvas Overlay -->
-    <canvas id="speed-lines-canvas"></canvas>
+<section class="pale top"><div class="wrap"><h1>Blog</h1><p class="big">Notes on spacecraft, studying in Japan, languages, and whatever I&#39;m learning.</p>
+<ul class="posts">
+  <li><a href="blog/how-to-stop-a-tumbling-satellite.html" lang="en" dir="auto"><span class="words"><strong>How to stop a tumbling satellite</strong><span>What the satellite on my home page is really doing, explained without the scary equations.</span></span></a><time datetime="2026-12-28T00:00:00.000Z">28 December 2026</time></li>
+</ul>
+</div></section>
 
-    <!-- Header / Nav -->
-    <header style="position: absolute; top: 0; left: 0; width: 100%; z-index: 10; padding: 25px 0;">
-        <div class="manga-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <div style="display: flex; align-items: baseline; gap: 8px;">
-                <a href="index.html" class="footer-logo" style="font-size: 2.2rem; text-decoration: none; color: inherit;" data-i18n="teaser-logo">
-                    Zyad El Aouad
-                </a>
-            </div>
-            
-            <nav style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
-                <a href="about.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-about">ABOUT</a>
-                <a href="portfolio.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-portfolio">PORTFOLIO</a>
-                <a href="blog.html" class="footer-link active-nav-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-blog">BLOG</a>
-                <a href="motto.html" class="footer-link" style="font-size: 0.95rem; letter-spacing: 1px;" data-i18n="nav-motto">MOTTO AND PRINCIPLES</a>
-                
-                <!-- Sleek Monospace Language Picker -->
-                <div class="lang-selector-group" style="display: flex; align-items: center; gap: 6px; border: 1px solid var(--steel-dark); padding: 4px 8px; background-color: rgba(10, 10, 12, 0.8);">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="jp">JP</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="fr">FR</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="es">ES</button>
-                    <span style="color: var(--steel-dark); font-size: 0.8rem;">|</span>
-                    <button class="lang-btn" data-lang="ar">AR</button>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    <main class="manga-container" style="padding-top: 130px; padding-bottom: 80px;">
-        
-        <!-- THE MISSION LOGS (BLOG) -->
-        <section id="blog" style="padding: 40px 0 60px 0;">
-            <div class="section-title-wrapper">
-                <h2 class="section-title" data-i18n="blog-title">MISSION <span>LOGS</span></h2>
-                <div class="section-num" data-i18n="blog-num">SECT_02 // TACTICAL BRIEFINGS</div>
-            </div>
-
-            <p class="blog-intro" style="margin-bottom: 30px; color: var(--steel);" data-i18n="blog-intro">
-                Operational logs detailing code performance, rocketry Club stress-testing, and career blueprint algorithms. Compiled for active study.
-            </p>
-
-            <!-- Blog inline tab navigation -->
-            <div class="blog-tabs-nav">
-                <button id="blog-tab-read" class="blog-tab-btn active-tab" data-i18n="blog-tab-read">> READ MISSION LOGS</button>
-                <button id="blog-tab-forge" class="blog-tab-btn" data-i18n="blog-tab-forge">> FORGE NEW LOG</button>
-            </div>
-
-            <!-- Panel 1: Read Blogs Grid -->
-            <div id="blog-view-panel" class="blog-panel-content active-panel">
-                <div class="blog-grid" id="blog-posts-container">
-                    <!-- Dynamic Blog Cards Injected via app.js -->
-                </div>
-            </div>
-
-            <!-- Panel 2: Write Blogs Split-Screen Editor -->
-            <div id="blog-write-panel" class="blog-panel-content">
-                <div class="blog-editor-grid">
-                    <!-- Editor Left (Inputs) -->
-                    <div class="editor-left">
-                        <div class="json-monitor-title" data-i18n="editor-fields-title">BLUEPRINT_INPUT_FIELDS</div>
-                        <form id="editor-blog-form" onsubmit="return false;">
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-title">> LOG ENTRY TITLE:</label>
-                                <input type="text" id="editor-blog-title" class="terminal-input" required placeholder="e.g. SLIDING MODE DEBRIS STABILIZATION">
-                            </div>
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-tag">> METADATA LOG CLASS (TAG):</label>
-                                <input type="text" id="editor-blog-tag" class="terminal-input" required placeholder="e.g. ADCS, GNC, PROPULSION, UAV">
-                            </div>
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-date">> COMPILATION STAMP (DATE):</label>
-                                <input type="date" id="editor-blog-date" class="terminal-input" required>
-                            </div>
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-cover">> CHOOSE COVER CARD INTERFACE:</label>
-                                <select id="editor-blog-image" class="terminal-select" required>
-                                    <option value="assets/manga_ichigo.jpg">Bleach Ichigo Cover (manga_ichigo.jpg)</option>
-                                    <option value="assets/manga_kakugo_1.jpg">Kakugo Susume 1 (manga_kakugo_1.jpg)</option>
-                                    <option value="assets/manga_kakugo_2.jpg">Kakugo Susume 2 (manga_kakugo_2.jpg)</option>
-                                    <option value="assets/manga_ken.jfif">Ken Nekketsu (manga_ken.jfif)</option>
-                                    <option value="assets/manga_ken_glasses.jfif">Ken Glasses (manga_ken_glasses.jfif)</option>
-                                    <option value="assets/manga_hayato.jfif">Hayato Fighter (manga_hayato.jfif)</option>
-                                    <option value="assets/manga_bibi.jfif">Bibi Star (manga_bibi.jfif)</option>
-                                    <option value="assets/manga_justice.jfif">Justice Knight (manga_justice.jfif)</option>
-                                    <option value="assets/zyad_profile.jpeg">Zyad Avatar Profile (zyad_profile.jpeg)</option>
-                                    <option value="assets/zyad_lab_1.jpg">Zyad Laboratory (zyad_lab_1.jpg)</option>
-                                    <option value="assets/zyad_nagasaki_1.jpg">Nagasaki Landscape (zyad_nagasaki_1.jpg)</option>
-                                    <option value="assets/zyad_uav_1.jpeg">UAV Field Photo (zyad_uav_1.jpeg)</option>
-                                    <option value="assets/zyad_rocket_1.jpeg">Planet Q Rocket (zyad_rocket_1.jpeg)</option>
-                                </select>
-                            </div>
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-excerpt">> LOG SUMMARY EXCERPT:</label>
-                                <input type="text" id="editor-blog-excerpt" class="terminal-input" required placeholder="Brief single-sentence overview...">
-                            </div>
-                            
-                            <div class="terminal-form-group">
-                                <label class="terminal-label" data-i18n="editor-lbl-content">> CORE LOG TRANSMISSION (CONTENT):</label>
-                                <!-- Editor Toolbar -->
-                                <div class="editor-toolbar">
-                                    <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--steel); margin-right: 5px;">TOOLBAR:</span>
-                                    <select id="toolbar-image-select" class="terminal-select" style="width: auto; padding: 2px 5px; font-size: 0.7rem; border-color: var(--steel-dark); margin-right: 5px;">
-                                        <option value="assets/zyad_lab_1.jpg">Lab Photo 1</option>
-                                        <option value="assets/zyad_lab_2.jpg">Lab Photo 2</option>
-                                        <option value="assets/zyad_lab_3.jpeg">Lab Photo 3</option>
-                                        <option value="assets/zyad_nagasaki_1.jpg">Nagasaki landscape</option>
-                                        <option value="assets/zyad_nagasaki_2.jpg">Nagasaki scenic view</option>
-                                        <option value="assets/zyad_uav_1.jpeg">UAV flight prep</option>
-                                        <option value="assets/zyad_uav_2.jpeg">UAV on flightline</option>
-                                        <option value="assets/zyad_rocket_1.jpeg">Planet Q Rocket assembly</option>
-                                        <option value="assets/manga_ichigo.jpg">Manga Ichigo</option>
-                                        <option value="assets/manga_kakugo_1.jpg">Manga Kakugo</option>
-                                    </select>
-                                    <button type="button" id="toolbar-btn-img" class="toolbar-btn">+ INSERT IMAGE</button>
-                                    <button type="button" id="toolbar-btn-code" class="toolbar-btn" style="margin-left: 5px;">+ INSERT CODE BLOCK</button>
-                                </div>
-                                <textarea id="editor-blog-content" class="terminal-input" rows="12" style="resize: none;" required placeholder="Write the full body content here (HTML/Markdown supported). Double return starts a new paragraph. Use the toolbar to insert images..."></textarea>
-                            </div>
-                            <button type="submit" class="terminal-btn-submit" id="submit-editor-blog" data-i18n="editor-btn-submit">> TRANSMIT LOG TO DATABASE</button>
-                            <button type="button" class="terminal-btn-submit" id="cancel-edit-btn" style="border-color: var(--steel); color: var(--steel); display: none; margin-top: 10px;" data-i18n="editor-btn-cancel">> CANCEL EDIT MODE</button>
-                        </form>
-                    </div>
-
-                    <!-- Editor Right (Preview & Code) -->
-                    <div class="editor-right">
-                        <div class="json-monitor-title" data-i18n="editor-preview-title">LIVE_CARD_PREVIEW (REAL-TIME)</div>
-                        <div id="live-card-sandbox" style="border: 2px dashed var(--steel-dark); padding: 15px; background-color: #07070a; display: flex; justify-content: center;">
-                            <!-- Real time rendered card -->
-                        </div>
-
-                        <div>
-                            <div class="json-monitor-title" data-i18n="editor-db-title">DATABASE_MONITOR.LOG</div>
-                            <div class="telemetry-feed" id="db-json-monitor" style="height: 140px; color: var(--terminal-green); overflow-y: auto; white-space: pre; font-size: 0.75rem;">
-                                <!-- Live JSON dump -->
-                            </div>
-                            <button class="terminal-btn-submit" id="wipe-db-btn" style="margin-top: 10px; border-color: var(--crimson); color: var(--crimson); font-size: 0.8rem; padding: 6px 12px;" data-i18n="editor-btn-wipe">WIPE LOCAL DATABASE</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Dynamic Live Ticker Overlay -->
-        <div class="hero-dashboard manga-outline" style="max-width: 800px; margin: 40px auto 0 auto; padding: 20px; background-color: #07080b;">
-            <div class="dashboard-header" style="border-bottom: 1px solid var(--steel-dark); padding-bottom: 8px; margin-bottom: 12px;">
-                <span data-i18n="teaser-feed-header">> DYNAMIC SYSTEM TELEMETRY TICKER</span>
-            </div>
-            <div class="telemetry-feed" id="telemetry-log" style="height: 100px; color: var(--terminal-green);">
-                <div class="telemetry-line">> Establishing secure telemetry link...</div>
-                <div class="telemetry-line">> ADCS attitude determination loop active.</div>
-            </div>
-        </div>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer style="border-top: 1px solid var(--steel-dark); padding: 40px 0;">
-        <div class="manga-container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
-            <div>
-                <a href="index.html" class="footer-logo" style="text-decoration: none; color: inherit;" data-i18n="teaser-logo">
-                    Zyad El Aouad
-                </a>
-                <p style="color: var(--steel); font-family: var(--font-mono); font-size: 0.85rem; margin-top: 8px;" data-i18n="teaser-footer-sub">
-                    // MENTORSHIP STAGES // 5 LANGUAGES SUPPORTED
-                </p>
-            </div>
-            
-            <div class="footer-socials" style="display: flex; gap: 18px; align-items: center;">
-                <a href="https://www.linkedin.com/in/zyad-el-aouad/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                </a>
-                <a href="https://github.com/ZyadElAouad" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                </a>
-                <a href="https://www.instagram.com/zyadelaouad/" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                </a>
-                <a href="mailto:elaouadzyad@gmail.com" class="social-link" title="Email" style="color: var(--steel); transition: color 0.2s ease;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
-                </a>
-            </div>
-
-            <div class="footer-copy" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--steel-dark); margin: 0;" data-i18n="teaser-footer-copy">
-                &copy; 2026 ZYAD EL AOUAD. ALL CODES SECURED. POWER LEVEL: SYSTEMS.
-            </div>
-        </div>
-    </footer>
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Get in touch</h2><p>For projects, internships, research, or just to talk about rockets.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
 
 
-
-    <!-- GENERAL DIALOG/DRAWER BLUEPRINT MODAL -->
-    <div class="modal-overlay" id="blueprint-modal">
-        <div class="terminal-box manga-outline" style="border-color: var(--steel); max-width: 800px; width: 100%;">
-            <div class="terminal-header" style="background-color: var(--steel-dark); display: flex; justify-content: space-between; align-items: center;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                    <div class="terminal-dots">
-                        <span class="dot dot-red"></span>
-                        <span class="dot" style="background-color:#555;"></span>
-                        <span class="dot" style="background-color:#555;"></span>
-                    </div>
-                    <span id="blueprint-header-title">BLUEPRINT_SPEC_READER.EXE</span>
-                </div>
-                <div style="display: flex; align-items: center; gap: 15px;">
-                    <button class="terminal-btn-submit" id="edit-active-blog-btn" style="font-size: 0.75rem; padding: 4px 10px; width: auto; border-color: var(--accent-gold); color: var(--accent-gold); display: none; margin: 0;">EDIT LOG</button>
-                    <button class="terminal-close" id="close-blueprint" style="font-size: 1.5rem; line-height: 1;">&times;</button>
-                </div>
-            </div>
-            
-            <div class="terminal-body" style="max-height: 80vh; overflow-y: auto; padding: 0;">
-                <!-- Main Content Body -->
-                <div id="blueprint-body-content" style="padding: 25px;">
-                    <!-- Dynamic Content Injection -->
-                </div>
-
-                <!-- Dynamic Telemetry Comments Thread -->
-                <div id="blueprint-comments-block" style="padding: 25px; border-top: 2px dashed var(--steel-dark); background-color: #07080b;">
-                    <!-- Dynamic Comments Injection -->
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Web Audio API Synth Toggle (Mute/Unmute in corner) -->
-    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 50;">
-        <button id="audio-toggle" style="background-color: rgba(20, 20, 23, 0.9); border: 2px solid var(--steel); color: var(--steel); font-family: var(--font-mono); font-size: 0.75rem; padding: 6px 12px; cursor: pointer; display: flex; align-items: center; gap: 8px;">
-            <span id="audio-status-indicator" style="display:inline-block; width:8px; height:8px; border-radius:50%; background-color:#555;"></span>
-            <span>AUDIO SYSTEM: INACTIVE</span>
-        </button>
-    </div>
-
-    <!-- JS Core scripts -->
-    <script src="translations.js?v=2.1"></script>
-    <script src="app.js?v=2.1"></script>
 </body>
 </html>
-
-

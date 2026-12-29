@@ -1,0 +1,6 @@
+---
+pagination: { data: old, size: 1, alias: o }
+old: [["about.html", "/about/"], ["portfolio.html", "/projects/"], ["blog.html", "/blog/"], ["motto.html", "/about/"], ["kanjinaut.html", "/kanjinaut/"], ["kanjinaut-app.html", "/kanjinaut/app/"], ["kanjinaut-read.html", "/kanjinaut/read/"], ["kanjinaut-privacy.html", "/kanjinaut/privacy/"], ["genbago.html", "/kanjinaut/"], ["genbago-app.html", "/kanjinaut/app/"], ["genbago-read.html", "/kanjinaut/read/"], ["japanese.html", "/kanjinaut/"], ["japanese-app.html", "/kanjinaut/app/"]]
+permalink: "/{{ o[0] }}"
+---
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{{ site.url }}{{ o[1] }}"><script>location.replace("{{ o[1] }}" + location.hash)</script><meta http-equiv="refresh" content="0; url={{ o[1] }}"><p>This page moved. <a href="{{ o[1] }}">Go to the new page</a>.</p></html>

@@ -1,0 +1,1010 @@
+[
+ {
+  "name": "First days at work",
+  "ja": "はじめの一歩",
+  "blurb": "Start here at N5. Short words, short sentences.",
+  "level": "N5",
+  "words": [
+   {
+    "w": "工場",
+    "r": "こうじょう",
+    "m": "factory",
+    "x": "工場で働いています。",
+    "y": "I work in a factory.",
+    "k": "こうじょうではたらいています。"
+   },
+   {
+    "w": "会社",
+    "r": "かいしゃ",
+    "m": "company",
+    "x": "会社は駅の近くです。",
+    "y": "The company is near the station.",
+    "k": "かいしゃはえきのちかくです。"
+   },
+   {
+    "w": "機械",
+    "r": "きかい",
+    "m": "machine",
+    "x": "この機械は新しいです。",
+    "y": "This machine is new.",
+    "k": "このきかいはあたらしいです。"
+   },
+   {
+    "w": "道具",
+    "r": "どうぐ",
+    "m": "tool",
+    "x": "道具はここにあります。",
+    "y": "The tools are here.",
+    "k": "どうぐはここにあります。"
+   },
+   {
+    "w": "作業",
+    "r": "さぎょう",
+    "m": "work, task",
+    "x": "作業を始めます。",
+    "y": "I'll start the work.",
+    "k": "さぎょうをはじめます。"
+   },
+   {
+    "w": "電気",
+    "r": "でんき",
+    "m": "electricity, light",
+    "x": "電気を消してください。",
+    "y": "Please turn off the light.",
+    "k": "でんきをけしてください。"
+   },
+   {
+    "w": "水",
+    "r": "みず",
+    "m": "water",
+    "x": "水を入れてください。",
+    "y": "Please put water in.",
+    "k": "みずをいれてください。"
+   },
+   {
+    "w": "火",
+    "r": "ひ",
+    "m": "fire",
+    "x": "火に気をつけてください。",
+    "y": "Please be careful with the fire.",
+    "k": "ひにきをつけてください。"
+   },
+   {
+    "w": "空気",
+    "r": "くうき",
+    "m": "air",
+    "x": "空気が入っています。",
+    "y": "There is air inside.",
+    "k": "くうきがはいっています。"
+   },
+   {
+    "w": "飛行機",
+    "r": "ひこうき",
+    "m": "aeroplane",
+    "x": "飛行機は速いです。",
+    "y": "Aeroplanes are fast.",
+    "k": "ひこうきははやいです。"
+   },
+   {
+    "w": "長さ",
+    "r": "ながさ",
+    "m": "length",
+    "x": "長さは何センチですか。",
+    "y": "How many centimetres long is it?",
+    "k": "ながさはなんセンチですか。"
+   },
+   {
+    "w": "重さ",
+    "r": "おもさ",
+    "m": "weight",
+    "x": "重さは五キロです。",
+    "y": "The weight is five kilos.",
+    "k": "おもさはごキロです。"
+   },
+   {
+    "w": "高さ",
+    "r": "たかさ",
+    "m": "height",
+    "x": "高さを見てください。",
+    "y": "Please look at the height.",
+    "k": "たかさをみてください。"
+   },
+   {
+    "w": "数",
+    "r": "かず",
+    "m": "number, quantity",
+    "x": "数は合っていますか。",
+    "y": "Is the quantity right?",
+    "k": "かずはあっていますか。"
+   },
+   {
+    "w": "危険",
+    "r": "きけん",
+    "m": "danger",
+    "x": "ここは危険です。",
+    "y": "It's dangerous here.",
+    "k": "ここはきけんです。"
+   },
+   {
+    "w": "安全",
+    "r": "あんぜん",
+    "m": "safety",
+    "x": "安全が一番大切です。",
+    "y": "Safety is the most important thing.",
+    "k": "あんぜんがいちばんたいせつです。"
+   },
+   {
+    "w": "注意",
+    "r": "ちゅうい",
+    "m": "caution",
+    "x": "足元に注意してください。",
+    "y": "Please watch your step.",
+    "k": "あしもとにちゅういしてください。"
+   },
+   {
+    "w": "確認",
+    "r": "かくにん",
+    "m": "check, confirmation",
+    "x": "もう一度確認します。",
+    "y": "I'll check one more time.",
+    "k": "もういちどかくにんします。"
+   },
+   {
+    "w": "準備",
+    "r": "じゅんび",
+    "m": "preparation",
+    "x": "準備はできましたか。",
+    "y": "Are you ready?",
+    "k": "じゅんびはできましたか。"
+   },
+   {
+    "w": "故障",
+    "r": "こしょう",
+    "m": "breakdown, fault",
+    "x": "機械が故障しました。",
+    "y": "The machine broke down.",
+    "k": "きかいがこしょうしました。"
+   }
+  ]
+ },
+ {
+  "name": "Drawings and measurement",
+  "ja": "図面と測定",
+  "blurb": "Read a drawing without guessing.",
+  "words": [
+   {
+    "w": "図面",
+    "r": "ずめん",
+    "m": "technical drawing",
+    "x": "図面を見ながら説明します。",
+    "y": "I'll explain while looking at the drawing.",
+    "k": "ずめんをみながらせつめいします。"
+   },
+   {
+    "w": "寸法",
+    "r": "すんぽう",
+    "m": "dimension",
+    "x": "この寸法は間違っていませんか。",
+    "y": "Isn't this dimension wrong?",
+    "k": "このすんぽうはまちがっていませんか。"
+   },
+   {
+    "w": "公差",
+    "r": "こうさ",
+    "m": "tolerance",
+    "x": "公差は±0.05ミリです。",
+    "y": "The tolerance is ±0.05 mm.",
+    "k": "こうさは±0.05ミリです。"
+   },
+   {
+    "w": "外径",
+    "r": "がいけい",
+    "m": "outer diameter",
+    "x": "外径を測ってください。",
+    "y": "Please measure the outer diameter.",
+    "k": "がいけいをはかってください。"
+   },
+   {
+    "w": "内径",
+    "r": "ないけい",
+    "m": "inner diameter",
+    "x": "内径は20ミリです。",
+    "y": "The inner diameter is 20 mm.",
+    "k": "ないけいは20ミリです。"
+   },
+   {
+    "w": "板厚",
+    "r": "いたあつ",
+    "m": "plate thickness",
+    "x": "板厚を2ミリに変更しました。",
+    "y": "We changed the plate thickness to 2 mm.",
+    "k": "いたあつを2ミリにへんこうしました。"
+   },
+   {
+    "w": "表面粗さ",
+    "r": "ひょうめんあらさ",
+    "m": "surface roughness",
+    "x": "表面粗さの指示がありません。",
+    "y": "There is no surface roughness specified.",
+    "k": "ひょうめんあらさのしじがありません。"
+   },
+   {
+    "w": "面取り",
+    "r": "めんとり",
+    "m": "chamfer",
+    "x": "角は面取りしてください。",
+    "y": "Please chamfer the corners.",
+    "k": "かどはめんとりしてください。"
+   },
+   {
+    "w": "断面図",
+    "r": "だんめんず",
+    "m": "cross-section view",
+    "x": "断面図を追加したほうがいいです。",
+    "y": "It would be better to add a cross-section view.",
+    "k": "だんめんずをついかしたほうがいいです。"
+   },
+   {
+    "w": "尺度",
+    "r": "しゃくど",
+    "m": "scale (of a drawing)",
+    "x": "尺度は1対2です。",
+    "y": "The scale is 1:2.",
+    "k": "しゃくどは1たい2です。"
+   },
+   {
+    "w": "単位",
+    "r": "たんい",
+    "m": "unit",
+    "x": "単位を必ず書いてください。",
+    "y": "Always write the units.",
+    "k": "たんいをかならずかいてください。"
+   },
+   {
+    "w": "測定",
+    "r": "そくてい",
+    "m": "measurement",
+    "x": "測定は三回行いました。",
+    "y": "We took the measurement three times.",
+    "k": "そくていはさんかいおこないました。"
+   },
+   {
+    "w": "誤差",
+    "r": "ごさ",
+    "m": "error, deviation",
+    "x": "誤差は1パーセント以内です。",
+    "y": "The error is within 1 percent.",
+    "k": "ごさは1パーセントいないです。"
+   },
+   {
+    "w": "精度",
+    "r": "せいど",
+    "m": "accuracy, precision",
+    "x": "もっと高い精度が必要です。",
+    "y": "We need higher accuracy.",
+    "k": "もっとたかいせいどがひつようです。"
+   },
+   {
+    "w": "部品",
+    "r": "ぶひん",
+    "m": "part, component",
+    "x": "部品が一つ足りません。",
+    "y": "One part is missing.",
+    "k": "ぶひんがひとつたりません。"
+   },
+   {
+    "w": "材質",
+    "r": "ざいしつ",
+    "m": "material (of a part)",
+    "x": "材質は何ですか。",
+    "y": "What material is it?",
+    "k": "ざいしつはなんですか。"
+   },
+   {
+    "w": "溶接",
+    "r": "ようせつ",
+    "m": "welding",
+    "x": "ここは溶接で固定します。",
+    "y": "We fix this by welding.",
+    "k": "ここはようせつでこていします。"
+   },
+   {
+    "w": "加工",
+    "r": "かこう",
+    "m": "machining, processing",
+    "x": "この形は加工が難しいです。",
+    "y": "This shape is hard to machine.",
+    "k": "このかたちはかこうがむずかしいです。"
+   },
+   {
+    "w": "組立",
+    "r": "くみたて",
+    "m": "assembly",
+    "x": "組立の順番を確認しましょう。",
+    "y": "Let's check the assembly order.",
+    "k": "くみたてのじゅんばんをかくにんしましょう。"
+   },
+   {
+    "w": "仕様書",
+    "r": "しようしょ",
+    "m": "specification document",
+    "x": "仕様書に書いてあります。",
+    "y": "It's written in the specification.",
+    "k": "しようしょにかいてあります。"
+   }
+  ],
+  "level": "N3"
+ },
+ {
+  "name": "Materials and structures",
+  "ja": "材料と構造",
+  "blurb": "Talk about loads, stress and why it broke.",
+  "words": [
+   {
+    "w": "応力",
+    "r": "おうりょく",
+    "m": "stress",
+    "x": "応力がここに集中しています。",
+    "y": "The stress is concentrated here.",
+    "k": "おうりょくがここにしゅうちゅうしています。"
+   },
+   {
+    "w": "ひずみ",
+    "r": "ひずみ",
+    "m": "strain",
+    "x": "ひずみゲージを貼りました。",
+    "y": "I attached a strain gauge.",
+    "k": "ひずみゲージをはりました。"
+   },
+   {
+    "w": "荷重",
+    "r": "かじゅう",
+    "m": "load",
+    "x": "最大荷重を計算してください。",
+    "y": "Please calculate the maximum load.",
+    "k": "さいだいかじゅうをけいさんしてください。"
+   },
+   {
+    "w": "強度",
+    "r": "きょうど",
+    "m": "strength",
+    "x": "強度が足りないと思います。",
+    "y": "I think the strength is insufficient.",
+    "k": "きょうどがたりないとおもいます。"
+   },
+   {
+    "w": "剛性",
+    "r": "ごうせい",
+    "m": "stiffness",
+    "x": "剛性を上げると重くなります。",
+    "y": "Raising the stiffness makes it heavier.",
+    "k": "ごうせいをあげるとおもくなります。"
+   },
+   {
+    "w": "安全率",
+    "r": "あんぜんりつ",
+    "m": "safety factor",
+    "x": "安全率は1.5とします。",
+    "y": "We'll take a safety factor of 1.5.",
+    "k": "あんぜんりつは1.5とします。"
+   },
+   {
+    "w": "曲げ",
+    "r": "まげ",
+    "m": "bending",
+    "x": "曲げ試験を行います。",
+    "y": "We'll carry out a bending test.",
+    "k": "まげしけんをおこないます。"
+   },
+   {
+    "w": "引張",
+    "r": "ひっぱり",
+    "m": "tension",
+    "x": "引張強度を調べました。",
+    "y": "I looked up the tensile strength.",
+    "k": "ひっぱりきょうどをしらべました。"
+   },
+   {
+    "w": "圧縮",
+    "r": "あっしゅく",
+    "m": "compression",
+    "x": "圧縮の力がかかります。",
+    "y": "A compressive force acts on it.",
+    "k": "あっしゅくのちからがかかります。"
+   },
+   {
+    "w": "座屈",
+    "r": "ざくつ",
+    "m": "buckling",
+    "x": "薄い板は座屈しやすいです。",
+    "y": "Thin plates buckle easily.",
+    "k": "うすいいたはざくつしやすいです。"
+   },
+   {
+    "w": "疲労",
+    "r": "ひろう",
+    "m": "fatigue",
+    "x": "疲労による破壊です。",
+    "y": "It's a fatigue failure.",
+    "k": "ひろうによるはかいです。"
+   },
+   {
+    "w": "亀裂",
+    "r": "きれつ",
+    "m": "crack",
+    "x": "小さな亀裂が見つかりました。",
+    "y": "A small crack was found.",
+    "k": "ちいさなきれつがみつかりました。"
+   },
+   {
+    "w": "変形",
+    "r": "へんけい",
+    "m": "deformation",
+    "x": "変形はほとんどありません。",
+    "y": "There is almost no deformation.",
+    "k": "へんけいはほとんどありません。"
+   },
+   {
+    "w": "振動",
+    "r": "しんどう",
+    "m": "vibration",
+    "x": "振動が大きすぎます。",
+    "y": "The vibration is too large.",
+    "k": "しんどうがおおきすぎます。"
+   },
+   {
+    "w": "共振",
+    "r": "きょうしん",
+    "m": "resonance",
+    "x": "共振を避ける必要があります。",
+    "y": "We need to avoid resonance.",
+    "k": "きょうしんをさけるひつようがあります。"
+   },
+   {
+    "w": "軽量化",
+    "r": "けいりょうか",
+    "m": "weight reduction",
+    "x": "軽量化が一番の課題です。",
+    "y": "Weight reduction is the main challenge.",
+    "k": "けいりょうかがいちばんのかだいです。"
+   },
+   {
+    "w": "複合材料",
+    "r": "ふくごうざいりょう",
+    "m": "composite material",
+    "x": "翼に複合材料を使います。",
+    "y": "We use composite material for the wing.",
+    "k": "つばさにふくごうざいりょうをつかいます。"
+   },
+   {
+    "w": "合金",
+    "r": "ごうきん",
+    "m": "alloy",
+    "x": "アルミ合金で作りました。",
+    "y": "We made it from an aluminium alloy.",
+    "k": "アルミごうきんでつくりました。"
+   },
+   {
+    "w": "解析",
+    "r": "かいせき",
+    "m": "analysis",
+    "x": "解析の結果を報告します。",
+    "y": "I'll report the results of the analysis.",
+    "k": "かいせきのけっかをほうこくします。"
+   },
+   {
+    "w": "境界条件",
+    "r": "きょうかいじょうけん",
+    "m": "boundary condition",
+    "x": "境界条件を見直しましょう。",
+    "y": "Let's review the boundary conditions.",
+    "k": "きょうかいじょうけんをみなおしましょう。"
+   }
+  ],
+  "level": "N3"
+ },
+ {
+  "name": "Fluids, heat and propulsion",
+  "ja": "流体・熱・推進",
+  "blurb": "From wind tunnel to rocket engine.",
+  "words": [
+   {
+    "w": "流体",
+    "r": "りゅうたい",
+    "m": "fluid",
+    "x": "流体の速度を求めます。",
+    "y": "We find the velocity of the fluid.",
+    "k": "りゅうたいのそくどをもとめます。"
+   },
+   {
+    "w": "圧力",
+    "r": "あつりょく",
+    "m": "pressure",
+    "x": "圧力が急に下がりました。",
+    "y": "The pressure suddenly dropped.",
+    "k": "あつりょくがきゅうにさがりました。"
+   },
+   {
+    "w": "流れ",
+    "r": "ながれ",
+    "m": "flow",
+    "x": "流れが壁からはがれています。",
+    "y": "The flow is separating from the wall.",
+    "k": "ながれがかべからはがれています。"
+   },
+   {
+    "w": "揚力",
+    "r": "ようりょく",
+    "m": "lift",
+    "x": "揚力は速度の二乗に比例します。",
+    "y": "Lift is proportional to the square of speed.",
+    "k": "ようりょくはそくどのにじょうにひれいします。"
+   },
+   {
+    "w": "抗力",
+    "r": "こうりょく",
+    "m": "drag",
+    "x": "抗力を減らしたいです。",
+    "y": "We want to reduce drag.",
+    "k": "こうりょくをへらしたいです。"
+   },
+   {
+    "w": "層流",
+    "r": "そうりゅう",
+    "m": "laminar flow",
+    "x": "この範囲は層流です。",
+    "y": "The flow is laminar in this range.",
+    "k": "このはんいはそうりゅうです。"
+   },
+   {
+    "w": "乱流",
+    "r": "らんりゅう",
+    "m": "turbulent flow",
+    "x": "乱流モデルは何を使いましたか。",
+    "y": "Which turbulence model did you use?",
+    "k": "らんりゅうモデルはなにをつかいましたか。"
+   },
+   {
+    "w": "境界層",
+    "r": "きょうかいそう",
+    "m": "boundary layer",
+    "x": "境界層が厚くなっています。",
+    "y": "The boundary layer is getting thicker.",
+    "k": "きょうかいそうがあつくなっています。"
+   },
+   {
+    "w": "衝撃波",
+    "r": "しょうげきは",
+    "m": "shock wave",
+    "x": "衝撃波が発生します。",
+    "y": "A shock wave forms.",
+    "k": "しょうげきはがはっせいします。"
+   },
+   {
+    "w": "風洞",
+    "r": "ふうどう",
+    "m": "wind tunnel",
+    "x": "風洞で実験しました。",
+    "y": "We tested it in a wind tunnel.",
+    "k": "ふうどうでじっけんしました。"
+   },
+   {
+    "w": "温度",
+    "r": "おんど",
+    "m": "temperature",
+    "x": "温度が上がり続けています。",
+    "y": "The temperature keeps rising.",
+    "k": "おんどがあがりつづけています。"
+   },
+   {
+    "w": "熱伝達",
+    "r": "ねつでんたつ",
+    "m": "heat transfer",
+    "x": "熱伝達を考慮していません。",
+    "y": "We haven't taken heat transfer into account.",
+    "k": "ねつでんたつをこうりょしていません。"
+   },
+   {
+    "w": "冷却",
+    "r": "れいきゃく",
+    "m": "cooling",
+    "x": "冷却が間に合いません。",
+    "y": "The cooling can't keep up.",
+    "k": "れいきゃくがまにあいません。"
+   },
+   {
+    "w": "燃焼",
+    "r": "ねんしょう",
+    "m": "combustion",
+    "x": "燃焼時間は三秒です。",
+    "y": "The burn time is three seconds.",
+    "k": "ねんしょうじかんはさんびょうです。"
+   },
+   {
+    "w": "燃料",
+    "r": "ねんりょう",
+    "m": "fuel",
+    "x": "燃料はパラフィンです。",
+    "y": "The fuel is paraffin.",
+    "k": "ねんりょうはパラフィンです。"
+   },
+   {
+    "w": "酸化剤",
+    "r": "さんかざい",
+    "m": "oxidiser",
+    "x": "酸化剤のタンクを点検します。",
+    "y": "We'll inspect the oxidiser tank.",
+    "k": "さんかざいのタンクをてんけんします。"
+   },
+   {
+    "w": "推力",
+    "r": "すいりょく",
+    "m": "thrust",
+    "x": "推力を測定しました。",
+    "y": "We measured the thrust.",
+    "k": "すいりょくをそくていしました。"
+   },
+   {
+    "w": "噴射",
+    "r": "ふんしゃ",
+    "m": "injection, jet",
+    "x": "噴射の圧力を調整します。",
+    "y": "We'll adjust the injection pressure.",
+    "k": "ふんしゃのあつりょくをちょうせいします。"
+   },
+   {
+    "w": "漏れ",
+    "r": "もれ",
+    "m": "leak",
+    "x": "漏れがないか確認してください。",
+    "y": "Please check that there are no leaks.",
+    "k": "もれがないかかくにんしてください。"
+   },
+   {
+    "w": "効率",
+    "r": "こうりつ",
+    "m": "efficiency",
+    "x": "効率が少し良くなりました。",
+    "y": "The efficiency improved slightly.",
+    "k": "こうりつがすこしよくなりました。"
+   }
+  ],
+  "level": "N3"
+ },
+ {
+  "name": "Control and electronics",
+  "ja": "制御と電子",
+  "blurb": "Sensors, code, and the thing that won't stop shaking.",
+  "words": [
+   {
+    "w": "制御",
+    "r": "せいぎょ",
+    "m": "control",
+    "x": "姿勢を制御します。",
+    "y": "We control the attitude.",
+    "k": "しせいをせいぎょします。"
+   },
+   {
+    "w": "姿勢",
+    "r": "しせい",
+    "m": "attitude, orientation",
+    "x": "衛星の姿勢が乱れました。",
+    "y": "The satellite's attitude was disturbed.",
+    "k": "えいせいのしせいがみだれました。"
+   },
+   {
+    "w": "誘導",
+    "r": "ゆうどう",
+    "m": "guidance",
+    "x": "誘導と制御を担当しています。",
+    "y": "I'm in charge of guidance and control.",
+    "k": "ゆうどうとせいぎょをたんとうしています。"
+   },
+   {
+    "w": "航法",
+    "r": "こうほう",
+    "m": "navigation",
+    "x": "航法の誤差が大きいです。",
+    "y": "The navigation error is large.",
+    "k": "こうほうのごさがおおきいです。"
+   },
+   {
+    "w": "回路",
+    "r": "かいろ",
+    "m": "circuit",
+    "x": "回路図を見せてください。",
+    "y": "Please show me the circuit diagram.",
+    "k": "かいろずをみせてください。"
+   },
+   {
+    "w": "電圧",
+    "r": "でんあつ",
+    "m": "voltage",
+    "x": "電圧が低すぎます。",
+    "y": "The voltage is too low.",
+    "k": "でんあつがひくすぎます。"
+   },
+   {
+    "w": "電流",
+    "r": "でんりゅう",
+    "m": "current",
+    "x": "電流を測ってみましょう。",
+    "y": "Let's try measuring the current.",
+    "k": "でんりゅうをはかってみましょう。"
+   },
+   {
+    "w": "抵抗",
+    "r": "ていこう",
+    "m": "resistance, resistor",
+    "x": "抵抗を交換しました。",
+    "y": "I replaced the resistor.",
+    "k": "ていこうをこうかんしました。"
+   },
+   {
+    "w": "基板",
+    "r": "きばん",
+    "m": "circuit board",
+    "x": "基板が熱くなっています。",
+    "y": "The circuit board is getting hot.",
+    "k": "きばんがあつくなっています。"
+   },
+   {
+    "w": "配線",
+    "r": "はいせん",
+    "m": "wiring",
+    "x": "配線を間違えました。",
+    "y": "I got the wiring wrong.",
+    "k": "はいせんをまちがえました。"
+   },
+   {
+    "w": "信号",
+    "r": "しんごう",
+    "m": "signal",
+    "x": "信号にノイズがあります。",
+    "y": "There is noise in the signal.",
+    "k": "しんごうにノイズがあります。"
+   },
+   {
+    "w": "通信",
+    "r": "つうしん",
+    "m": "communication (link)",
+    "x": "通信が切れました。",
+    "y": "The link was lost.",
+    "k": "つうしんがきれました。"
+   },
+   {
+    "w": "入力",
+    "r": "にゅうりょく",
+    "m": "input",
+    "x": "入力の値を確認します。",
+    "y": "I'll check the input values.",
+    "k": "にゅうりょくのあたいをかくにんします。"
+   },
+   {
+    "w": "出力",
+    "r": "しゅつりょく",
+    "m": "output, power",
+    "x": "出力が安定しません。",
+    "y": "The output isn't stable.",
+    "k": "しゅつりょくがあんていしません。"
+   },
+   {
+    "w": "応答",
+    "r": "おうとう",
+    "m": "response",
+    "x": "応答が遅いです。",
+    "y": "The response is slow.",
+    "k": "おうとうがおそいです。"
+   },
+   {
+    "w": "安定性",
+    "r": "あんていせい",
+    "m": "stability",
+    "x": "安定性を証明しました。",
+    "y": "We proved the stability.",
+    "k": "あんていせいをしょうめいしました。"
+   },
+   {
+    "w": "外乱",
+    "r": "がいらん",
+    "m": "disturbance",
+    "x": "外乱に強い制御です。",
+    "y": "It's a control that is robust to disturbances.",
+    "k": "がいらんにつよいせいぎょです。"
+   },
+   {
+    "w": "検出",
+    "r": "けんしゅつ",
+    "m": "detection",
+    "x": "異常を検出しました。",
+    "y": "It detected an anomaly.",
+    "k": "いじょうをけんしゅつしました。"
+   },
+   {
+    "w": "動作確認",
+    "r": "どうさかくにん",
+    "m": "operation check",
+    "x": "動作確認は終わりました。",
+    "y": "The operation check is finished.",
+    "k": "どうさかくにんはおわりました。"
+   },
+   {
+    "w": "不具合",
+    "r": "ふぐあい",
+    "m": "defect, malfunction",
+    "x": "不具合の原因を調べています。",
+    "y": "We're looking into the cause of the malfunction.",
+    "k": "ふぐあいのげんいんをしらべています。"
+   }
+  ],
+  "level": "N3"
+ },
+ {
+  "name": "Space and the workplace",
+  "ja": "宇宙と職場",
+  "blurb": "Launch day, meetings and reports.",
+  "words": [
+   {
+    "w": "衛星",
+    "r": "えいせい",
+    "m": "satellite",
+    "x": "衛星は来年打ち上げられます。",
+    "y": "The satellite will be launched next year.",
+    "k": "えいせいはらいねんうちあげられます。"
+   },
+   {
+    "w": "軌道",
+    "r": "きどう",
+    "m": "orbit, trajectory",
+    "x": "軌道に入りました。",
+    "y": "It has entered orbit.",
+    "k": "きどうにはいりました。"
+   },
+   {
+    "w": "打ち上げ",
+    "r": "うちあげ",
+    "m": "launch",
+    "x": "打ち上げは延期になりました。",
+    "y": "The launch was postponed.",
+    "k": "うちあげはえんきになりました。"
+   },
+   {
+    "w": "探査機",
+    "r": "たんさき",
+    "m": "probe, explorer",
+    "x": "探査機から写真が届きました。",
+    "y": "A photo arrived from the probe.",
+    "k": "たんさきからしゃしんがとどきました。"
+   },
+   {
+    "w": "宇宙ごみ",
+    "r": "うちゅうごみ",
+    "m": "space debris",
+    "x": "宇宙ごみが増えています。",
+    "y": "Space debris is increasing.",
+    "k": "うちゅうごみがふえています。"
+   },
+   {
+    "w": "報告",
+    "r": "ほうこく",
+    "m": "report",
+    "x": "結果を報告してください。",
+    "y": "Please report the results.",
+    "k": "けっかをほうこくしてください。"
+   },
+   {
+    "w": "連絡",
+    "r": "れんらく",
+    "m": "contact, notice",
+    "x": "遅れるときは連絡してください。",
+    "y": "Let us know when you're running late.",
+    "k": "おくれるときはれんらくしてください。"
+   },
+   {
+    "w": "相談",
+    "r": "そうだん",
+    "m": "consultation",
+    "x": "少し相談してもいいですか。",
+    "y": "Could I ask your advice for a moment?",
+    "k": "すこしそうだんしてもいいですか。"
+   },
+   {
+    "w": "会議",
+    "r": "かいぎ",
+    "m": "meeting",
+    "x": "会議は三時からです。",
+    "y": "The meeting is from three o'clock.",
+    "k": "かいぎはさんじからです。"
+   },
+   {
+    "w": "資料",
+    "r": "しりょう",
+    "m": "document, handout",
+    "x": "資料を配ります。",
+    "y": "I'll hand out the documents.",
+    "k": "しりょうをくばります。"
+   },
+   {
+    "w": "納期",
+    "r": "のうき",
+    "m": "delivery deadline",
+    "x": "納期に間に合いますか。",
+    "y": "Will we make the deadline?",
+    "k": "のうきにまにあいますか。"
+   },
+   {
+    "w": "予算",
+    "r": "よさん",
+    "m": "budget",
+    "x": "予算を超えそうです。",
+    "y": "It looks like we'll go over budget.",
+    "k": "よさんをこえそうです。"
+   },
+   {
+    "w": "設計",
+    "r": "せっけい",
+    "m": "design",
+    "x": "設計を一から見直します。",
+    "y": "We'll review the design from scratch.",
+    "k": "せっけいをいちからみなおします。"
+   },
+   {
+    "w": "試験",
+    "r": "しけん",
+    "m": "test",
+    "x": "試験は成功しました。",
+    "y": "The test was successful.",
+    "k": "しけんはせいこうしました。"
+   },
+   {
+    "w": "検査",
+    "r": "けんさ",
+    "m": "inspection",
+    "x": "検査に合格しました。",
+    "y": "It passed inspection.",
+    "k": "けんさにごうかくしました。"
+   },
+   {
+    "w": "品質",
+    "r": "ひんしつ",
+    "m": "quality",
+    "x": "品質を最優先にします。",
+    "y": "We put quality first.",
+    "k": "ひんしつをさいゆうせんにします。"
+   },
+   {
+    "w": "改善",
+    "r": "かいぜん",
+    "m": "improvement",
+    "x": "改善点を三つ提案します。",
+    "y": "I'll suggest three points to improve.",
+    "k": "かいぜんてんをみっつていあんします。"
+   },
+   {
+    "w": "課題",
+    "r": "かだい",
+    "m": "issue, challenge",
+    "x": "次の課題を決めましょう。",
+    "y": "Let's decide on the next issue to tackle.",
+    "k": "つぎのかだいをきめましょう。"
+   },
+   {
+    "w": "手順",
+    "r": "てじゅん",
+    "m": "procedure",
+    "x": "手順どおりに進めてください。",
+    "y": "Please proceed according to the procedure.",
+    "k": "てじゅんどおりにすすめてください。"
+   },
+   {
+    "w": "担当者",
+    "r": "たんとうしゃ",
+    "m": "person in charge",
+    "x": "担当者に聞いてみます。",
+    "y": "I'll ask the person in charge.",
+    "k": "たんとうしゃにきいてみます。"
+   }
+  ],
+  "level": "N3"
+ }
+]

@@ -1,0 +1,45 @@
+# Builds the site and publishes it to GitHub Pages.
+name: Deploy static content to Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *" # daily, so posts with a future date appear on their day
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Keep the free comments database awake
+        continue-on-error: true
+        run: |
+          URL=$(jq -r .url src/_data/comments.json); KEY=$(jq -r .key src/_data/comments.json)
+          if [ -n "$URL" ]; then curl -fsS "${URL%/}/rest/v1/comments?select=id&limit=1" -H "apikey: $KEY"; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

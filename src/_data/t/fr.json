@@ -1,0 +1,91 @@
+{
+ "name": "Français",
+ "locale": "fr-FR",
+ "dir": "ltr",
+ "nav": {
+  "projects": "Projets",
+  "about": "À propos",
+  "blog": "Blog",
+  "lab": "Labo",
+  "languages": "Langues",
+  "skip": "Aller au contenu",
+  "course": "Kanjinaut"
+ },
+ "home": {
+  "title": "J'apprends à arrêter un satellite qui tournoie",
+  "intro": "Je suis Zyad El Aouad, étudiant en génie aérospatial à Madrid. J'étudie le guidage et le contrôle qui pourraient permettre à un engin spatial d'en attraper un autre qui tournoie sans contrôle.",
+  "kick": "Le faire tournoyer",
+  "controller": "Contrôleur",
+  "spin": "Rotation",
+  "error": "Écart à la cible",
+  "canvas": "Un satellite dessiné à l'encre. Faites-le glisser pour le faire tourner.",
+  "note": "Faites glisser le satellite, ou coupez d'abord le contrôleur. Le mouvement est une vraie simulation, avec le type de loi de commande que j'ai présenté aux Clean Space Days de l'ESA. Dans les mangas, グルグル est le bruit de ce qui tourne et ピタッ celui d'un arrêt net.",
+  "projects": "Ce que j'ai construit, simulé et lancé",
+  "allProjects": "Voir tous les projets",
+  "aboutTitle": "Deux clubs de fusées, aux deux bouts du monde",
+  "aboutLink": "En savoir plus sur moi",
+  "blogTitle": "Derniers articles",
+  "blogLink": "Lire le blog",
+  "course": {
+   "title": "Parlez-vous ingénieur en japonais ?",
+   "text": "Apprenez 120 mots pour l'atelier, les plans, les circuits et les réunions. Gratuit, dès le niveau JLPT N5, en anglais.",
+   "link": "Essayer l'application"
+  }
+ },
+ "projects": {
+  "title": "Projets",
+  "intro": "Fusées, satellites et avions, issus de clubs universitaires, de cours et de conférences."
+ },
+ "about": {
+  "title": "À propos de moi",
+  "p": [
+   "J'ai grandi au Maroc et j'étudie le génie aérospatial à l'Universidad Europea de Madrid, où je serai diplômé en 2028. Ce qui me passionne le plus, c'est le guidage, la navigation et le contrôle, et surtout le retrait des débris spatiaux.",
+   "J'ai passé mon année d'échange à l'université de Kyushu, à Fukuoka. J'y ai rejoint le club de fusées Planet Q, participé au lancement d'une fusée hybride, concouru avec une équipe de Kyushu à l'externship de Boeing et servi des banquets en japonais formel au Ritz-Carlton.",
+   "De retour en Espagne, je dirige l'avionique et le logiciel de la fusée EuRoC de Team Zenit et je travaille sur le contrôle d'attitude de S-ART, un satellite étudiant. En 2026, j'ai présenté mes recherches sur les débris à l'ESA, participé au lancement d'une fusée depuis l'aéroport de Teruel et fait voler un CubeSat sous ballon pendant l'éclipse solaire d'août.",
+   "Je travaille en anglais, français, arabe, espagnol et japonais, et j'apprends le chinois. C'est au Japon que je veux faire mon master, puis ma carrière."
+  ],
+  "timeline": "Mon parcours",
+  "photos": "Photos",
+  "principle": "C'est quand on se croit maître qu'on s'écrase.",
+  "principleText": "La physique se moque de l'ego. Chaque simulation ratée est une leçon, alors j'essaie de rester étudiant. C'est ce que j'entends par BeWinnerEngineer.",
+  "cv": "Télécharger mon CV (PDF, en anglais)"
+ },
+ "blog": {
+  "title": "Blog",
+  "intro": "Des notes sur les engins spatiaux, les études au Japon, les langues et ce que j'apprends en ce moment.",
+  "empty": "Pas encore d'article. Revenez bientôt.",
+  "back": "Tous les articles",
+  "feed": "Flux RSS"
+ },
+ "comments": {
+  "title": "Commentaires",
+  "none": "Pas encore de commentaire. Écrivez le premier.",
+  "name": "Votre nom",
+  "message": "Votre commentaire",
+  "send": "Publier le commentaire",
+  "sent": "Commentaire envoyé. Il apparaîtra ici une fois approuvé par Zyad.",
+  "error": "Votre commentaire n'a pas été envoyé. Vérifiez votre connexion et réessayez.",
+  "load": "Impossible de charger les commentaires. Rechargez la page pour réessayer.",
+  "off": "Les commentaires ne sont pas encore ouverts. Vous pouvez m'écrire par e-mail.",
+  "note": "Votre nom et votre commentaire seront publics. Ni compte ni e-mail nécessaires."
+ },
+ "lab": {
+  "title": "Labo d'attitude",
+  "intro": "Réglez un contrôleur à mode glissant et voyez s'il arrive encore à arrêter le satellite. Tout se passe dans votre navigateur.",
+  "reset": "Réinitialiser",
+  "lambda": "Pente de la surface",
+  "K": "Gain d'atteinte",
+  "phi": "Couche limite",
+  "tmax": "Couple maximal",
+  "extra": "Masse capturée inconnue",
+  "extraHelp": "Une inertie que le contrôleur ignore, comme un débris qu'il vient d'attraper.",
+  "plots": "30 dernières secondes",
+  "torque": "Couple",
+  "howTitle": "Ce que vous voyez",
+  "how": "Le satellite pèse environ 25 kg. Le contrôleur réunit la vitesse de rotation et l'erreur de pointage en un seul nombre, la surface de glissement, et pousse jusqu'à ce qu'il soit nul. Le satellite glisse alors vers sa cible. Avec une couche limite très fine, le couple se met à vibrer. Avec une masse inconnue, l'arrêt prend plus de temps."
+ },
+ "footer": {
+  "contact": "Me contacter",
+  "text": "Pour un projet, un stage, de la recherche, ou simplement parler de fusées."
+ }
+}

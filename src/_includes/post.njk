@@ -1,0 +1,29 @@
+---
+layout: base.njk
+key: post
+path: blog/
+---
+{% set L = t[lang] %}
+<article class="white top"><div class="wrap read">
+  <p><a href="{{ lang | root }}blog/">{{ L.blog.back }}</a></p>
+  <h1 dir="auto">{{ title }}</h1>
+  <p class="when"><time datetime="{{ page.date | iso }}">{{ page.date | day(L.locale) }}</time></p>
+  {% if cover %}<img class="hero" src="{{ cover }}" alt="">{% endif %}
+  <div class="prose" dir="auto">{{ content | safe }}</div>
+</div></article>
+<section class="pale"><div class="wrap read" id="comments" data-slug="{{ page.fileSlug }}" data-locale="{{ L.locale }}">
+  <h2>{{ L.comments.title }}</h2>
+  {% if comments.url and comments.key %}
+  <div class="thread" aria-live="polite"></div>
+  <form>
+    <label>{{ L.comments.name }}<input name="author" required maxlength="60" autocomplete="name"></label>
+    <label>{{ L.comments.message }}<textarea name="body" required maxlength="2000" rows="5"></textarea></label>
+    <label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="hint">{{ L.comments.note }}</p>
+    <button class="btn">{{ L.comments.send }}</button>
+    <p class="status" role="status"></p>
+  </form>
+  <script type="application/json" id="comments-config">{{ { url: comments.url, key: comments.key, text: L.comments } | json | safe }}</script>
+  <script type="module" src="/js/comments.js"></script>
+  {% else %}<p>{{ L.comments.off }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+</div></section>

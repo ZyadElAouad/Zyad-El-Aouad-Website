@@ -1,0 +1,56 @@
+---
+pagination: { data: langs, size: 1, alias: lang }
+permalink: "{{ lang | root }}index.html"
+layout: base.njk
+key: home
+path: ""
+eleventyComputed:
+  title: "Zyad El Aouad"
+  description: "{{ t[lang].home.intro }}"
+---
+{% from "art.njk" import art %}{% set L = t[lang] %}{% set R = lang | root %}
+<section class="cover">
+  <div class="stage" data-stage="hero">
+    <canvas role="img" aria-label="{{ L.home.canvas }}"></canvas>
+    <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p>
+    <p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p>
+  </div>
+  <div class="lead">
+    <h1>{{ L.home.title }}</h1>
+    <p>{{ L.home.intro }}</p>
+    <div class="controls">
+      <button type="button" class="btn" data-kick>{{ L.home.kick }}</button>
+      <label class="switch"><input type="checkbox" data-on checked><span>{{ L.home.controller }}</span></label>
+      <dl><div><dt>{{ L.home.spin }}</dt><dd data-spin dir="ltr">0°/s</dd></div><div><dt>{{ L.home.error }}</dt><dd data-error dir="ltr">0°</dd></div></dl>
+    </div>
+    <p class="note">{{ L.home.note }}</p>
+  </div>
+</section>
+<section class="white">
+  <div class="wrap">
+    <h2>{{ L.home.projects }}</h2>
+    <div class="page">{% for p in projects %}
+      <a class="panel p{{ loop.index }}" href="{{ R }}projects/#{{ p.id }}">{% if p.photo %}<img src="{{ p.photo }}" alt="" loading="lazy">{% else %}{{ art(p.art) }}{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
+    </div>
+    <p><a class="more" href="{{ R }}projects/">{{ L.home.allProjects }}</a></p>
+  </div>
+</section>
+<section class="pale">
+  <div class="wrap split">
+    <img class="print" src="/images/portrait.jpg" alt="Zyad El Aouad" width="900" height="1200" loading="lazy">
+    <div><h2>{{ L.home.aboutTitle }}</h2><p>{{ L.about.p[1] }}</p><p>{{ L.about.p[2] }}</p><p><a class="more" href="{{ R }}about/">{{ L.home.aboutLink }}</a></p></div>
+  </div>
+</section>
+<section class="hot">
+  <div class="wrap promo">
+    <div><h2>{{ L.home.course.title }}</h2><p class="big">{{ L.home.course.text }}</p><p><a class="btn" href="/kanjinaut/">{{ L.home.course.link }}</a></p></div>
+    <div class="deck" aria-hidden="true" lang="ja" dir="ltr"><span>図面</span><span>応力</span><span>推力</span></div>
+  </div>
+</section>
+<section class="white">
+  <div class="wrap">
+    <h2>{{ L.home.blogTitle }}</h2>
+    {% set list = collections.posts | head(3) %}{% include "postlist.njk" %}
+    <p><a class="more" href="{{ R }}blog/">{{ L.home.blogLink }}</a></p>
+  </div>
+</section>

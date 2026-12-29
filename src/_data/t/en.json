@@ -1,0 +1,91 @@
+{
+ "name": "English",
+ "locale": "en-GB",
+ "dir": "ltr",
+ "nav": {
+  "projects": "Projects",
+  "about": "About",
+  "blog": "Blog",
+  "lab": "Lab",
+  "languages": "Languages",
+  "skip": "Skip to content",
+  "course": "Kanjinaut"
+ },
+ "home": {
+  "title": "Learning how to stop a tumbling satellite",
+  "intro": "I'm Zyad El Aouad, an aerospace engineering student in Madrid. I'm studying the guidance and control that could let one spacecraft catch another that is spinning out of control.",
+  "kick": "Make it tumble",
+  "controller": "Controller",
+  "spin": "Spin",
+  "error": "Off target",
+  "canvas": "A satellite drawn in ink. Drag it to spin it.",
+  "note": "Drag the satellite, or switch the controller off first. The motion is a real simulation, using the kind of control law I presented at ESA's Clean Space Days. グルグル is the manga sound of spinning, ピタッ of stopping dead.",
+  "projects": "Things I've built, simulated and launched",
+  "allProjects": "See all projects",
+  "aboutTitle": "Two rocket clubs, on two sides of the world",
+  "aboutLink": "More about me",
+  "blogTitle": "Latest from the blog",
+  "blogLink": "Read the blog",
+  "course": {
+   "title": "Do you speak engineer in Japanese?",
+   "text": "Learn 120 words for the factory floor, drawings, circuits and meetings. Free, from JLPT N5 up.",
+   "link": "Try the trainer"
+  }
+ },
+ "projects": {
+  "title": "Projects",
+  "intro": "Rockets, satellites and aircraft, from university clubs, coursework and conferences."
+ },
+ "about": {
+  "title": "About me",
+  "p": [
+   "I was raised in Morocco and study aerospace engineering at Universidad Europea de Madrid, graduating in 2028. What I care about most is guidance, navigation and control, and above all getting space debris out of orbit.",
+   "I spent my exchange year at Kyushu University in Fukuoka. I joined the Planet Q rocketry club, helped launch a hybrid rocket, worked with a Kyushu team in Boeing's externship competition, and served banquets in formal Japanese at the Ritz-Carlton.",
+   "Back in Spain I lead avionics and software for Team Zenit's EuRoC rocket and work on attitude control for S-ART, a student satellite. In 2026 I presented my debris research at ESA, helped launch a rocket from Teruel Airport, and flew a CubeSat on a balloon during the August solar eclipse.",
+   "I work in English, French, Arabic, Spanish and Japanese, and I'm learning Chinese. Japan is where I want to do my master's, and later, my job."
+  ],
+  "timeline": "The story so far",
+  "photos": "Photos",
+  "principle": "The moment you think you are the master is the moment you crash.",
+  "principleText": "Physics doesn't care about your ego. Every failed simulation is a lesson, so I try to stay a student. That is what I mean by BeWinnerEngineer.",
+  "cv": "Download my CV (PDF)"
+ },
+ "blog": {
+  "title": "Blog",
+  "intro": "Notes on spacecraft, studying in Japan, languages, and whatever I'm learning.",
+  "empty": "No posts yet. Come back soon.",
+  "back": "All posts",
+  "feed": "RSS feed"
+ },
+ "comments": {
+  "title": "Comments",
+  "none": "No comments yet. Write the first one.",
+  "name": "Your name",
+  "message": "Your comment",
+  "send": "Post comment",
+  "sent": "Comment sent. It appears here once Zyad has approved it.",
+  "error": "Your comment wasn't sent. Check your connection and try again.",
+  "load": "Comments couldn't be loaded. Reload the page to try again.",
+  "off": "Comments aren't open yet. You can email me instead.",
+  "note": "Your name and comment will be public. No account or email needed."
+ },
+ "lab": {
+  "title": "Attitude lab",
+  "intro": "Tune a sliding mode controller and see if it can still stop the satellite. Everything runs in your browser.",
+  "reset": "Reset settings",
+  "lambda": "Surface slope",
+  "K": "Reaching gain",
+  "phi": "Boundary layer",
+  "tmax": "Torque limit",
+  "extra": "Unknown captured mass",
+  "extraHelp": "Inertia the controller doesn't know about, like debris it has just grabbed.",
+  "plots": "Last 30 seconds",
+  "torque": "Torque",
+  "howTitle": "What you're looking at",
+  "how": "The satellite weighs about 25 kg. The controller combines its spin rate and pointing error into one number, the sliding surface, and pushes until that number is zero. Once it is, the satellite glides back to its target. Set the boundary layer very small and the torque starts to chatter. Add unknown mass and it takes longer to settle."
+ },
+ "footer": {
+  "contact": "Get in touch",
+  "text": "For projects, internships, research, or just to talk about rockets."
+ }
+}

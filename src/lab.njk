@@ -1,0 +1,32 @@
+---
+pagination: { data: langs, size: 1, alias: lang }
+permalink: "{{ lang | root }}lab/index.html"
+layout: base.njk
+key: lab
+path: "lab/"
+eleventyComputed:
+  title: "{{ t[lang].lab.title }}"
+  description: "{{ t[lang].lab.intro }}"
+---
+{% set L = t[lang] %}
+<section class="blue top"><div class="wrap">
+  <h1>{{ L.lab.title }}</h1><p class="big">{{ L.lab.intro }}</p>
+  <div class="bench">
+    <div class="stage" data-stage="lab"><canvas role="img" aria-label="{{ L.home.canvas }}"></canvas>
+      <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p><p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p></div>
+    <form class="dials" onsubmit="return false">
+      <div class="controls"><button type="button" class="btn" data-kick>{{ L.home.kick }}</button>
+        <label class="switch"><input type="checkbox" data-on checked><span>{{ L.home.controller }}</span></label></div>
+      {% for d in [["lambda",0.1,2,0.05,"1/s"],["K",0.01,0.2,0.01,"N·m"],["phi",0.002,0.3,0.002,"rad/s"],["tmax",0.01,0.3,0.01,"N·m"],["extra",0,2,0.1,"×"]] %}
+      <label class="dial"><span>{{ L.lab[d[0]] }}</span><output dir="ltr" data-unit="{{ d[4] }}"></output><input type="range" name="{{ d[0] }}" min="{{ d[1] }}" max="{{ d[2] }}" step="{{ d[3] }}">{% if d[0] == "extra" %}<small>{{ L.lab.extraHelp }}</small>{% endif %}</label>{% endfor %}
+      <button type="reset" class="more">{{ L.lab.reset }}</button>
+    </form>
+  </div>
+  <h2>{{ L.lab.plots }}</h2>
+  <div class="plots">
+    <figure><figcaption>{{ L.home.spin }} <b dir="ltr" data-spin></b></figcaption><canvas data-plot="spin"></canvas></figure>
+    <figure><figcaption>{{ L.home.error }} <b dir="ltr" data-error></b></figcaption><canvas data-plot="error"></canvas></figure>
+    <figure><figcaption>{{ L.lab.torque }} <b dir="ltr" data-torque></b></figcaption><canvas data-plot="torque"></canvas></figure>
+  </div>
+</div></section>
+<section class="white"><div class="wrap read"><h2>{{ L.lab.howTitle }}</h2><p>{{ L.lab.how }}</p></div></section>

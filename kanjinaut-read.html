@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanjinaut reader: turn Japanese text, PDFs and pages into flashcards | Zyad El Aouad</title>
+<meta name="description" content="Open a Japanese paper, web page or datasheet, see what the technical words mean, and turn them into flashcards or an Anki deck. Free, in your browser.">
+<meta property="og:title" content="Kanjinaut reader: turn Japanese text, PDFs and pages into flashcards">
+<meta property="og:description" content="Open a Japanese paper, web page or datasheet, see what the technical words mean, and turn them into flashcards or an Anki deck. Free, in your browser.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/kanjinaut-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="src/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="reader">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast product">
+  <a class="name" href="kanjinaut.html">Kanjinaut <span lang="ja">カンジノート</span></a>
+  <nav aria-label="Kanjinaut"><a href="kanjinaut-read.html" aria-current="page">Reader</a><a href="kanjinaut-app.html">Trainer</a><a href="kanjinaut.html#chrome">Chrome</a><a href="kanjinaut.html#pricing">Prices</a></nav>
+  <a class="by" href="index.html">By Zyad El Aouad</a>
+</header>
+<main id="main">
+<section class="pale top"><div class="wrap">
+  <h1>Turn what you're reading into flashcards</h1>
+  <p class="big">Paste text from a blog, a manual or a paper, or open a PDF. I'll find the technical words, tell you what they mean, and make cards from the ones you pick.</p>
+  <div class="drop" id="drop">
+    <label for="text">Japanese text</label>
+    <textarea id="text" rows="7" lang="ja" placeholder="ここに日本語の文章を貼り付けてください"></textarea>
+    <div class="controls"><button class="btn" id="go">Find the words</button>
+      <label class="btn quiet pickfile">Open a PDF or text file<input type="file" id="file" accept=".pdf,.txt,.md,.html,.htm"></label>
+      <button class="more" id="example">Try an example</button></div>
+    <p class="status" id="status" role="status"></p>
+  </div>
+  <p class="hint">Your text stays on your device. Nothing is uploaded.</p>
+  <details class="web" id="web" open><summary>Read a web page</summary>
+    <p>Drag this button to your bookmarks bar. Then open any Japanese page and click it: the page's words open here. Select a paragraph first if you only want that part.</p>
+    <p><a class="btn quiet" id="mark" href="#">Read in Kanjinaut</a></p><p class="hint" id="marknote" role="status">On a phone, copy the text and paste it above.</p></details>
+</div></section>
+<section class="white" id="out" hidden><div class="wrap">
+  <h2 id="name">Your text</h2>
+  <div class="readout">
+    <div><div class="doc" id="page" lang="ja"></div><div class="gloss" id="gloss" aria-live="polite"></div></div>
+    <div>
+      <fieldset class="show"><legend>Which words?</legend><label><input type="radio" name="show" value="tech" checked>Technical</label><label><input type="radio" name="show" value="all">All</label></fieldset>
+      <p class="bulk"><button class="more" id="all">Select all shown</button><button class="more" id="none">Clear</button></p>
+      <ul class="found" id="words"></ul>
+      <div class="make"><p><strong id="count"></strong></p><div class="controls"><button class="btn" id="add">Add to my trainer</button><button class="btn quiet" id="anki">Download for Anki</button></div><p class="hint" id="saved" role="status"></p></div>
+    </div>
+  </div>
+  <p class="hint">Words are found and tagged automatically, so a few will be wrong. Meanings come from <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project">JMdict</a>, the property of the <a href="https://www.edrdg.org/">Electronic Dictionary Research and Development Group</a>, used under the Group's <a href="https://www.edrdg.org/edrdg/licence.html">licence</a>.</p>
+</div></section>
+<a hidden id="dictionary" href="js/dictionary.js">Dictionary</a><a hidden id="trainer" href="kanjinaut-app.html">Trainer</a>
+<script type="text/plain" id="sample">
+宇宙ごみを安全に捕獲するには、まず対象の回転を止める必要がある。本研究では、回転する宇宙ごみの姿勢運動を剛体としてモデル化し、スライディングモード制御を用いて角速度を減衰させる方法を検討した。
+制御器は、推定した慣性モーメントに誤差があっても安定に動作するように設計した。数値シミュレーションでは、外乱トルクを加えた場合でも、目標値との偏差は時間とともに小さくなった。
+一方、スラスタの推力には上限があるため、応答が遅れることがある。今後は、試験装置を製作し、実験によって制御則の有効性を検証する予定である。
+</script>
+<script type="application/json" id="have">["工場","会社","機械","道具","作業","電気","水","火","空気","飛行機","長さ","重さ","高さ","数","危険","安全","注意","確認","準備","故障","図面","寸法","公差","外径","内径","板厚","表面粗さ","面取り","断面図","尺度","単位","測定","誤差","精度","部品","材質","溶接","加工","組立","仕様書","応力","ひずみ","荷重","強度","剛性","安全率","曲げ","引張","圧縮","座屈","疲労","亀裂","変形","振動","共振","軽量化","複合材料","合金","解析","境界条件","流体","圧力","流れ","揚力","抗力","層流","乱流","境界層","衝撃波","風洞","温度","熱伝達","冷却","燃焼","燃料","酸化剤","推力","噴射","漏れ","効率","制御","姿勢","誘導","航法","回路","電圧","電流","抵抗","基板","配線","信号","通信","入力","出力","応答","安定性","外乱","検出","動作確認","不具合","衛星","軌道","打ち上げ","探査機","宇宙ごみ","報告","連絡","相談","会議","資料","納期","予算","設計","試験","検査","品質","改善","課題","手順","担当者"]</script>
+<script defer src="js/read.js"></script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Get in touch</h2><p>For projects, internships, research, or just to talk about rockets.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+</body>
+</html>

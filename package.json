@@ -1,0 +1,16 @@
+{
+  "name": "zyadelaouad.com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "3.2.0",
+    "@fontsource-variable/alexandria": "6.0.1",
+    "@fontsource-variable/archivo": "6.0.1",
+    "@fontsource/dela-gothic-one": "6.0.0",
+    "@fontsource/zen-kaku-gothic-new": "6.0.0"
+  }
+}
