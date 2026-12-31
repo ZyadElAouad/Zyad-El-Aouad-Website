@@ -12,15 +12,14 @@
   "course": "Kanjinaut"
  },
  "home": {
-  "title": "Learning how to stop a tumbling satellite",
-  "intro": "I'm Zyad El Aouad, an aerospace engineering student in Madrid. I'm studying the guidance and control that could let one spacecraft catch another that is spinning out of control.",
+  "title": "Spacecraft guidance, navigation and control",
+  "intro": "I'm Zyad El Aouad, a third-year aerospace engineering student in Madrid. My research on capturing uncontrolled space debris was presented at ESA's Clean Space Days 2026, and I lead avionics and software for Team Zenit's rocket.",
   "kick": "Make it tumble",
   "controller": "Controller",
   "spin": "Spin",
   "error": "Off target",
-  "canvas": "A satellite drawn in ink. Drag it to spin it.",
-  "note": "Drag the satellite, or switch the controller off first. The motion is a real simulation, using the kind of control law I presented at ESA's Clean Space Days. グルグル is the manga sound of spinning, ピタッ of stopping dead.",
-  "projects": "Things I've built, simulated and launched",
+  "canvas": "A satellite. Drag it to spin it.",
+  "projects": "Projects",
   "allProjects": "See all projects",
   "aboutTitle": "Two rocket clubs, on two sides of the world",
   "aboutLink": "More about me",
@@ -30,7 +29,8 @@
    "title": "Do you speak engineer in Japanese?",
    "text": "Learn 120 words for the factory floor, drawings, circuits and meetings. Free, from JLPT N5 up.",
    "link": "Try the trainer"
-  }
+  },
+  "see": "See my projects"
  },
  "projects": {
   "title": "Projects",

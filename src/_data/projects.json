@@ -98,7 +98,8 @@
     }
    }
   ],
-  "fit": "cover"
+  "fit": "cover",
+  "tile": "/images/debris-capture.jpg"
  },
  {
   "id": "planet-q",

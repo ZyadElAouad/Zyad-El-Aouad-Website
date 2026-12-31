@@ -249,3 +249,9 @@ dd,.price,.facts,.time b{font-variant-numeric:tabular-nums}
 .figs figcaption{padding:10px 0 0;font-weight:400;color:#b5b5b5;max-width:70ch;line-height:1.5}
 .me .onward{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;max-width:none;margin:clamp(40px,5vw,64px) 0 0;align-items:baseline}.onward .more{font-weight:400;font-size:1rem;text-decoration-thickness:2px}
 @media(max-width:860px){.intro,.figs{grid-template-columns:minmax(0,1fr)}}
+/* Home opening: field first, then the render from the ESA poster */
+.stage.render{background:#fff;touch-action:auto}.render img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4% 3% 4% 15%}
+[dir=rtl] .render img{padding:4% 15% 4% 3%}
+.home .lead h1{font-size:clamp(2.1rem,4vw,3.9rem);text-wrap:balance}.home .lead>p{max-width:50ch}.acts{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px}
+.me .panel.debris>img{object-position:50% 50%}
+@media(max-width:860px){.render img,[dir=rtl] .render img{padding:12px 16px 34px}}

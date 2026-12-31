@@ -2,11 +2,11 @@
 title: "How to stop a tumbling satellite"
 date: 2026-12-28
 lang: en
-summary: "What the satellite on my home page is really doing, explained without the scary equations."
+summary: "What the satellite in my attitude lab is really doing, explained in plain words."
 cover: ""
 draft: false
 ---
-The satellite on [my home page](/) isn't an animation. It's a small simulation running in your browser, and you can mess with it. Here is what happens when you press "Make it tumble".
+The satellite in [my attitude lab](/lab/) isn't an animation. It's a small simulation running in your browser, and you can mess with it. Here is what happens when you press "Make it tumble".
 
 ## Nothing slows down by itself
 
@@ -30,4 +30,4 @@ You never know a satellite perfectly, and you know a piece of debris even less. 
 
 The price is chatter. A pure version switches its torque back and forth at full force, which is bad for real hardware. The usual fix is a thin boundary layer where it pushes gently instead.
 
-You can see both effects in the [attitude lab](/lab/). Shrink the boundary layer and watch the torque plot, or add unknown mass and see how much longer it takes to stop.
+You can see both effects in the lab. Shrink the boundary layer and watch the torque plot, or add unknown mass and see how much longer it takes to stop.

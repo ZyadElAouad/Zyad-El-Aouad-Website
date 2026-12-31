@@ -10,27 +10,18 @@ eleventyComputed:
 ---
 {% set L = t[lang] %}{% set R = lang | root %}
 <section class="cover">
-  <div class="stage" data-stage="hero">
-    <canvas role="img" aria-label="{{ L.home.canvas }}"></canvas>
-    <p class="sfx spin" lang="ja" aria-hidden="true">グルグル</p>
-    <p class="sfx stop" lang="ja" aria-hidden="true">ピタッ</p>
-  </div>
+  <div class="stage render"><img src="/images/debris-synchronisation.jpg" alt="{{ projects[0].figures[0].caption[lang] }}" width="1600" height="1251"></div>
   <div class="lead">
     <h1>{{ L.home.title }}</h1>
     <p>{{ L.home.intro }}</p>
-    <div class="controls">
-      <button type="button" class="btn" data-kick>{{ L.home.kick }}</button>
-      <label class="switch"><input type="checkbox" data-on checked><span>{{ L.home.controller }}</span></label>
-      <dl><div><dt>{{ L.home.spin }}</dt><dd data-spin dir="ltr">0°/s</dd></div><div><dt>{{ L.home.error }}</dt><dd data-error dir="ltr">0°</dd></div></dl>
-    </div>
-    <p class="note">{{ L.home.note }}</p>
+    <p class="acts"><a class="btn" href="{{ R }}projects/">{{ L.home.see }}</a><a class="more" href="/cv/Zyad_El_Aouad_Resume_July_2026.pdf">{{ L.about.cv }}</a></p>
   </div>
 </section>
 <section class="white">
   <div class="wrap">
     <h2>{{ L.home.projects }}</h2>
     <div class="page">{% for p in projects %}
-      <a class="panel p{{ loop.index }} {{ p.id }}" href="{{ R }}projects/{{ p.id }}/">{% if p.photo %}<img class="fit-{{ p.fit }}" src="{{ p.photo }}" alt="" loading="lazy">{% else %}<b class="mark" dir="ltr">{{ p.word }}</b>{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
+      <a class="panel p{{ loop.index }} {{ p.id }}" href="{{ R }}projects/{{ p.id }}/">{% if p.photo %}<img class="fit-{{ p.fit }}" src="{{ p.tile or p.photo }}" alt="" loading="lazy">{% else %}<b class="mark" dir="ltr">{{ p.word }}</b>{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
     </div>
     <p><a class="more" href="{{ R }}projects/">{{ L.home.allProjects }}</a></p>
   </div>

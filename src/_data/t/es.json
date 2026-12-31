@@ -12,15 +12,14 @@
   "course": "Kanjinaut"
  },
  "home": {
-  "title": "Aprendiendo a frenar un satélite que gira sin control",
-  "intro": "Soy Zyad El Aouad, estudiante de ingeniería aeroespacial en Madrid. Estudio el guiado y control que permitiría a una nave atrapar a otra que ha perdido el control.",
+  "title": "Guiado, navegación y control de vehículos espaciales",
+  "intro": "Soy Zyad El Aouad, estudiante de tercer año de ingeniería aeroespacial en Madrid. Presenté mi investigación sobre la captura de basura espacial sin control en los Clean Space Days 2026 de la ESA, y dirijo la aviónica y el software del cohete de Team Zenit.",
   "kick": "Hacerlo girar",
   "controller": "Controlador",
   "spin": "Giro",
   "error": "Desvío",
-  "canvas": "Un satélite dibujado a tinta. Arrástralo para hacerlo girar.",
-  "note": "Arrastra el satélite, o apaga antes el controlador. El movimiento es una simulación real, con el tipo de ley de control que presenté en los Clean Space Days de la ESA. En el manga, グルグル es el sonido de girar y ピタッ el de pararse en seco.",
-  "projects": "Lo que he construido, simulado y lanzado",
+  "canvas": "Un satélite. Arrástralo para hacerlo girar.",
+  "projects": "Proyectos",
   "allProjects": "Ver todos los proyectos",
   "aboutTitle": "Dos clubes de cohetes, en dos lados del mundo",
   "aboutLink": "Más sobre mí",
@@ -30,7 +29,8 @@
    "title": "¿Hablas ingeniería en japonés?",
    "text": "Aprende 120 palabras para el taller, los planos, los circuitos y las reuniones. Gratis, desde el nivel JLPT N5 y en inglés.",
    "link": "Probar la aplicación"
-  }
+  },
+  "see": "Ver mis proyectos"
  },
  "projects": {
   "title": "Proyectos",

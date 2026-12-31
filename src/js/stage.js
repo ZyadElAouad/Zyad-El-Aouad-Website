@@ -86,7 +86,7 @@ export class Stage {
     this.X = W * (this.hero && W > 480 ? (document.dir === "rtl" ? 0.46 : 0.53) : 0.5); this.Y = H * 0.5; this.S = Math.min(W, H*1.25) * 0.15;
     const spin = sat.spin, err = sat.error;
     g.fillStyle = INK; g.fillRect(0, 0, W, H);
-    this.lines(Math.min(1, spin/70), t);
+
     if (err > 4) this.ghost();
     const parts = PARTS.map(f => {
       const faces = f.map(o => ({ ...o, v: (o.p || o.line).map(p => view(turn(sat.q, p))) }));

@@ -12,15 +12,14 @@
   "course": "Kanjinaut"
  },
  "home": {
-  "title": "J'apprends à arrêter un satellite qui tournoie",
-  "intro": "Je suis Zyad El Aouad, étudiant en génie aérospatial à Madrid. J'étudie le guidage et le contrôle qui pourraient permettre à un engin spatial d'en attraper un autre qui tournoie sans contrôle.",
+  "title": "Guidage, navigation et contrôle de véhicules spatiaux",
+  "intro": "Je suis Zyad El Aouad, étudiant en troisième année de génie aérospatial à Madrid. J'ai présenté mes recherches sur la capture de débris spatiaux non contrôlés aux Clean Space Days 2026 de l'ESA, et je dirige l'avionique et le logiciel de la fusée de Team Zenit.",
   "kick": "Le faire tournoyer",
   "controller": "Contrôleur",
   "spin": "Rotation",
   "error": "Écart à la cible",
-  "canvas": "Un satellite dessiné à l'encre. Faites-le glisser pour le faire tourner.",
-  "note": "Faites glisser le satellite, ou coupez d'abord le contrôleur. Le mouvement est une vraie simulation, avec le type de loi de commande que j'ai présenté aux Clean Space Days de l'ESA. Dans les mangas, グルグル est le bruit de ce qui tourne et ピタッ celui d'un arrêt net.",
-  "projects": "Ce que j'ai construit, simulé et lancé",
+  "canvas": "Un satellite. Faites-le glisser pour le faire tourner.",
+  "projects": "Projets",
   "allProjects": "Voir tous les projets",
   "aboutTitle": "Deux clubs de fusées, aux deux bouts du monde",
   "aboutLink": "En savoir plus sur moi",
@@ -30,7 +29,8 @@
    "title": "Parlez-vous ingénieur en japonais ?",
    "text": "Apprenez 120 mots pour l'atelier, les plans, les circuits et les réunions. Gratuit, dès le niveau JLPT N5, en anglais.",
    "link": "Essayer l'application"
-  }
+  },
+  "see": "Voir mes projets"
  },
  "projects": {
   "title": "Projets",
