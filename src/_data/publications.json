@@ -29,7 +29,15 @@
     "ar": "الملخص والملصق"
    }
   },
-  "project": "debris"
+  "project": "debris",
+  "image": "/images/esa-poster.jpg",
+  "caption": {
+   "en": "With the poster at ESTEC.",
+   "ja": "ESTECでポスターと一緒に。",
+   "fr": "Avec le poster à l'ESTEC.",
+   "es": "Con el póster en ESTEC.",
+   "ar": "مع الملصق في ESTEC."
+  }
  },
  {
   "status": "out",
@@ -54,7 +62,15 @@
    "es": "Simulaciones del flujo y de las tensiones de la tobera en Ansys, con estimaciones del empuje y la velocidad de escape.",
    "ar": "محاكاة للتدفق والإجهاد في الفوهة باستخدام Ansys، مع تقدير الدفع وسرعة العادم."
   },
-  "project": "nozzle"
+  "project": "nozzle",
+  "image": "/images/nozzle-mach.png",
+  "caption": {
+   "en": "Mach number along the nozzle, computed in Ansys Fluent.",
+   "ja": "Ansys Fluentで計算したノズル内のマッハ数。",
+   "fr": "Nombre de Mach dans la tuyère, calculé avec Ansys Fluent.",
+   "es": "Número de Mach en la tobera, calculado con Ansys Fluent.",
+   "ar": "رقم ماخ على طول الفوهة، محسوب ببرنامج Ansys Fluent."
+  }
  },
  {
   "status": "review",
@@ -76,6 +92,14 @@
    "fr": "Compare les méthodes proposées pour retirer les débris et les cadres destinés à préserver les orbites.",
    "es": "Compara los métodos propuestos para retirar basura espacial y los marcos para mantener las órbitas utilizables.",
    "ar": "تقارن الطرق المقترحة لإزالة الحطام والأطر التي تهدف إلى إبقاء المدارات صالحة للاستخدام."
+  },
+  "image": "/images/debris-capture.jpg",
+  "caption": {
+   "en": "Capture with a robotic arm, one of the methods reviewed. Render from my ESA poster.",
+   "ja": "総説で扱う手法の一つ、ロボットアームによる捕獲。ESAのポスターで使った自作の3D画像です。",
+   "fr": "Capture par bras robotique, l'une des méthodes étudiées. Rendu 3D de mon poster ESA.",
+   "es": "Captura con brazo robótico, uno de los métodos revisados. Render de mi póster de la ESA.",
+   "ar": "الالتقاط بذراع روبوتية، إحدى الطرق التي تتناولها المراجعة. صورة ثلاثية الأبعاد من ملصقي لدى وكالة الفضاء الأوروبية."
   }
  },
  {
