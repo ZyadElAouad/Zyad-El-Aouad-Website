@@ -9,7 +9,8 @@
   "lab": "Lab",
   "languages": "Languages",
   "skip": "Skip to content",
-  "course": "Kanjinaut"
+  "course": "Kanjinaut",
+  "publications": "Publications"
  },
  "home": {
   "title": "Spacecraft guidance, navigation and control",
@@ -93,5 +94,14 @@
  "footer": {
   "contact": "Get in touch",
   "text": "For projects, internships, research, or just to talk about aerospace."
+ },
+ "publications": {
+  "title": "Publications",
+  "intro": "Conference work, papers and what I'm researching next in aerospace.",
+  "out": "Presented at conferences",
+  "review": "Under review",
+  "next": "In preparation",
+  "all": "See all publications",
+  "project": "Project page"
  }
 }

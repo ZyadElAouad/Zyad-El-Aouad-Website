@@ -1,0 +1,17 @@
+---
+pagination: { data: langs, size: 1, alias: lang }
+permalink: "{{ lang | root }}publications/index.html"
+layout: base.njk
+key: publications
+path: "publications/"
+eleventyComputed:
+  title: "{{ t[lang].publications.title }}"
+  description: "{{ t[lang].publications.intro }}"
+  cover: "/images/esa-poster.jpg"
+---
+{% from "pub.njk" import pub %}{% set L = t[lang] %}{% set R = lang | root %}
+<section class="white top"><div class="wrap">
+  <h1>{{ L.publications.title }}</h1><p class="big">{{ L.publications.intro }}</p>
+  {% for s in ["out", "review", "next"] %}<div class="pubrow"><h2>{{ L.publications[s] }}</h2>
+  <ul class="pubs">{% for p in publications %}{% if p.status == s %}{{ pub(p, L, R, lang) }}{% endif %}{% endfor %}</ul></div>{% endfor %}
+</div></section>

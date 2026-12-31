@@ -9,7 +9,8 @@
   "lab": "Laboratorio",
   "languages": "Idiomas",
   "skip": "Ir al contenido",
-  "course": "Kanjinaut"
+  "course": "Kanjinaut",
+  "publications": "Publicaciones"
  },
  "home": {
   "title": "Guiado, navegación y control de vehículos espaciales",
@@ -93,5 +94,14 @@
  "footer": {
   "contact": "Contacto",
   "text": "Para proyectos, prácticas, investigación o simplemente para hablar de aeroespacial."
+ },
+ "publications": {
+  "title": "Publicaciones",
+  "intro": "Congresos, artículos y mis próximos temas de investigación aeroespacial.",
+  "out": "Presentados en congresos",
+  "review": "En revisión",
+  "next": "En preparación",
+  "all": "Ver todas las publicaciones",
+  "project": "Página del proyecto"
  }
 }

@@ -9,7 +9,8 @@
   "lab": "ラボ",
   "languages": "言語",
   "skip": "本文へ移動",
-  "course": "Kanjinaut"
+  "course": "Kanjinaut",
+  "publications": "研究発表"
  },
  "home": {
   "title": "宇宙機の誘導・航法・制御",
@@ -93,5 +94,14 @@
  "footer": {
   "contact": "お問い合わせ",
   "text": "プロジェクト、インターンシップ、研究のご相談から、航空宇宙の話まで、お気軽にどうぞ。"
+ },
+ "publications": {
+  "title": "研究発表",
+  "intro": "航空宇宙分野での学会発表、論文、これからの研究テーマです。",
+  "out": "学会発表",
+  "review": "査読中",
+  "next": "準備中",
+  "all": "すべての研究発表",
+  "project": "プロジェクトのページ"
  }
 }

@@ -62,3 +62,7 @@ The text and images for the Chrome Web Store are in `store/`. To publish an upda
 
 Every project has its own page, for example `https://www.zyadelaouad.com/projects/debris/`.
 Projects live in `src/_data/projects.json`. Each one has a `photo` for the project list and `figures`, each with an image and a caption in the five languages. To add an outside link (code, paper, video), add it to that project's `links` list: a `url`, and a `label` in the five languages.
+
+## Publications
+
+The list is in `src/_data/publications.json`. `status` is `out` (presented or published), `review` (submitted) or `next` (in preparation). When a paper is accepted, change its `status`, update `venue`, and add a `link` with the DOI.

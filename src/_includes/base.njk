@@ -28,7 +28,7 @@
   <a class="by" href="/">By Zyad El Aouad</a>
 </header>{% else %}<header class="mast">
   <a class="name" href="{{ R }}">Zyad El Aouad</a>
-  <nav>{% for k in ["projects", "about", "blog", "lab"] %}
+  <nav>{% for k in ["projects", "publications", "about", "blog", "lab"] %}
     <a href="{{ R }}{{ k }}/"{% if key == k or (key == "post" and k == "blog") or (key == "project" and k == "projects") %} aria-current="page"{% endif %}>{{ L.nav[k] }}</a>{% endfor %}
     <a href="/kanjinaut/"{% if solo %} aria-current="page"{% endif %}>{{ L.nav.course }}</a>
   </nav>

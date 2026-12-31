@@ -8,7 +8,7 @@ eleventyComputed:
   title: "Zyad El Aouad"
   description: "{{ t[lang].home.intro }}"
 ---
-{% set L = t[lang] %}{% set R = lang | root %}
+{% from "pub.njk" import pub %}{% set L = t[lang] %}{% set R = lang | root %}
 <section class="cover">
   <div class="stage render"><img src="/images/debris-synchronisation.jpg" alt="{{ projects[0].figures[0].caption[lang] }}" width="1600" height="1251"></div>
   <div class="lead">
@@ -24,6 +24,12 @@ eleventyComputed:
       <a class="panel p{{ loop.index }} {{ p.id }}" href="{{ R }}projects/{{ p.id }}/">{% if p.photo %}<img class="fit-{{ p.fit }}" src="{{ p.tile or p.photo }}" alt="" loading="lazy">{% else %}<b class="mark" dir="ltr">{{ p.word }}</b>{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
     </div>
     <p><a class="more" href="{{ R }}projects/">{{ L.home.allProjects }}</a></p>
+  </div>
+</section>
+<section class="white">
+  <div class="wrap pubrow"><h2>{{ L.publications.title }}</h2>
+    <div><ul class="pubs">{% for p in publications %}{% if p.status != "next" %}{{ pub(p, L, R, lang) }}{% endif %}{% endfor %}</ul>
+    <p><a class="more" href="{{ R }}publications/">{{ L.publications.all }}</a></p></div>
   </div>
 </section>
 <section class="pale">

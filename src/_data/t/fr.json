@@ -9,7 +9,8 @@
   "lab": "Labo",
   "languages": "Langues",
   "skip": "Aller au contenu",
-  "course": "Kanjinaut"
+  "course": "Kanjinaut",
+  "publications": "Publications"
  },
  "home": {
   "title": "Guidage, navigation et contrôle de véhicules spatiaux",
@@ -93,5 +94,14 @@
  "footer": {
   "contact": "Me contacter",
   "text": "Pour un projet, un stage, de la recherche, ou simplement pour parler d'aérospatial."
+ },
+ "publications": {
+  "title": "Publications",
+  "intro": "Conférences, articles et prochains sujets de recherche en aérospatial.",
+  "out": "Présentés en conférence",
+  "review": "En cours d'évaluation",
+  "next": "En préparation",
+  "all": "Voir toutes les publications",
+  "project": "Page du projet"
  }
 }

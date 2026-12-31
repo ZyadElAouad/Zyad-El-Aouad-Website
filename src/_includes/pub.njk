@@ -1,0 +1,7 @@
+{% macro pub(p, L, R, lang) %}<li>
+  <h3{% if not p.title.en %} lang="en" dir="ltr"{% endif %}>{{ p.title[lang] if p.title.en else p.title }}</h3>
+  {% if p.authors %}<p class="by" dir="ltr" lang="en">{% for a in p.authors %}{% if a == "Zyad El Aouad" %}<b>{{ a }}</b>{% else %}{{ a }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+  {% if p.venue %}<p class="venue">{{ p.venue[lang] }}</p>{% endif %}
+  <p>{{ p.note[lang] }}</p>
+  {% if p.link or p.project %}<p class="refs">{% if p.link %}<a href="{{ p.link.url }}">{{ p.link.label[lang] }}</a>{% endif %}{% if p.project %}<a href="{{ R }}projects/{{ p.project }}/">{{ L.publications.project }}</a>{% endif %}</p>{% endif %}
+</li>{% endmacro %}
