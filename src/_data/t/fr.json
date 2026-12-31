@@ -34,7 +34,13 @@
  },
  "projects": {
   "title": "Projets",
-  "intro": "Fusées, satellites et avions, issus de clubs universitaires, de cours et de conférences."
+  "intro": "Fusées, satellites et avions, issus de clubs universitaires, de cours et de conférences.",
+  "open": "Voir ce projet",
+  "links": "Liens",
+  "all": "Tous les projets",
+  "next": "Projet suivant",
+  "copy": "Copier le lien de cette page",
+  "copied": "Lien copié"
  },
  "about": {
   "title": "À propos de moi",
@@ -86,6 +92,6 @@
  },
  "footer": {
   "contact": "Me contacter",
-  "text": "Pour un projet, un stage, de la recherche, ou simplement parler de fusées."
+  "text": "Pour un projet, un stage, de la recherche, ou simplement pour parler d'aérospatial."
  }
 }

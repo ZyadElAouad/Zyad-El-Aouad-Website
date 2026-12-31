@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夜間監視用UAV | Zyad El Aouad</title>
+<meta name="description" content="スペイン北部の牧草地を夜間に見守る固定翼UAVを設計する、2つの学生グループの一方を率いています。MATLABとSimulinkで飛行シミュレータを作り、PID制御を組み込みました。">
+<meta property="og:title" content="夜間監視用UAV">
+<meta property="og:description" content="スペイン北部の牧草地を夜間に見守る固定翼UAVを設計する、2つの学生グループの一方を率いています。MATLABとSimulinkで飛行シミュレータを作り、PID制御を組み込みました。">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/uav-architecture.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../src/images/icon-black.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="project me">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="mast">
+  <a class="name" href="../../index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="../../portfolio.html" aria-current="page">プロジェクト</a>
+    <a href="../../about.html">自己紹介</a>
+    <a href="../../blog.html">ブログ</a>
+    <a href="../../lab.html">ラボ</a>
+    <a href="../../../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="言語">
+    <a href="../../../projects/uav/index.html" lang="en" hreflang="en">English</a>
+    <a href="index.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+    <a href="../../../fr/projects/uav/index.html" lang="fr" hreflang="fr">Français</a>
+    <a href="../../../es/projects/uav/index.html" lang="es" hreflang="es">Español</a>
+    <a href="../../../ar/projects/uav/index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<article class="white top sheetpage"><div class="wrap">
+  <p><a href="../../portfolio.html">プロジェクト一覧</a></p>
+  <h1>夜間監視用UAV</h1>
+  <div class="intro">
+    <p class="meta"><span dir="ltr">2025–</span><span dir="auto">Universidad Europea de Madrid</span><span dir="ltr">MATLAB, Simulink, XFLR5, CATIA</span></p>
+    <div>
+      <p>スペイン北部の牧草地を夜間に見守る固定翼UAVを設計する、2つの学生グループの一方を率いています。MATLABとSimulinkで飛行シミュレータを作り、PID制御を組み込みました。</p>
+      
+    </div>
+  </div>
+  <div class="figs">
+    <figure class="wide"><img src="../../../src/images/uav-architecture.png" alt="バッテリーから舵面まで、機体システムのつながり。"><figcaption>バッテリーから舵面まで、機体システムのつながり。</figcaption></figure>
+    <figure class="wide"><img src="../../../src/images/uav-lift.png" alt="XFLR5で解析した、15m/sでの主翼の揚力係数。" loading="lazy"><figcaption>XFLR5で解析した、15m/sでの主翼の揚力係数。</figcaption></figure>
+  </div>
+  <p class="onward"><a href="../ho229/index.html">次のプロジェクト: ホルテンHo 229の主翼</a><button type="button" class="more" data-copy="https://www.zyadelaouad.com/ja/projects/uav/" data-done="コピーしました" aria-live="polite">このページのリンクをコピー</button></p>
+</div></article>
+<script>
+document.querySelector("[data-copy]").onclick = async e => {
+  const b = e.currentTarget, label = b.textContent, url = b.dataset.copy;
+  try { await navigator.clipboard.writeText(url); }
+  catch { const t = document.createElement("textarea"); t.value = url; document.body.append(t); t.select(); const ok = document.execCommand("copy"); t.remove(); if (!ok) { prompt(label, url); return; } }
+  b.textContent = b.dataset.done; setTimeout(() => { b.textContent = label; }, 2000);
+};
+</script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>お問い合わせ</h2><p>プロジェクト、インターンシップ、研究のご相談から、航空宇宙の話まで、お気軽にどうぞ。</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+</body>
+</html>

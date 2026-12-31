@@ -8,12 +8,13 @@ eleventyComputed:
   title: "{{ t[lang].projects.title }}"
   description: "{{ t[lang].projects.intro }}"
 ---
-{% from "art.njk" import art %}{% set L = t[lang] %}
+{% set L = t[lang] %}{% set R = lang | root %}
 <section class="blue top"><div class="wrap"><h1>{{ L.projects.title }}</h1><p class="big">{{ L.projects.intro }}</p></div></section>
 <section class="white"><div class="wrap works">{% for p in projects %}
   <article id="{{ p.id }}">
-    <div class="frame">{% if p.shot %}<img src="{{ p.shot }}" alt="{{ p.shotAlt }}" loading="lazy">{% elif p.photo %}<img src="{{ p.photo }}" alt="" loading="lazy">{% else %}{{ art(p.art) }}{% endif %}</div>
-    <div><h2>{{ p.title[lang] }}</h2><p>{{ p.text[lang] }}</p>
-    <ul class="facts"><li dir="ltr">{{ p.when }}</li><li dir="auto">{{ p.where }}</li><li dir="ltr">{{ p.tools }}</li></ul></div>
+    <a class="frame {{ p.id }}" href="{{ R }}projects/{{ p.id }}/" tabindex="-1" aria-hidden="true">{% if p.photo %}<img class="fit-{{ p.fit }}" src="{{ p.photo }}" alt="" loading="lazy">{% else %}<b class="mark" dir="ltr">{{ p.word }}</b>{% endif %}</a>
+    <div><h2><a href="{{ R }}projects/{{ p.id }}/">{{ p.title[lang] }}</a></h2><p>{{ p.text[lang] }}</p>
+    <ul class="facts"><li dir="ltr">{{ p.when }}</li><li dir="auto">{{ p.where }}</li><li dir="ltr">{{ p.tools }}</li></ul>
+    <p class="go"><a class="more" href="{{ R }}projects/{{ p.id }}/" aria-label="{{ L.projects.open }}: {{ p.title[lang] }}">{{ L.projects.open }}</a></p></div>
   </article>{% endfor %}
 </div></section>

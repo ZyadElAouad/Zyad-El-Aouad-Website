@@ -207,3 +207,45 @@ dd,.price,.facts,.time b{font-variant-numeric:tabular-nums}
 @media(max-width:860px){.sell .lead{grid-area:1/1;padding-block:36px}.sell .paper{grid-area:2/1;clip-path:none!important}.sell::before{display:none}.sell .paper .inner{padding:30px 18px 36px}}
 .srcs{display:flex;gap:0;margin:0 0 22px;border:2px solid var(--ink);width:fit-content}.srcs button{font:700 1rem/1 var(--text);color:inherit;background:none;border:0;padding:12px 18px;cursor:pointer;min-height:44px}.srcs button+button{border-inline-start:2px solid var(--ink)}.srcs button:hover{background:var(--pale)}.srcs [aria-pressed=true]{background:var(--ink)!important;color:#fff}
 .browser{display:block;width:100%;height:auto;border:2px solid var(--ink);margin-top:32px}.blue p a:not(.btn){color:inherit}.who a span{white-space:nowrap}
+
+/* Personal site: black page, white ink. Only the photographs carry colour. Kanjinaut pages keep their blue. */
+.me{--ink:#fff;--paper:#000;--blue:#000;--pale:#000;--hot:#fff;--stock:#000;background:#000;color:#fff;color-scheme:dark}
+.me p,.me .facts,.me .time span{color:#d9d9d9}
+.me .mast,.me footer{background:#000;color:#fff}.me footer{border-top:2px solid #fff}
+.me .btn{color:#000}.me .btn:hover{background:#d2d2d2;border-color:#d2d2d2}
+.me .switch input:checked::before{background:#fff}
+/* Panels, frames and speech bubbles are white paper with black ink */
+.me :is(.panel,.frame,.bubble,.hot,.say){--ink:#000;--paper:#fff;--stock:#fff;--hot:#000;color:#000;color-scheme:light}
+.me :is(.hot,.say,.bubble) p{color:#000}
+.me .hot .btn{background:#000;border-color:#000;color:#fff}.me .hot .btn:hover{background:#333;border-color:#333}
+.me .panel::before{background:var(--stock)}.me .panel>img{transition:filter .25s}.me .panel:is(:hover,:focus-visible)>img{filter:none}.me .panel:is(:hover,:focus-visible){--stock:#ddd}
+.me article:target .frame{background:#ddd;--stock:#ddd}
+.me .cover{border-block:2px solid #fff}.me .sfx{-webkit-text-stroke-color:#000}
+.me .print{mix-blend-mode:normal;border:2px solid #fff}
+.me .frame,.me .album figure{border-color:#fff}.me .album figure{color:#fff}
+.me .prose pre{background:#161616;border:2px solid #fff}
+.me p.sfx,.me p a{color:#fff}.me :is(.hot,.say,.bubble) p a:not(.btn){color:#000}.me p .btn{color:#000}.me .hot p .btn{color:#fff}
+/* Same-colour sections sit closer together */
+.me :is(.white,.pale,.blue)+:is(.white,.pale)>.wrap{padding-top:clamp(12px,2vw,28px)}.me .say+.white>.wrap,.me .hot+.white>.wrap{padding-top:clamp(48px,7vw,96px)!important}
+/* Screentone: dots that grow towards the edge */
+.me :is(.say,.blue.top){position:relative;isolation:isolate;overflow:hidden}
+.me .say::after{content:"";position:absolute;z-index:-1;inset-block:0;inset-inline-end:0;width:31%;background:linear-gradient(90deg,rgba(255,255,255,.5) 4%,rgba(75,75,75,.5)),radial-gradient(closest-side,#000,#fff) 0 0/11px 11px;filter:contrast(24)}
+.me.projects .top::after{content:"";position:absolute;z-index:-1;inset-block:0;inset-inline-end:0;width:31%;background:linear-gradient(90deg,rgba(255,255,255,.5) 4%,rgba(95,95,95,.5)),radial-gradient(closest-side,#000,#fff) 0 0/11px 11px;filter:contrast(24) invert(1)}
+[dir=rtl] .me :is(.say,.top)::after{transform:scaleX(-1)}
+.me.projects .top+.white>.wrap{padding-top:clamp(40px,5vw,64px)}
+@media(max-width:860px){.me .say::after{width:100%;inset-block:auto 0;height:64px;background:linear-gradient(rgba(255,255,255,.5),rgba(75,75,75,.5)),radial-gradient(closest-side,#000,#fff) 0 0/11px 11px}.me .say .wrap{padding-bottom:96px}.me.projects .top::after{display:none}}
+.me .frame{background:#fff}.me .read{opacity:1;font-size:inherit}
+/* Every photograph in full colour */
+.me .print,.me .panel>img{filter:none}
+/* Project pages: laid out like a report. Text, then figures with captions. */
+.works h2 a{text-decoration:none}.works h2 a:hover{text-decoration:underline;text-decoration-thickness:4px}.works .go{margin:14px 0 0}.works a.frame{display:block}
+.me .facts{display:block;font-weight:400}.me .facts li{border:0;padding:0}
+.panel>img.fit-contain,.frame img.fit-contain{object-fit:contain}.me :is(.panel,.frame).s-art img{filter:invert(1)}.me .panel.s-art>img{padding:8px 40px 52px 26px}.me .panel.uav>img{padding:20px 50px 64px 20px}.me .frame.uav img{padding:18px}
+.me .panel.debris>img{object-position:50% 35%}.me .panel.zenit>img{object-position:50% 60%}.me .panel.ho229>img{object-position:50% 50%}.me .frame.ho229 img{object-position:32% 50%}.me .frame:is(.debris,.zenit) img{object-position:50% 55%}
+.mark{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(1.6rem,2.7vw,2.5rem)/1 var(--display);font-stretch:118%;letter-spacing:-.02em;color:#000}.frame{position:relative}.panel .mark{padding:0 44px 44px 0}
+.project h1{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:.8em}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px clamp(28px,5vw,72px);margin-bottom:clamp(36px,5vw,60px)}.intro p{font-size:1.125rem;line-height:1.7}.intro .meta{font-size:1rem;line-height:1.6;color:#b5b5b5}.meta span{display:block}.intro .ref{margin:0 0 .35em}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(16px,2.4vw,32px);align-items:start}.figs figure{margin:0}.figs .wide{grid-column:1/-1}.figs img{width:100%;height:auto}.figs .wide img{max-height:82vh;object-fit:contain;object-position:0 50%;width:auto;max-width:100%}
+.figs figcaption{padding:10px 0 0;font-weight:400;color:#b5b5b5;max-width:70ch;line-height:1.5}
+.me .onward{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;max-width:none;margin:clamp(40px,5vw,64px) 0 0;align-items:baseline}.onward .more{font-weight:400;font-size:1rem;text-decoration-thickness:2px}
+@media(max-width:860px){.intro,.figs{grid-template-columns:minmax(0,1fr)}}

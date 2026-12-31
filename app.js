@@ -81,8 +81,9 @@
   };
 
   // src/js/stage.js
-  var INK = "#0d1638";
-  var PAPER = "#fff";
+  var INK = "#000000";
+  var PAPER = "#ffffff";
+  var CELL = "#a6d8f4";
   var TAU = Math.PI * 2;
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -249,7 +250,7 @@
       this.Y = H * 0.5;
       this.S = Math.min(W, H * 1.25) * 0.15;
       const spin = sat.spin, err = sat.error;
-      g.fillStyle = PAPER;
+      g.fillStyle = INK;
       g.fillRect(0, 0, W, H);
       this.lines(Math.min(1, spin / 70), t);
       if (err > 4) this.ghost();
@@ -259,6 +260,12 @@
         return { faces, z: all.reduce((s, p) => s + p[2], 0) / all.length };
       }).sort((a, b) => a.z - b.z);
       g.lineJoin = g.lineCap = "round";
+      g.strokeStyle = PAPER;
+      g.lineWidth = Math.max(10, this.S * 0.17);
+      for (const part of parts) for (const f of part.faces) {
+        this.path(f.v);
+        g.stroke();
+      }
       g.strokeStyle = INK;
       for (const part of parts) {
         part.faces.forEach((f) => {
@@ -295,7 +302,7 @@
       if (!seen) n = n.map((x) => -x);
       const l = dot(n, LIGHT);
       this.path(f.v);
-      g.fillStyle = f.dark ? INK : f.cells ? l > 0.25 ? this.tone : INK : l > 0.3 ? PAPER : l > -0.35 ? this.tone : INK;
+      g.fillStyle = f.dark ? INK : f.cells ? CELL : l > 0.3 ? PAPER : l > -0.35 ? this.tone : INK;
       g.fill();
       g.lineWidth = f.bare ? w * 0.45 : w;
       g.stroke();
@@ -336,7 +343,7 @@
       g.save();
       g.setLineDash([5, 7]);
       g.lineWidth = 1.5;
-      g.strokeStyle = INK;
+      g.strokeStyle = PAPER;
       for (const s of [1, -1]) {
         this.path(wing(s).map(view));
         g.stroke();
@@ -351,7 +358,7 @@
         const x = Math.sin((i + (k > 0.02 ? tick * 17 : 0)) * 127.1) * 43758.5453;
         return x - Math.floor(x);
       };
-      g.fillStyle = INK;
+      g.fillStyle = PAPER;
       for (let i = 0; i < n; i++) {
         const a = (i + rnd(i) * 0.9) / n * TAU, ex = Math.abs(Math.cos(a)), ey = Math.abs(Math.sin(a));
         const edge = Math.min(W * 0.5 / (ex || 1e-6), H * 0.5 / (ey || 1e-6));

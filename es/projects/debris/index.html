@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sincronización con basura espacial en rotación | Zyad El Aouad</title>
+<meta name="description" content="Antes de atrapar una nave muerta hay que girar con ella. Construí una simulación en la que un perseguidor usa control en modo deslizante para igualar la actitud de un fragmento sin control, con datos de inercia de PROBA-3 de la ESA. Fue seleccionada como póster en los Clean Space Days 2026 de la ESA.">
+<meta property="og:title" content="Sincronización con basura espacial en rotación">
+<meta property="og:description" content="Antes de atrapar una nave muerta hay que girar con ella. Construí una simulación en la que un perseguidor usa control en modo deslizante para igualar la actitud de un fragmento sin control, con datos de inercia de PROBA-3 de la ESA. Fue seleccionada como póster en los Clean Space Days 2026 de la ESA.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/debris-synchronisation.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../src/images/icon-black.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="project me">
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="mast">
+  <a class="name" href="../../index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="../../portfolio.html" aria-current="page">Proyectos</a>
+    <a href="../../about.html">Sobre mí</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../../lab.html">Laboratorio</a>
+    <a href="../../../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Idiomas">
+    <a href="../../../projects/debris/index.html" lang="en" hreflang="en">English</a>
+    <a href="../../../ja/projects/debris/index.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../../../fr/projects/debris/index.html" lang="fr" hreflang="fr">Français</a>
+    <a href="index.html" lang="es" hreflang="es" aria-current="true">Español</a>
+    <a href="../../../ar/projects/debris/index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<article class="white top sheetpage"><div class="wrap">
+  <p><a href="../../portfolio.html">Todos los proyectos</a></p>
+  <h1>Sincronización con basura espacial en rotación</h1>
+  <div class="intro">
+    <p class="meta"><span dir="ltr">2026</span><span dir="auto">ESA Clean Space Days, ESTEC</span><span dir="ltr">MATLAB, Simulink</span></p>
+    <div>
+      <p>Antes de atrapar una nave muerta hay que girar con ella. Construí una simulación en la que un perseguidor usa control en modo deslizante para igualar la actitud de un fragmento sin control, con datos de inercia de PROBA-3 de la ESA. Fue seleccionada como póster en los Clean Space Days 2026 de la ESA.</p>
+      <p class="ref"><a href="https://indico.esa.int/event/644/contributions/12384/">Resumen y póster en la web de la ESA</a></p><p class="ref"><a href="../../lab.html">Probar el controlador en el laboratorio</a></p>
+    </div>
+  </div>
+  <div class="figs">
+    <figure class="wide"><img src="../../../src/images/debris-synchronisation.jpg" alt="El perseguidor y la basura espacial giran juntos antes de la captura. Escena del póster, basada en la nave PROBA-3 de la ESA."><figcaption>El perseguidor y la basura espacial giran juntos antes de la captura. Escena del póster, basada en la nave PROBA-3 de la ESA.</figcaption></figure>
+    <figure><img src="../../../src/images/debris-spin-target.png" alt="Velocidad angular de la basura espacial en Simulink, en sus tres ejes." loading="lazy"><figcaption>Velocidad angular de la basura espacial en Simulink, en sus tres ejes.</figcaption></figure>
+    <figure><img src="../../../src/images/debris-spin-chaser.png" alt="Velocidad angular del perseguidor. Tras un breve transitorio, sigue a la basura espacial." loading="lazy"><figcaption>Velocidad angular del perseguidor. Tras un breve transitorio, sigue a la basura espacial.</figcaption></figure>
+    <figure><img src="../../../src/images/debris-capture.jpg" alt="Captura con el brazo robótico, del mismo póster." loading="lazy"><figcaption>Captura con el brazo robótico, del mismo póster.</figcaption></figure>
+    <figure><img src="../../../src/images/esa-poster.jpg" alt="Con el póster en ESTEC." loading="lazy"><figcaption>Con el póster en ESTEC.</figcaption></figure>
+  </div>
+  <p class="onward"><a href="../planet-q/index.html">Siguiente proyecto: Cohete híbrido Tadori-Tadori</a><button type="button" class="more" data-copy="https://www.zyadelaouad.com/es/projects/debris/" data-done="Enlace copiado" aria-live="polite">Copiar el enlace de esta página</button></p>
+</div></article>
+<script>
+document.querySelector("[data-copy]").onclick = async e => {
+  const b = e.currentTarget, label = b.textContent, url = b.dataset.copy;
+  try { await navigator.clipboard.writeText(url); }
+  catch { const t = document.createElement("textarea"); t.value = url; document.body.append(t); t.select(); const ok = document.execCommand("copy"); t.remove(); if (!ok) { prompt(label, url); return; } }
+  b.textContent = b.dataset.done; setTimeout(() => { b.textContent = label; }, 2000);
+};
+</script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Contacto</h2><p>Para proyectos, prácticas, investigación o simplemente para hablar de aeroespacial.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+</body>
+</html>

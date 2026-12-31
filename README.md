@@ -57,3 +57,8 @@ Install Node.js 22, then run `npm install` once and `npm start`. Open http://loc
 The finished extension is `kanjinaut-chrome.zip`. To try it: extract the zip, open `chrome://extensions`, turn on Developer mode, press Load unpacked and choose the extracted folder. To change it, extract the zip into a folder called `extension/` here. After changing `src/js/words.js`, `src/js/panel.js` or the dictionary, run `sh tools/build-extension.sh`.
 
 The text and images for the Chrome Web Store are in `store/`. To publish an update, raise `version` in `extension/manifest.json`, zip the contents of `extension/` and upload the zip (the first version is `kanjinaut-chrome.zip`). When it's in the store, put its link in `chromeUrl` in `src/_data/shop.json` and the website shows "Add to Chrome".
+
+## Project pages and links
+
+Every project has its own page, for example `https://www.zyadelaouad.com/projects/debris/`.
+Projects live in `src/_data/projects.json`. Each one has a `photo` for the project list and `figures`, each with an image and a caption in the five languages. To add an outside link (code, paper, video), add it to that project's `links` list: a `url`, and a `label` in the five languages.

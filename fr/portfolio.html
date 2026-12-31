@@ -9,11 +9,11 @@
 <meta property="og:description" content="Fusées, satellites et avions, issus de clubs universitaires, de cours et de conférences.">
 <meta property="og:image" content="https://www.zyadelaouad.com/src/images/planet-q-assembly.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../src/images/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../src/images/icon-black.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../index.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 </head>
-<body class="projects">
+<body class="projects me">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="mast">
   <a class="name" href="index.html">Zyad El Aouad</a>
@@ -37,77 +37,53 @@
 <section class="blue top"><div class="wrap"><h1>Projets</h1><p class="big">Fusées, satellites et avions, issus de clubs universitaires, de cours et de conférences.</p></div></section>
 <section class="white"><div class="wrap works">
   <article id="debris">
-    <div class="frame"><img src="../src/images/esa-poster.jpg" alt="Zyad in a dark suit beside his research poster at ESA Clean Space Days 2026" loading="lazy"></div>
-    <div><h2>S&#39;aligner sur un débris qui tournoie</h2><p>Avant de saisir un satellite mort, il faut tourner avec lui. J&#39;ai construit une simulation où un chasseur utilise la commande par mode glissant pour s&#39;aligner sur un débris non contrôlé, avec les données d&#39;inertie de PROBA-3 de l&#39;ESA. Elle a été sélectionnée comme poster aux Clean Space Days 2026 de l&#39;ESA.</p>
-    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">ESA Clean Space Days, ESTEC</li><li dir="ltr">MATLAB, Simulink</li></ul></div>
+    <a class="frame debris" href="projects/debris/index.html" tabindex="-1" aria-hidden="true"><img class="fit-cover" src="../src/images/debris-synchronisation.jpg" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/debris/index.html">Synchronisation avec un débris en rotation</a></h2><p>Avant de saisir un satellite mort, il faut tourner avec lui. J&#39;ai construit une simulation où un chasseur utilise la commande par mode glissant pour s&#39;aligner sur un débris non contrôlé, avec les données d&#39;inertie de PROBA-3 de l&#39;ESA. Elle a été sélectionnée comme poster aux Clean Space Days 2026 de l&#39;ESA.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">ESA Clean Space Days, ESTEC</li><li dir="ltr">MATLAB, Simulink</li></ul>
+    <p class="go"><a class="more" href="projects/debris/index.html" aria-label="Voir ce projet: Synchronisation avec un débris en rotation">Voir ce projet</a></p></div>
   </article>
   <article id="planet-q">
-    <div class="frame"><img src="../src/images/planet-q-assembly.jpg" alt="" loading="lazy"></div>
-    <div><h2>Lancer une fusée hybride au Japon</h2><p>Tadori-Tadori brûlait de la paraffine et du protoxyde d&#39;azote. J&#39;ai réalisé ses simulations CFD sous Ansys Fluent et ses simulations de vol sous OpenRocket, pour la campagne de lancement commune d&#39;Izu Oshima. J&#39;ai aussi vérifié la résistance de pièces comme la coiffe et le séparateur.</p>
-    <ul class="facts"><li dir="ltr">2024–2025</li><li dir="auto">Planet Q, Kyushu University</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, OpenRocket</li></ul></div>
+    <a class="frame planet-q" href="projects/planet-q/index.html" tabindex="-1" aria-hidden="true"><img class="fit-cover" src="../src/images/planet-q-assembly.jpg" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/planet-q/index.html">Fusée hybride Tadori-Tadori</a></h2><p>Tadori-Tadori brûlait de la paraffine et du protoxyde d&#39;azote. J&#39;ai réalisé ses simulations CFD sous Ansys Fluent et ses simulations de vol sous OpenRocket, pour la campagne de lancement commune d&#39;Izu Oshima. J&#39;ai aussi vérifié la résistance de pièces comme la coiffe et le séparateur.</p>
+    <ul class="facts"><li dir="ltr">2024–2025</li><li dir="auto">Planet Q, Kyushu University</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, OpenRocket</li></ul>
+    <p class="go"><a class="more" href="projects/planet-q/index.html" aria-label="Voir ce projet: Fusée hybride Tadori-Tadori">Voir ce projet</a></p></div>
   </article>
   <article id="nozzle">
-    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-<defs><pattern id="d-nozzle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
-
-<path fill="url(#d-nozzle)" stroke="none" d="M0 96C70 96 88 128 118 128S210 62 400 34V266C210 238 148 172 118 172S70 204 0 204z"/>
-<path fill="var(--stock)" d="M0 40V96C70 96 88 128 118 128S190 78 262 60L254 36C190 48 150 84 118 90 90 84 70 40 0 40zM0 260V204C70 204 88 172 118 172S190 222 262 240L254 264C190 252 150 216 118 210 90 216 70 260 0 260z"/>
-<path fill="currentColor" d="M262 60l70 90-70 90 28-90z"/><path fill="var(--stock)" d="M332 150l44-52v104z"/>
-<path d="M0 150h96M0 122h40M0 178h40M140 150h130M170 124l70-22M170 176l70 22"/>
-</svg></div>
-    <div><h2>À l&#39;intérieur d&#39;une tuyère</h2><p>Une étude étudiante de la tuyère du TEPREL-1B, le moteur de PLD Space. Mon premier modèle 3D donnait des résultats physiquement impossibles, alors je suis revenu à un écoulement 2D axisymétrique que je pouvais valider, avant de vérifier la structure. Nous avons présenté l&#39;article à la conférence iTMD 2026.</p>
-    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">iTMD 2026</li><li dir="ltr">Ansys Fluent, Ansys Mechanical</li></ul></div>
+    <a class="frame nozzle" href="projects/nozzle/index.html" tabindex="-1" aria-hidden="true"><b class="mark" dir="ltr">TEPREL-1B</b></a>
+    <div><h2><a href="projects/nozzle/index.html">Étude de la tuyère du TEPREL-1B</a></h2><p>Une étude étudiante de la tuyère du TEPREL-1B, le moteur de PLD Space. Mon premier modèle 3D donnait des résultats physiquement impossibles, alors je suis revenu à un écoulement 2D axisymétrique que je pouvais valider, avant de vérifier la structure. Nous avons présenté l&#39;article à la conférence iTMD 2026.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">iTMD 2026</li><li dir="ltr">Ansys Fluent, Ansys Mechanical</li></ul>
+    <p class="go"><a class="more" href="projects/nozzle/index.html" aria-label="Voir ce projet: Étude de la tuyère du TEPREL-1B">Voir ce projet</a></p></div>
   </article>
   <article id="s-art">
-    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-<defs><pattern id="d-cubesat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
-
-<circle cx="392" cy="40" r="92" fill="currentColor"/><g stroke-width="4"><path d="M506 40h34" transform="rotate(100 392 40)"/><path d="M506 40h34" transform="rotate(116 392 40)"/><path d="M506 40h34" transform="rotate(132 392 40)"/><path d="M506 40h34" transform="rotate(148 392 40)"/><path d="M506 40h34" transform="rotate(164 392 40)"/><path d="M506 40h34" transform="rotate(180 392 40)"/></g>
-<path d="M286 92q-16 10-14 28M272 74q-26 16-24 48M256 58q-36 22-32 68"/>
-<path fill="var(--stock)" d="M96 124l70-34 70 34-70 36z"/><path fill="var(--stock)" d="M96 124v108l70 40V160z"/><path fill="url(#d-cubesat)" d="M236 124v108l-70 40V160z"/><path d="M96 160l70 38 70-38M96 196l70 40 70-40M108 142l46 25v20l-46-25zM108 178l46 26v20l-46-26z"/><path fill="var(--stock)" d="M96 124L20 90v30l76 40zM166 90V40M236 124l66-28"/>
-</svg></div>
-    <div><h2>Un CubeSat à l&#39;écoute du Soleil</h2><p>S-ART est un club étudiant de satellites. Notre nanosatellite doit détecter les émissions radio liées aux éjections de masse coronale. Je travaille sur le simulateur d&#39;attitude qui montre comment il s&#39;orientera en orbite basse. En août 2026, nous avons fait voler le matériel sous ballon pendant l&#39;éclipse solaire, et l&#39;ESA a depuis retenu l&#39;équipe pour l&#39;atelier de sélection de son programme Fly Your Satellite! Design Booster.</p>
-    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">S-ART, UEM &amp; URJC</li><li dir="ltr">Python, MATLAB, Simulink</li></ul></div>
+    <a class="frame s-art" href="projects/s-art/index.html" tabindex="-1" aria-hidden="true"><img class="fit-contain" src="../src/images/s-art-torques.png" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/s-art/index.html">CubeSat S-ART</a></h2><p>S-ART est un club étudiant de satellites. Notre nanosatellite doit détecter les émissions radio liées aux éjections de masse coronale. Je travaille sur le simulateur d&#39;attitude qui montre comment il s&#39;orientera en orbite basse. En août 2026, nous avons fait voler le matériel sous ballon pendant l&#39;éclipse solaire, et l&#39;ESA a depuis retenu l&#39;équipe pour l&#39;atelier de sélection de son programme Fly Your Satellite! Design Booster.</p>
+    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">S-ART, UEM &amp; URJC</li><li dir="ltr">Python, MATLAB, Simulink</li></ul>
+    <p class="go"><a class="more" href="projects/s-art/index.html" aria-label="Voir ce projet: CubeSat S-ART">Voir ce projet</a></p></div>
   </article>
   <article id="zenit">
-    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-<defs><pattern id="d-avionics" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
-
-<g stroke-width="2"><path d="M200 700L200 277" transform="rotate(-34 200 40)"/><path d="M200 700L200 314" transform="rotate(-27 200 40)"/><path d="M200 700L200 261" transform="rotate(-19 200 40)"/><path d="M200 700L200 298" transform="rotate(-12 200 40)"/><path d="M200 700L200 245" transform="rotate(-6 200 40)"/><path d="M200 700L200 282" transform="rotate(5 200 40)"/><path d="M200 700L200 319" transform="rotate(11 200 40)"/><path d="M200 700L200 266" transform="rotate(18 200 40)"/><path d="M200 700L200 303" transform="rotate(26 200 40)"/><path d="M200 700L200 250" transform="rotate(33 200 40)"/></g>
-<g transform="rotate(16 200 150)"><path fill="var(--stock)" d="M172 96C174 50 190 14 200 0c10 14 26 50 28 96v124h-56z"/><path fill="currentColor" d="M172 96C174 50 190 14 200 0c10 14 26 50 28 96z"/><path fill="url(#d-avionics)" d="M206 96h22v124h-22z"/><path fill="currentColor" d="M172 168l-34 44v32l34-20zM228 168l34 44v32l-34-20z"/><path d="M172 118h56M172 150h56"/><path fill="var(--stock)" d="M182 220h36l8 18h-52z"/><path fill="var(--stock)" d="M178 240c-8 40 10 50 22 84 12-34 30-44 22-84z"/></g>
-</svg></div>
-    <div><h2>Une fusée pour l&#39;EuRoC</h2><p>Je dirige l&#39;avionique et le logiciel de la fusée à propergol solide que Team Zenit construit pour l&#39;European Rocketry Challenge, dont les aérofreins et le déploiement du parachute au CO2. En juin 2026, nous avons lancé une fusée avec l&#39;université du Hertfordshire depuis l&#39;aéroport de Teruel. Sa télémétrie GPS a indiqué 805 mètres.</p>
-    <ul class="facts"><li dir="ltr">2024–</li><li dir="auto">Team Zenit, UEM</li><li dir="ltr">Arduino</li></ul></div>
+    <a class="frame zenit" href="projects/zenit/index.html" tabindex="-1" aria-hidden="true"><img class="fit-cover" src="../src/images/teruel-airport.jpg" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/zenit/index.html">Fusée de Team Zenit pour EuRoC</a></h2><p>Je dirige l&#39;avionique et le logiciel de la fusée à propergol solide que Team Zenit construit pour l&#39;European Rocketry Challenge, dont les aérofreins et le déploiement du parachute au CO2. En juin 2026, nous avons lancé une fusée avec l&#39;université du Hertfordshire depuis l&#39;aéroport de Teruel. Sa télémétrie GPS a indiqué 805 mètres.</p>
+    <ul class="facts"><li dir="ltr">2024–</li><li dir="auto">Team Zenit, UEM</li><li dir="ltr">Arduino</li></ul>
+    <p class="go"><a class="more" href="projects/zenit/index.html" aria-label="Voir ce projet: Fusée de Team Zenit pour EuRoC">Voir ce projet</a></p></div>
   </article>
   <article id="uav">
-    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-<defs><pattern id="d-uav" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
-
-<path fill="currentColor" stroke="none" d="M0 0h400v176l-60-14-70 22-84-26-76 24-52-14-58 18z"/><circle cx="66" cy="58" r="26" fill="var(--stock)" stroke="none"/>
-<path fill="url(#d-uav)" stroke="none" d="M170 160L60 300h220z" opacity=".9"/>
-<g transform="rotate(-9 200 130)"><path fill="var(--stock)" d="M186 60c6-14 22-14 28 0l6 60-8 92h-24l-8-92z"/><path fill="var(--stock)" d="M182 92L10 108v22l172 8zM218 92l172 16v22l-172 8zM190 194l-44 10v14l46-2zM210 194l44 10v14l-46-2z"/><path d="M96 100v34M304 100v34"/></g>
-<path stroke-width="4" d="M42 268q10-16 26-12h34l8 12M52 268v16M100 268v16M300 246q10-16 26-12h34l8 12M310 246v16M358 246v16"/>
-</svg></div>
-    <div><h2>Un drone qui veille sur les troupeaux</h2><p>Je dirige l&#39;un des deux groupes étudiants qui conçoivent un drone à voilure fixe pour surveiller de nuit des pâturages du nord de l&#39;Espagne. Nous avons créé un simulateur de vol sous MATLAB et Simulink, puis fermé la boucle avec un contrôleur PID.</p>
-    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">MATLAB, Simulink, XFLR5, CATIA</li></ul></div>
+    <a class="frame uav" href="projects/uav/index.html" tabindex="-1" aria-hidden="true"><img class="fit-contain" src="../src/images/uav-architecture.png" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/uav/index.html">Drone de surveillance nocturne</a></h2><p>Je dirige l&#39;un des deux groupes étudiants qui conçoivent un drone à voilure fixe pour surveiller de nuit des pâturages du nord de l&#39;Espagne. Nous avons créé un simulateur de vol sous MATLAB et Simulink, puis fermé la boucle avec un contrôleur PID.</p>
+    <ul class="facts"><li dir="ltr">2025–</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">MATLAB, Simulink, XFLR5, CATIA</li></ul>
+    <p class="go"><a class="more" href="projects/uav/index.html" aria-label="Voir ce projet: Drone de surveillance nocturne">Voir ce projet</a></p></div>
   </article>
   <article id="ho229">
-    <div class="frame"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-<defs><pattern id="d-wing" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="currentColor" stroke="none"/></pattern></defs>
-
-<g stroke-width="2"><path d="M47 22H369"/><path d="M94 48H338"/><path d="M21 71H397"/><path d="M68 96H366"/><path d="M115 214H335"/><path d="M42 238H394"/><path d="M89 262H363"/><path d="M16 284H332"/></g>
-<path fill="var(--stock)" d="M200 40L392 214l-14 20-116-34-34 36-28 10-28-10-34-36-116 34-14-20z"/><path fill="url(#d-wing)" d="M200 40L392 214l-14 20-116-34-34 36-28 10z"/>
-<path fill="currentColor" d="M188 92c4-22 20-22 24 0v38c-4 16-20 16-24 0z"/><path d="M164 90l-10 108M236 90l10 108M120 124l22 76M280 124l-22 76M72 168l24 44M328 168l-24 44"/><path fill="var(--stock)" d="M160 86a11 14 0 0 1 22-12v18l-20 8zM240 86a11 14 0 0 0-22-12v18l20 8z"/>
-</svg></div>
-    <div><h2>Une aile volante en bois sous contrainte</h2><p>Le Horten Ho 229 était un avion à réaction tout en aile, construit en grande partie en bois. J&#39;ai appliqué des distributions de pression 2D issues de Fluent à un modèle structurel 3D pour voir comment son contreplaqué de hêtre et son pin portaient la charge.</p>
-    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, APDL</li></ul></div>
+    <a class="frame ho229" href="projects/ho229/index.html" tabindex="-1" aria-hidden="true"><img class="fit-cover" src="../src/images/ho229-stress.png" alt="" loading="lazy"></a>
+    <div><h2><a href="projects/ho229/index.html">Aile du Horten Ho 229</a></h2><p>Le Horten Ho 229 était un avion à réaction tout en aile, construit en grande partie en bois. J&#39;ai appliqué des distributions de pression 2D issues de Fluent à un modèle structurel 3D pour voir comment son contreplaqué de hêtre et son pin portaient la charge.</p>
+    <ul class="facts"><li dir="ltr">2026</li><li dir="auto">Universidad Europea de Madrid</li><li dir="ltr">Ansys Fluent, Ansys Mechanical, APDL</li></ul>
+    <p class="go"><a class="more" href="projects/ho229/index.html" aria-label="Voir ce projet: Aile du Horten Ho 229">Voir ce projet</a></p></div>
   </article>
 </div></section>
 
 </main>
 <footer>
   <div class="wrap">
-    <div><h2>Me contacter</h2><p>Pour un projet, un stage, de la recherche, ou simplement parler de fusées.</p></div>
+    <div><h2>Me contacter</h2><p>Pour un projet, un stage, de la recherche, ou simplement pour parler d&#39;aérospatial.</p></div>
     <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
     <ul>
       <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>

@@ -8,7 +8,7 @@ eleventyComputed:
   title: "Zyad El Aouad"
   description: "{{ t[lang].home.intro }}"
 ---
-{% from "art.njk" import art %}{% set L = t[lang] %}{% set R = lang | root %}
+{% set L = t[lang] %}{% set R = lang | root %}
 <section class="cover">
   <div class="stage" data-stage="hero">
     <canvas role="img" aria-label="{{ L.home.canvas }}"></canvas>
@@ -30,7 +30,7 @@ eleventyComputed:
   <div class="wrap">
     <h2>{{ L.home.projects }}</h2>
     <div class="page">{% for p in projects %}
-      <a class="panel p{{ loop.index }}" href="{{ R }}projects/#{{ p.id }}">{% if p.photo %}<img src="{{ p.photo }}" alt="" loading="lazy">{% else %}{{ art(p.art) }}{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
+      <a class="panel p{{ loop.index }} {{ p.id }}" href="{{ R }}projects/{{ p.id }}/">{% if p.photo %}<img class="fit-{{ p.fit }}" src="{{ p.photo }}" alt="" loading="lazy">{% else %}<b class="mark" dir="ltr">{{ p.word }}</b>{% endif %}<span dir="auto">{{ p.title[lang] }}</span></a>{% endfor %}
     </div>
     <p><a class="more" href="{{ R }}projects/">{{ L.home.allProjects }}</a></p>
   </div>

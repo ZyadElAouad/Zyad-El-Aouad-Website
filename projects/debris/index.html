@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synchronising with tumbling debris | Zyad El Aouad</title>
+<meta name="description" content="Before you can grab dead spacecraft, you have to spin with them. I built a simulation in which a chaser uses sliding mode control to match the attitude of uncontrolled debris, with inertia data from ESA&#39;s PROBA-3 spacecraft. It was selected for a poster at ESA Clean Space Days 2026.">
+<meta property="og:title" content="Synchronising with tumbling debris">
+<meta property="og:description" content="Before you can grab dead spacecraft, you have to spin with them. I built a simulation in which a chaser uses sliding mode control to match the attitude of uncontrolled debris, with inertia data from ESA&#39;s PROBA-3 spacecraft. It was selected for a poster at ESA Clean Space Days 2026.">
+<meta property="og:image" content="https://www.zyadelaouad.com/src/images/debris-synchronisation.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../src/images/icon-black.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../index.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head>
+<body class="project me">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="name" href="../../index.html">Zyad El Aouad</a>
+  <nav>
+    <a href="../../portfolio.html" aria-current="page">Projects</a>
+    <a href="../../about.html">About</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../../lab.html">Lab</a>
+    <a href="../../kanjinaut.html">Kanjinaut</a>
+  </nav>
+  <nav class="langs" aria-label="Languages">
+    <a href="index.html" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="../../ja/projects/debris/index.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../../fr/projects/debris/index.html" lang="fr" hreflang="fr">Français</a>
+    <a href="../../es/projects/debris/index.html" lang="es" hreflang="es">Español</a>
+    <a href="../../ar/projects/debris/index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+<main id="main">
+
+<article class="white top sheetpage"><div class="wrap">
+  <p><a href="../../portfolio.html">All projects</a></p>
+  <h1>Synchronising with tumbling debris</h1>
+  <div class="intro">
+    <p class="meta"><span dir="ltr">2026</span><span dir="auto">ESA Clean Space Days, ESTEC</span><span dir="ltr">MATLAB, Simulink</span></p>
+    <div>
+      <p>Before you can grab dead spacecraft, you have to spin with them. I built a simulation in which a chaser uses sliding mode control to match the attitude of uncontrolled debris, with inertia data from ESA&#39;s PROBA-3 spacecraft. It was selected for a poster at ESA Clean Space Days 2026.</p>
+      <p class="ref"><a href="https://indico.esa.int/event/644/contributions/12384/">Abstract and poster on ESA&#39;s site</a></p><p class="ref"><a href="../../lab.html">Try the controller in the lab</a></p>
+    </div>
+  </div>
+  <div class="figs">
+    <figure class="wide"><img src="../../src/images/debris-synchronisation.jpg" alt="The chaser and the debris turning together before capture. A scene from the poster, modelled on ESA&#39;s PROBA-3 spacecraft."><figcaption>The chaser and the debris turning together before capture. A scene from the poster, modelled on ESA&#39;s PROBA-3 spacecraft.</figcaption></figure>
+    <figure><img src="../../src/images/debris-spin-target.png" alt="Angular velocity of the debris in Simulink, on its three axes." loading="lazy"><figcaption>Angular velocity of the debris in Simulink, on its three axes.</figcaption></figure>
+    <figure><img src="../../src/images/debris-spin-chaser.png" alt="Angular velocity of the chaser. After a short transient it follows the debris." loading="lazy"><figcaption>Angular velocity of the chaser. After a short transient it follows the debris.</figcaption></figure>
+    <figure><img src="../../src/images/debris-capture.jpg" alt="Capture with the robotic arm, from the same poster." loading="lazy"><figcaption>Capture with the robotic arm, from the same poster.</figcaption></figure>
+    <figure><img src="../../src/images/esa-poster.jpg" alt="With the poster at ESTEC." loading="lazy"><figcaption>With the poster at ESTEC.</figcaption></figure>
+  </div>
+  <p class="onward"><a href="../planet-q/index.html">Next project: Tadori-Tadori hybrid rocket</a><button type="button" class="more" data-copy="https://www.zyadelaouad.com/projects/debris/" data-done="Link copied" aria-live="polite">Copy link to this page</button></p>
+</div></article>
+<script>
+document.querySelector("[data-copy]").onclick = async e => {
+  const b = e.currentTarget, label = b.textContent, url = b.dataset.copy;
+  try { await navigator.clipboard.writeText(url); }
+  catch { const t = document.createElement("textarea"); t.value = url; document.body.append(t); t.select(); const ok = document.execCommand("copy"); t.remove(); if (!ok) { prompt(label, url); return; } }
+  b.textContent = b.dataset.done; setTimeout(() => { b.textContent = label; }, 2000);
+};
+</script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><h2>Get in touch</h2><p>For projects, internships, research, or just to talk about aerospace.</p></div>
+    <p class="mail"><a href="mailto:elaouadzyad@gmail.com">elaouadzyad@gmail.com</a></p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/zyad-el-aouad/">LinkedIn</a></li>
+      <li><a href="https://github.com/ZyadElAouad">GitHub</a></li>
+      <li><a href="https://www.instagram.com/zyadelaouad/">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@zyadelaouad">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+</body>
+</html>

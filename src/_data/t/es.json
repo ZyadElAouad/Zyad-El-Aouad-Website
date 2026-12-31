@@ -34,7 +34,13 @@
  },
  "projects": {
   "title": "Proyectos",
-  "intro": "Cohetes, satélites y aviones, de clubes universitarios, asignaturas y congresos."
+  "intro": "Cohetes, satélites y aviones, de clubes universitarios, asignaturas y congresos.",
+  "open": "Ver este proyecto",
+  "links": "Enlaces",
+  "all": "Todos los proyectos",
+  "next": "Siguiente proyecto",
+  "copy": "Copiar el enlace de esta página",
+  "copied": "Enlace copiado"
  },
  "about": {
   "title": "Sobre mí",
@@ -86,6 +92,6 @@
  },
  "footer": {
   "contact": "Contacto",
-  "text": "Para proyectos, prácticas, investigación o simplemente hablar de cohetes."
+  "text": "Para proyectos, prácticas, investigación o simplemente para hablar de aeroespacial."
  }
 }

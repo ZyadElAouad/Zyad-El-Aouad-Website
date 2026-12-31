@@ -34,7 +34,13 @@
  },
  "projects": {
   "title": "Projects",
-  "intro": "Rockets, satellites and aircraft, from university clubs, coursework and conferences."
+  "intro": "Rockets, satellites and aircraft, from university clubs, coursework and conferences.",
+  "open": "See this project",
+  "links": "Links",
+  "all": "All projects",
+  "next": "Next project",
+  "copy": "Copy link to this page",
+  "copied": "Link copied"
  },
  "about": {
   "title": "About me",
@@ -86,6 +92,6 @@
  },
  "footer": {
   "contact": "Get in touch",
-  "text": "For projects, internships, research, or just to talk about rockets."
+  "text": "For projects, internships, research, or just to talk about aerospace."
  }
 }

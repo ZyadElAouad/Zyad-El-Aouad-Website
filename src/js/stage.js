@@ -1,7 +1,7 @@
 // Draws the satellite in manga ink and connects it to the simulation in attitude.js.
 import { Attitude } from "./attitude.js";
 
-const INK = "#0d1638", PAPER = "#fff", TAU = Math.PI * 2;
+const INK = "#000000", PAPER = "#ffffff", CELL = "#a6d8f4", TAU = Math.PI * 2;
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const dot = (a, b) => a[0]*b[0] + a[1]*b[1] + a[2]*b[2];
 const cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
@@ -85,14 +85,17 @@ export class Stage {
     const { g, W, H, sat } = this; if (!W) return;
     this.X = W * (this.hero && W > 480 ? (document.dir === "rtl" ? 0.46 : 0.53) : 0.5); this.Y = H * 0.5; this.S = Math.min(W, H*1.25) * 0.15;
     const spin = sat.spin, err = sat.error;
-    g.fillStyle = PAPER; g.fillRect(0, 0, W, H);
+    g.fillStyle = INK; g.fillRect(0, 0, W, H);
     this.lines(Math.min(1, spin/70), t);
     if (err > 4) this.ghost();
     const parts = PARTS.map(f => {
       const faces = f.map(o => ({ ...o, v: (o.p || o.line).map(p => view(turn(sat.q, p))) }));
       const all = faces.flatMap(o => o.v); return { faces, z: all.reduce((s, p) => s + p[2], 0)/all.length };
     }).sort((a, b) => a.z - b.z);
-    g.lineJoin = g.lineCap = "round"; g.strokeStyle = INK;
+    g.lineJoin = g.lineCap = "round";
+    g.strokeStyle = PAPER; g.lineWidth = Math.max(10, this.S*0.17);      // white edge that lifts the drawing off the black
+    for (const part of parts) for (const f of part.faces) { this.path(f.v); g.stroke(); }
+    g.strokeStyle = INK;
     for (const part of parts) {
       part.faces.forEach(f => { f.z = f.v.reduce((s, p) => s + p[2], 0)/f.v.length; });
       part.faces.sort((a, b) => a.z - b.z).forEach(f => this.face(f));
@@ -112,7 +115,7 @@ export class Stage {
     if (!seen) n = n.map(x => -x);
     const l = dot(n, LIGHT);
     this.path(f.v);
-    g.fillStyle = f.dark ? INK : f.cells ? (l > 0.25 ? this.tone : INK) : l > 0.3 ? PAPER : l > -0.35 ? this.tone : INK;
+    g.fillStyle = f.dark ? INK : f.cells ? CELL : l > 0.3 ? PAPER : l > -0.35 ? this.tone : INK;
     g.fill(); g.lineWidth = f.bare ? w*0.45 : w; g.stroke();
     const inner = g.fillStyle === INK ? PAPER : INK;
     const seg = (a, b) => { g.beginPath(); g.moveTo(...this.project(a)); g.lineTo(...this.project(b)); g.stroke(); };
@@ -124,14 +127,14 @@ export class Stage {
     if (f.dish) { const c = f.v.reduce((s, p) => s.map((x, i) => x + p[i]/f.v.length), [0,0,0]); g.lineWidth = w; const r = this.project(c); g.fillStyle = INK; g.beginPath(); g.arc(r[0], r[1], w*1.5, 0, TAU); g.fill(); }
   }
   ghost() {                                                // dashed outline of the target attitude
-    const g = this.g; g.save(); g.setLineDash([5, 7]); g.lineWidth = 1.5; g.strokeStyle = INK;
+    const g = this.g; g.save(); g.setLineDash([5, 7]); g.lineWidth = 1.5; g.strokeStyle = PAPER;
     for (const s of [1, -1]) { this.path(wing(s).map(view)); g.stroke(); }
     this.path(box(0.62, 0.62, 0.8)[4].map(view)); g.stroke(); g.restore();
   }
   lines(k, t) {                                            // focus lines: the faster it spins, the closer they press in
     const g = this.g, { W, H, X, Y } = this, far = Math.hypot(W, H), n = 150, tick = calm.matches ? 0 : Math.floor(t/70);
     const rnd = i => { const x = Math.sin((i + (k > 0.02 ? tick*17 : 0)) * 127.1) * 43758.5453; return x - Math.floor(x); };
-    g.fillStyle = INK;
+    g.fillStyle = PAPER;
     for (let i = 0; i < n; i++) {
       const a = (i + rnd(i)*0.9)/n*TAU, ex = Math.abs(Math.cos(a)), ey = Math.abs(Math.sin(a));
       const edge = Math.min(W*0.5/(ex || 1e-6), H*0.5/(ey || 1e-6));

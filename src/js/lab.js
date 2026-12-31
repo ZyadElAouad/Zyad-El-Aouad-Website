@@ -21,9 +21,9 @@ stage.onFrame(() => {
     g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, W, H);
     const top = Math.max(floor, ...log.map(p => p[k])) * 1.1, y = v => H - 8 - v/top*(H - 30);
     const nice = top > 100 ? 100 : top > 40 ? 40 : top > 20 ? 20 : top > 10 ? 10 : top > 0.2 ? 0.2 : top > 0.1 ? 0.1 : 0.05;
-    g.strokeStyle = "#0d163855"; g.lineWidth = 1; g.beginPath(); g.moveTo(0, y(nice)); g.lineTo(W, y(nice)); g.moveTo(0, y(0)); g.lineTo(W, y(0)); g.stroke();
-    g.fillStyle = "#0d1638"; g.font = '14px "Archivo Variable","Archivo",sans-serif'; g.fillText(k === "torque" ? nice : nice + "°", 8, y(nice) - 5);
-    g.strokeStyle = "#ff5a1f"; g.lineWidth = 3; g.lineJoin = "round"; g.beginPath();
+    g.strokeStyle = "#ffffff66"; g.lineWidth = 1; g.beginPath(); g.moveTo(0, y(nice)); g.lineTo(W, y(nice)); g.moveTo(0, y(0)); g.lineTo(W, y(0)); g.stroke();
+    g.fillStyle = "#fff"; g.font = '14px "Archivo Variable","Archivo",sans-serif'; g.fillText(k === "torque" ? nice : nice + "°", 8, y(nice) - 5);
+    g.strokeStyle = "#fff"; g.lineWidth = 3; g.lineJoin = "round"; g.beginPath();
     log.forEach((p, i) => g[i ? "lineTo" : "moveTo"](W - (sat.t - p.t)/SPAN*W, y(p[k]))); g.stroke();
   }
 });
