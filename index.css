@@ -263,3 +263,6 @@ dd,.price,.facts,.time b{font-variant-numeric:tabular-nums}
 .pubs .pic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:20px clamp(20px,3vw,40px);align-items:start}.pubs figure{margin:0}.pubs figure img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover}.pubs figcaption{padding:0;font-weight:400;font-size:.85rem;line-height:1.45;color:#b5b5b5;margin-top:8px}
 @media(max-width:1100px){.pubs .pic{grid-template-columns:minmax(0,1fr)}.pubs figure{max-width:440px}}
 .stage.face{background:#fff;touch-action:auto}.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.globe{grid-area:1/1;width:100%;height:100%;min-height:0;position:relative;z-index:0;display:block;contain:size}
+@media(min-width:861px){.home .lead{align-self:end;padding-bottom:clamp(40px,7vh,84px)}.home .lead h1{white-space:nowrap}}
+@media(max-width:860px){.globe{display:none}}
