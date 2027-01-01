@@ -31,7 +31,14 @@
    "text": "Aprende 120 palabras para el taller, los planos, los circuitos y las reuniones. Gratis, desde el nivel JLPT N5 y en inglés.",
    "link": "Probar la aplicación"
   },
-  "see": "Ver mis proyectos"
+  "see": "Ver mis proyectos",
+  "places": {
+   "spain": "España",
+   "japan": "Japón",
+   "morocco": "Marruecos",
+   "netherlands": "Países Bajos"
+  },
+  "been": "Experiencia en España, Japón, Marruecos y Países Bajos."
  },
  "projects": {
   "title": "Proyectos",

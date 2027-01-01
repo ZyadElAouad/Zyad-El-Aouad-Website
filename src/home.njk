@@ -10,11 +10,12 @@ eleventyComputed:
 ---
 {% from "pub.njk" import pub %}{% set L = t[lang] %}{% set R = lang | root %}
 <section class="cover">
-  <canvas class="globe" data-globe aria-hidden="true"></canvas>
+  <canvas class="globe" data-globe data-places='{{ L.home.places | dump | safe }}' aria-hidden="true"></canvas>
   <div class="stage face"><img src="/images/portrait-home.jpg" alt="Zyad El Aouad" width="1430" height="1320"></div>
   <div class="lead">
     <h1 lang="en">{{ L.home.title }}</h1>
     <p>{{ L.home.intro }}</p>
+    <p class="been">{{ L.home.been }}</p>
     <p class="acts"><a class="btn" href="{{ R }}projects/">{{ L.home.see }}</a><a class="more" href="/cv/Zyad_El_Aouad_Resume_July_2026.pdf">{{ L.about.cv }}</a></p>
   </div>
 </section>

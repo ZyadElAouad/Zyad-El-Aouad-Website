@@ -31,7 +31,14 @@
    "text": "Learn 120 words for the factory floor, drawings, circuits and meetings. Free, from JLPT N5 up.",
    "link": "Try the trainer"
   },
-  "see": "See my projects"
+  "see": "See my projects",
+  "places": {
+   "spain": "Spain",
+   "japan": "Japan",
+   "morocco": "Morocco",
+   "netherlands": "Netherlands"
+  },
+  "been": "Experience in Spain, Japan, Morocco and the Netherlands."
  },
  "projects": {
   "title": "Projects",

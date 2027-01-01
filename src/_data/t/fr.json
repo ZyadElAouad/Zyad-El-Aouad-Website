@@ -31,7 +31,14 @@
    "text": "Apprenez 120 mots pour l'atelier, les plans, les circuits et les réunions. Gratuit, dès le niveau JLPT N5, en anglais.",
    "link": "Essayer l'application"
   },
-  "see": "Voir mes projets"
+  "see": "Voir mes projets",
+  "places": {
+   "spain": "Espagne",
+   "japan": "Japon",
+   "morocco": "Maroc",
+   "netherlands": "Pays-Bas"
+  },
+  "been": "Expériences en Espagne, au Japon, au Maroc et aux Pays-Bas."
  },
  "projects": {
   "title": "Projets",

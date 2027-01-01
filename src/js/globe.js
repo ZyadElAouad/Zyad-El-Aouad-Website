@@ -11,7 +11,8 @@ if (canvas) {
   const g = canvas.getContext("2d"), title = document.querySelector(".lead h1"), rtl = document.documentElement.dir === "rtl";
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const TILT = 22 * RAD, ct = Math.cos(TILT), st = Math.sin(TILT);
-  let W = 0, H = 0, R = 0, cx = 0, cy = 0, limit = 0, CELL = 5, dots = [], seen = true, last = 0, t = 0, turned = 0, push = 0, held = null;
+  let W = 0, H = 0, R = 0, cx = 0, cy = 0, limit = 0, CELL = 5, dots = [], seen = true, last = 0, t = 0, push = 0, held = null;
+  let spin = -4, leg = 0, from = spin, clock = 5; // the longitude in the middle, and where the tour is
 
   // Repeatable random numbers, so the picture is the same on every visit.
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -21,6 +22,19 @@ if (canvas) {
   });
   // The orbit drawn as a line: a chaser closing in on one piece of debris.
   const main = { a: 1.2, inc: 1.02, node: 0.62, flip: rtl };
+
+  // Where I have studied, worked or presented. Each label sits on the side with open sea.
+  const names = JSON.parse(canvas.dataset.places), PIN = "#ff4d2e", font = getComputedStyle(document.body).fontFamily;
+  const places = [["netherlands", 52.2, 4.4, -1], ["spain", 40.4, -3.7, -1], ["morocco", 32, -6.5, -1], ["japan", 35.2, 136, 1]];
+  // The globe rests over Europe, glides to Japan, rests, and comes back.
+  const STOPS = [-4, 134], REST = 7, GLIDE = 5;
+  const tour = dt => {
+    if (Math.abs(push) > 0.03) { spin -= push; push *= 0.94; from = spin; clock = -4; return; }
+    clock += dt; if (clock < 0) { from = spin; return; }
+    const k = Math.min(1, clock / GLIDE), turn = ((STOPS[leg] - from) % 360 + 540) % 360 - 180;
+    spin = from + turn * k * k * (3 - 2 * k);
+    if (clock > GLIDE + REST) { leg = 1 - leg; from = spin; clock = 0; }
+  };
 
   // A point on a circular orbit, in screen axes: x right, y up, z towards the viewer.
   const place = (o, at) => {
@@ -47,7 +61,6 @@ if (canvas) {
   function draw() {
     g.clearRect(0, 0, W, H); if (!R) return;
     g.fillStyle = "#fff"; g.beginPath();
-    const spin = 14 - t * 2.4 - turned;
     for (const [x, y, lat, lon, light] of dots) {
       if (y < -CELL) continue;
       const r = CELL * (land(lat, lon + spin) ? 0.2 + 0.28 * light : 0.085 + 0.045 * light);
@@ -69,6 +82,28 @@ if (canvas) {
       g.moveTo(x + o.size, y); g.arc(x, y, o.size, 0, TAU);
     }
     g.fill();
+    const marks = [];
+    for (const [id, lat, lon, side] of places) {
+      const a = lat * RAD, b = (lon - spin) * RAD, Y = Math.sin(a), Z = Math.cos(a) * Math.cos(b), z = Y * st + Z * ct;
+      if (z > 0.08) marks.push({ id, side, show: Math.min(1, (z - 0.08) / 0.25), x: cx + Math.cos(a) * Math.sin(b) * R, y: cy - (Y * ct - Z * st) * R });
+    }
+    // Labels keep a readable distance from each other on small globes.
+    const big = Math.max(13, Math.min(17, R / 13)), gap2 = big + 8, left = marks.filter(m => m.side < 0);
+    for (const m of marks) m.ty = m.y;
+    for (let n = 0; n < 4; n++) for (let k = 1; k < left.length; k++) { const miss = gap2 - (left[k].ty - left[k - 1].ty); if (miss > 0) { left[k - 1].ty -= miss / 2; left[k].ty += miss / 2; } }
+    g.font = `600 ${big}px ${font}`; g.textBaseline = "middle";
+    for (const m of marks) {
+      const w = g.measureText(names[m.id]).width, reach = Math.max(26, R * 0.3), x = m.side < 0 ? Math.max(8, m.x - reach - w) : Math.min(W - w - 8, m.x + reach);
+      g.globalAlpha = m.show; g.strokeStyle = "#000"; g.lineWidth = 5;
+      const line = () => { g.beginPath(); g.moveTo(m.x, m.y); g.lineTo(m.side < 0 ? x + w + 6 : x - 6, m.ty); g.stroke(); };
+      line(); g.strokeStyle = PIN; g.lineWidth = 1.75; line();
+      g.fillStyle = "#000"; g.beginPath(); g.roundRect(x - 7, m.ty - big * 0.8, w + 14, big * 1.6, 3); g.fill();
+      g.fillStyle = "#fff"; g.textAlign = "left"; g.direction = "ltr"; g.fillText(names[m.id], x, m.ty + 1);
+      const s = Math.max(4, R / 42), ring = (t * 0.45) % 1;
+      if (!calm.matches) { g.globalAlpha = m.show * (1 - ring); g.strokeStyle = PIN; g.lineWidth = 1.5; g.beginPath(); g.arc(m.x, m.y, s + ring * s * 2.2, 0, TAU); g.stroke(); g.globalAlpha = m.show; }
+      g.fillStyle = PIN; g.strokeStyle = "#000"; g.lineWidth = 2; g.beginPath(); g.arc(m.x, m.y, s, 0, TAU); g.fill(); g.stroke();
+    }
+    g.globalAlpha = 1;
     const go = 5.35 + t * 0.07, gap = 0.2 + 0.07 * Math.cos(t * 0.25);
     for (const [when, s, turn] of [[go + gap, 4.5, t * 0.9], [go, 6, 0]]) {
       const p = place(main, when), q = place(main, when + 0.02); if (hidden(p)) continue;
@@ -82,7 +117,7 @@ if (canvas) {
   function frame(now) {
     if (!seen || calm.matches) { last = 0; return; }
     if (!last) last = now;
-    if (now - last > 30) { if (held === null) { t += Math.min(0.1, (now - last) / 1000); turned += push; push *= 0.94; } last = now; draw(); }
+    if (now - last > 30) { if (held === null) { const dt = Math.min(0.1, (now - last) / 1000); t += dt; tour(dt); } last = now; draw(); }
     requestAnimationFrame(frame);
   }
   // Drag to turn it.
@@ -90,9 +125,9 @@ if (canvas) {
   canvas.addEventListener("pointerdown", e => { if (!over(e)) return; held = e.clientX; push = 0; canvas.setPointerCapture(e.pointerId); canvas.style.cursor = "grabbing"; });
   canvas.addEventListener("pointermove", e => {
     if (held === null) { canvas.style.cursor = over(e) ? "grab" : ""; return; }
-    push = (e.clientX - held) / R / RAD; turned += push; held = e.clientX; if (calm.matches) draw();
+    push = (e.clientX - held) / R / RAD; spin -= push; held = e.clientX; if (calm.matches) draw();
   });
-  const drop = () => { held = null; canvas.style.cursor = ""; };
+  const drop = () => { if (held !== null) { from = spin; clock = -4; } held = null; canvas.style.cursor = ""; };
   canvas.addEventListener("pointerup", drop); canvas.addEventListener("pointercancel", drop);
   const start = () => { size(); draw(); };
   new ResizeObserver(start).observe(canvas.parentNode);
