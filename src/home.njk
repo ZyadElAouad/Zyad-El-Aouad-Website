@@ -10,9 +10,9 @@ eleventyComputed:
 ---
 {% from "pub.njk" import pub %}{% set L = t[lang] %}{% set R = lang | root %}
 <section class="cover">
-  <div class="stage render"><img src="/images/debris-synchronisation.jpg" alt="{{ projects[0].figures[0].caption[lang] }}" width="1600" height="1251"></div>
+  <div class="stage face"><img src="/images/portrait-home.jpg" alt="Zyad El Aouad" width="1430" height="1320"></div>
   <div class="lead">
-    <h1>{{ L.home.title }}</h1>
+    <h1 lang="en">{{ L.home.title }}</h1>
     <p>{{ L.home.intro }}</p>
     <p class="acts"><a class="btn" href="{{ R }}projects/">{{ L.home.see }}</a><a class="more" href="/cv/Zyad_El_Aouad_Resume_July_2026.pdf">{{ L.about.cv }}</a></p>
   </div>

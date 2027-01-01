@@ -13,8 +13,8 @@
   "publications": "Publications"
  },
  "home": {
-  "title": "Spacecraft guidance, navigation and control",
-  "intro": "I'm Zyad El Aouad, a third-year aerospace engineering student in Madrid. My research on capturing uncontrolled space debris was presented at ESA's Clean Space Days 2026, and I lead avionics and software for Team Zenit's rocket.",
+  "title": "Zyad El Aouad",
+  "intro": "I'm a third-year aerospace engineering student in Madrid, focused on spacecraft guidance, navigation and control. My research on capturing uncontrolled space debris was presented at ESA's Clean Space Days 2026, and I lead avionics and software for Team Zenit's rocket.",
   "kick": "Make it tumble",
   "controller": "Controller",
   "spin": "Spin",

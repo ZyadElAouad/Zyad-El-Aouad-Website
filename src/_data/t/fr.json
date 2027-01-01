@@ -13,8 +13,8 @@
   "publications": "Publications"
  },
  "home": {
-  "title": "Guidage, navigation et contrôle de véhicules spatiaux",
-  "intro": "Je suis Zyad El Aouad, étudiant en troisième année de génie aérospatial à Madrid. J'ai présenté mes recherches sur la capture de débris spatiaux non contrôlés aux Clean Space Days 2026 de l'ESA, et je dirige l'avionique et le logiciel de la fusée de Team Zenit.",
+  "title": "Zyad El Aouad",
+  "intro": "Étudiant en troisième année de génie aérospatial à Madrid, je me spécialise dans le guidage, la navigation et le contrôle de véhicules spatiaux. J'ai présenté mes recherches sur la capture de débris spatiaux non contrôlés aux Clean Space Days 2026 de l'ESA, et je dirige l'avionique et le logiciel de la fusée de Team Zenit.",
   "kick": "Le faire tournoyer",
   "controller": "Contrôleur",
   "spin": "Rotation",

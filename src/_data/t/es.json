@@ -13,8 +13,8 @@
   "publications": "Publicaciones"
  },
  "home": {
-  "title": "Guiado, navegación y control de vehículos espaciales",
-  "intro": "Soy Zyad El Aouad, estudiante de tercer año de ingeniería aeroespacial en Madrid. Presenté mi investigación sobre la captura de basura espacial sin control en los Clean Space Days 2026 de la ESA, y dirijo la aviónica y el software del cohete de Team Zenit.",
+  "title": "Zyad El Aouad",
+  "intro": "Soy estudiante de tercer año de ingeniería aeroespacial en Madrid, centrado en el guiado, la navegación y el control de vehículos espaciales. Presenté mi investigación sobre la captura de basura espacial sin control en los Clean Space Days 2026 de la ESA, y dirijo la aviónica y el software del cohete de Team Zenit.",
   "kick": "Hacerlo girar",
   "controller": "Controlador",
   "spin": "Giro",
